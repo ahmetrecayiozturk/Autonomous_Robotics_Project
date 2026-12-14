@@ -1,5 +1,7 @@
 # Architecture
 
+For a step-by-step explanation of the ROS 2, Gazebo, SLAM, Nav2, perception, mission, safety and evaluation concepts used here, see the [comprehensive Turkish system guide](ROBOTICS_SYSTEM_GUIDE_TR.md).
+
 The workspace contains six ament packages. `pushing_description` owns Xacro, `pushing_simulation` owns the SDF and bridge configuration, `pushing_navigation` owns SLAM/Nav2 configurations and the map, and `pushing_bringup` provides the launch entry points. `pushing_perception` estimates cube poses from RGB. `pushing_mission` sequences the goals and arbitrates the velocity sources.
 
 Gazebo provides physical integration and sensor output. The ROS bridge carries simulation time, odometry, joint state, LiDAR and RGB data, and forwards bounded drive commands. Robot State Publisher owns robot link transforms. Gazebo odometry owns `odom → base_footprint`. SLAM Toolbox or AMCL owns `map → odom` exclusively. Workspace commands source the Jazzy underlay before the local overlay and use ROS domain 74, localhost discovery and Gazebo partition `istun_object_pushing_412`.
