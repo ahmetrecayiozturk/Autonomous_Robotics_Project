@@ -1,0 +1,282 @@
+Started UTC 2026-12-09T17:09:19+00:00
+Command scripts/project build 
+Starting >>> pushing_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/urdf/pusher.urdf.xacro
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/ament_index/resource_index/package_run_dependencies/pushing_description
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/ament_index/resource_index/parent_prefix_path/pushing_description
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/environment/path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/environment/path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/local_setup.bash
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/local_setup.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/local_setup.zsh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/local_setup.dsv
+-- Symlinking: /project/ros2_ws/install/pushing_description/share/pushing_description/package.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/ament_index/resource_index/packages/pushing_description
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/cmake/pushing_descriptionConfig.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/cmake/pushing_descriptionConfig-version.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_description/share/pushing_description/package.xml
+Finished <<< pushing_description [0.11s]
+Starting >>> pushing_navigation
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/config/nav2.yaml
+-- Symlinking: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/config/push_navigate.xml
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/config/slam.yaml
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/maps/competition.pgm
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/maps/competition.yaml
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/rviz/competition.rviz
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/lib/pushing_navigation/explore_arena
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/ament_index/resource_index/package_run_dependencies/pushing_navigation
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/ament_index/resource_index/parent_prefix_path/pushing_navigation
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/environment/path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/environment/path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/local_setup.bash
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/local_setup.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/local_setup.zsh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/local_setup.dsv
+-- Symlinking: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/package.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/ament_index/resource_index/packages/pushing_navigation
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/cmake/pushing_navigationConfig.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/cmake/pushing_navigationConfig-version.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/package.xml
+Finished <<< pushing_navigation [0.10s]
+Starting >>> pushing_perception
+[  2%] Built target pushing_perception__rosidl_generator_type_description
+[  5%] Built target pushing_perception__rs
+[  5%] Built target ament_cmake_python_symlink_pushing_perception
+[  5%] Built target ament_cmake_python_symlink_pushing_perception_core
+[  8%] Built target pushing_perception__cpp
+[ 22%] Built target pushing_perception__rosidl_generator_c
+[ 40%] Built target pushing_perception__rosidl_typesupport_c
+[ 37%] Built target pushing_perception__rosidl_typesupport_fastrtps_cpp
+[ 48%] Built target pushing_perception__rosidl_typesupport_introspection_c
+[ 57%] Built target pushing_perception__rosidl_typesupport_cpp
+[ 65%] Built target pushing_perception__rosidl_typesupport_fastrtps_c
+[ 74%] Built target pushing_perception__rosidl_typesupport_introspection_cpp
+[ 74%] Built target pushing_perception
+[ 77%] Built target pushing_perception__py
+[ 82%] Built target pushing_perception__rosidl_generator_py
+running egg_info
+[ 94%] Built target pushing_perception_s__rosidl_typesupport_fastrtps_c
+[ 94%] Built target pushing_perception_s__rosidl_typesupport_c
+[100%] Built target pushing_perception_s__rosidl_typesupport_introspection_c
+running egg_info
+writing pushing_perception.egg-info/PKG-INFO
+writing dependency_links to pushing_perception.egg-info/dependency_links.txt
+writing top-level names to pushing_perception.egg-info/top_level.txt
+writing pushing_perception_core.egg-info/PKG-INFO
+writing dependency_links to pushing_perception_core.egg-info/dependency_links.txt
+writing top-level names to pushing_perception_core.egg-info/top_level.txt
+reading manifest file 'pushing_perception.egg-info/SOURCES.txt'
+writing manifest file 'pushing_perception.egg-info/SOURCES.txt'
+reading manifest file 'pushing_perception_core.egg-info/SOURCES.txt'
+writing manifest file 'pushing_perception_core.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_pushing_perception_egg
+[100%] Built target ament_cmake_python_build_pushing_perception_core_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/ament_index/resource_index/rosidl_interfaces/pushing_perception
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/msg/CubeObservation.json
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/cube_observation.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__functions.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__struct.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__type_support.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/rosidl_generator_c__visibility_control.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/environment/library_path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/environment/library_path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__rosidl_typesupport_introspection_c.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/cube_observation.hpp
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__builder.hpp
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__struct.hpp
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__traits.hpp
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__type_support.hpp
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/include/pushing_perception/pushing_perception/msg/detail/cube_observation__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/environment/pythonpath.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/environment/pythonpath.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception-0.1.0-py3.12.egg-info/PKG-INFO
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception-0.1.0-py3.12.egg-info/top_level.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/__init__.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/_pushing_perception_s.ep.rosidl_typesupport_c.c
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/_pushing_perception_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/_pushing_perception_s.ep.rosidl_typesupport_introspection_c.c
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/msg/__init__.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/msg/_cube_observation.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/msg/_cube_observation_s.c
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/pushing_perception_s__rosidl_typesupport_c.so
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/pushing_perception_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/pushing_perception_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/pushing_perception_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/pushing_perception_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/pushing_perception_s__rosidl_typesupport_c.so
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/rust/Cargo.toml
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/rust/build.rs
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/rust/src/lib.rs
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/rust/src/msg.rs
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/rust/src/msg/rmw.rs
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/msg/CubeObservation.idl
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/msg/CubeObservation.msg
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception_core-0.1.0-py3.12.egg-info/PKG-INFO
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception_core-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception_core-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception_core-0.1.0-py3.12.egg-info/top_level.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception_core/__init__.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception_core/vision.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/lib/pushing_perception/cube_vision
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/ament_index/resource_index/package_run_dependencies/pushing_perception
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/ament_index/resource_index/parent_prefix_path/pushing_perception
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/environment/path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/environment/path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/local_setup.bash
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/local_setup.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/local_setup.zsh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/local_setup.dsv
+-- Symlinking: /project/ros2_ws/install/pushing_perception/share/pushing_perception/package.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/ament_index/resource_index/packages/pushing_perception
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/rosidl_cmake-extras.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perceptionConfig.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perceptionConfig-version.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_perception/share/pushing_perception/package.xml
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/lib/libpushing_perception__rosidl_generator_c.so
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/lib/libpushing_perception__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/lib/libpushing_perception__rosidl_typesupport_introspection_c.so
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/lib/libpushing_perception__rosidl_typesupport_c.so
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/lib/libpushing_perception__rosidl_typesupport_fastrtps_cpp.so
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/lib/libpushing_perception__rosidl_typesupport_introspection_cpp.so
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/lib/libpushing_perception__rosidl_typesupport_cpp.so
+Listing '/project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception'...
+Listing '/project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception/msg'...
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/lib/libpushing_perception__rosidl_generator_py.so
+Listing '/project/ros2_ws/install/pushing_perception/lib/python3.12/site-packages/pushing_perception_core'...
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/export_pushing_perception__rosidl_generator_cExport.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/export_pushing_perception__rosidl_generator_cExport-noconfig.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/export_pushing_perception__rosidl_typesupport_fastrtps_cExport.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/export_pushing_perception__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perception__rosidl_typesupport_introspection_cExport.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perception__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perception__rosidl_typesupport_cExport.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perception__rosidl_typesupport_cExport-noconfig.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/export_pushing_perception__rosidl_generator_cppExport.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/export_pushing_perception__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/export_pushing_perception__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perception__rosidl_typesupport_introspection_cppExport.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perception__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perception__rosidl_typesupport_cppExport.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/pushing_perception__rosidl_typesupport_cppExport-noconfig.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/export_pushing_perception__rosidl_generator_pyExport.cmake
+-- Up-to-date: /project/ros2_ws/install/pushing_perception/share/pushing_perception/cmake/export_pushing_perception__rosidl_generator_pyExport-noconfig.cmake
+Finished <<< pushing_perception [0.46s]
+Starting >>> pushing_simulation
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/config/bridge.yaml
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/launch/arena.launch.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/worlds/competition.sdf
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/lib/pushing_simulation/velocity_guard
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/ament_index/resource_index/package_run_dependencies/pushing_simulation
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/ament_index/resource_index/parent_prefix_path/pushing_simulation
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/environment/path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/environment/path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/local_setup.bash
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/local_setup.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/local_setup.zsh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/local_setup.dsv
+-- Symlinking: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/package.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/ament_index/resource_index/packages/pushing_simulation
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/cmake/pushing_simulationConfig.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/cmake/pushing_simulationConfig-version.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_simulation/share/pushing_simulation/package.xml
+Finished <<< pushing_simulation [0.08s]
+Starting >>> pushing_mission
+Built target ament_cmake_python_symlink_pushing_mission_core
+running egg_info
+writing pushing_mission_core.egg-info/PKG-INFO
+writing dependency_links to pushing_mission_core.egg-info/dependency_links.txt
+writing top-level names to pushing_mission_core.egg-info/top_level.txt
+reading manifest file 'pushing_mission_core.egg-info/SOURCES.txt'
+writing manifest file 'pushing_mission_core.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_pushing_mission_core_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/pythonpath.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/pythonpath.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core-0.1.0-py3.12.egg-info/PKG-INFO
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core-0.1.0-py3.12.egg-info/top_level.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core/__init__.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core/arena.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/pushing_mission/cube_mission
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/ament_index/resource_index/package_run_dependencies/pushing_mission
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/ament_index/resource_index/parent_prefix_path/pushing_mission
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/local_setup.bash
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/local_setup.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/local_setup.zsh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/local_setup.dsv
+-- Symlinking: /project/ros2_ws/install/pushing_mission/share/pushing_mission/package.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/ament_index/resource_index/packages/pushing_mission
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/cmake/pushing_missionConfig.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/cmake/pushing_missionConfig-version.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/package.xml
+Listing '/project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core'...
+Finished <<< pushing_mission [0.37s]
+Starting >>> pushing_bringup
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/launch/__pycache__/competition.launch.cpython-312.pyc
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/launch/__pycache__/mapping.launch.cpython-312.pyc
+-- Symlinking: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/launch/__pycache__/navigation.launch.cpython-312.pyc
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/launch/__pycache__/simulation.launch.cpython-312.pyc
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/launch/competition.launch.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/launch/mapping.launch.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/launch/navigation.launch.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/launch/simulation.launch.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/ament_index/resource_index/package_run_dependencies/pushing_bringup
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/ament_index/resource_index/parent_prefix_path/pushing_bringup
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/environment/path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/environment/path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/local_setup.bash
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/local_setup.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/local_setup.zsh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/local_setup.dsv
+-- Symlinking: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/package.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/ament_index/resource_index/packages/pushing_bringup
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/cmake/pushing_bringupConfig.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/cmake/pushing_bringupConfig-version.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_bringup/share/pushing_bringup/package.xml
+Finished <<< pushing_bringup [0.11s]
+
+Summary: 6 packages finished [1.33s]
+Finished UTC 2026-12-09T17:09:21+00:00
+Exit 0

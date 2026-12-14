@@ -1,0 +1,20 @@
+Started UTC 2026-12-12T21:34:27+00:00
+Command scripts/project exec bash -c python3\ tests/test_course_route.py\ \&\&\ python3\ tests/test_scoring.py\ \&\&\ python3\ -m\ py_compile\ ros2_ws/src/pushing_mission/scripts/cube_mission 
+test_boundary_recovery_selects_the_other_feasible_side (__main__.CourseRouteTest.test_boundary_recovery_selects_the_other_feasible_side) ... ok
+test_eastern_maneuvers_allow_uncertainty_in_cube_positions (__main__.CourseRouteTest.test_eastern_maneuvers_allow_uncertainty_in_cube_positions) ... ok
+test_individual_route_keeps_middle_cube_clear (__main__.CourseRouteTest.test_individual_route_keeps_middle_cube_clear) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.209s
+
+OK
+test_matching_target_and_entire_cube (__main__.ScoringTest.test_matching_target_and_entire_cube) ... ok
+test_orientation_changes_edge_outcome (__main__.ScoringTest.test_orientation_changes_edge_outcome) ... ok
+test_replay_measured_movement_as_non_target (__main__.ScoringTest.test_replay_measured_movement_as_non_target) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.018s
+
+OK
+Finished UTC 2026-12-12T21:34:28+00:00
+Exit 0

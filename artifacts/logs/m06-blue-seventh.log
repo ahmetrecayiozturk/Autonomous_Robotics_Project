@@ -1,0 +1,78 @@
+Started UTC 2026-12-12T13:02:39+00:00
+Command bash scripts/run-trial.sh m06-blue-seventh blue 
+waiting for service to become available...
+requester: making request: std_srvs.srv.Trigger_Request()
+
+response:
+std_srvs.srv.Trigger_Response(success=True, message='READY')
+
+Official spawn and all cube positions verified before start.
+{
+  "status": "FAIL",
+  "terminal": "SAFE_STOP",
+  "failure": "Direct motion would reduce wall or other cube clearance",
+  "expected": [
+    "blue"
+  ],
+  "delivered": {},
+  "final_poses": {
+    "green": {
+      "center_m": [
+        -1.6,
+        7.013984103031851e-19,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        -4.999574250739114e-18,
+        1.3367250396340377e-18,
+        1.2083087106688907e-18,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "red": {
+      "center_m": [
+        -1.6,
+        1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        6.111968264953066e-18,
+        -2.309194310181312e-19,
+        -4.715294443460233e-19,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "blue": {
+      "center_m": [
+        -0.7205275419130863,
+        -0.37642813887604004,
+        0.08999996079982275
+      ],
+      "orientation_xyzw": [
+        -4.162209844413458e-10,
+        8.682861224653902e-08,
+        0.0066250425697221985,
+        0.9999780541646611
+      ],
+      "fully_inside": false
+    }
+  },
+  "recoveries": 3,
+  "last_delivery_sim_s": null,
+  "last_delivery_wall_s": null,
+  "mission_duration_sim_s": 87.68800000000002,
+  "mission_duration_wall_s": 87.71594429016113,
+  "peak_linear_m_s": 0.419999999974241,
+  "peak_angular_rad_s": 1.0499999996856915,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1348386266624797e-07,
+  "peak_guard_linear_m_s": 0.42,
+  "peak_guard_angular_rad_s": 1.05,
+  "minimum_robot_wall_clearance_m": 0.05239179730415344,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": []
+}
+Finished UTC 2026-12-12T13:04:16+00:00
+Exit 1

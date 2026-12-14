@@ -1,0 +1,17 @@
+Started UTC 2026-12-12T12:49:20+00:00
+Command scripts/project exec env ROS_DOMAIN_ID=75 python3 tests/control_runtime.py 
+Traceback (most recent call last):
+  File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux", line 61, in <module>
+    main()
+  File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux", line 55, in main
+    node.output.publish(Twist())
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+    self.__publisher.publish(msg)
+rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[ros2run]: Process exited with failure 1
+Nav ownership ignored simultaneous push commands and clamped both axes.
+Push ownership ignored simultaneous Nav2 commands.
+Stale push data stopped the outgoing drive while Nav2 data was arriving.
+Invalid command values and a lost ownership heartbeat produced zero drive.
+Finished UTC 2026-12-12T12:49:25+00:00
+Exit 0

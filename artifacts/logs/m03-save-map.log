@@ -1,0 +1,17 @@
+Started UTC 2026-12-09T16:13:58+00:00
+Command scripts/project save-map 
+[INFO] [1796832839.767908074] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796832839.768044482] [map_saver]: Creating
+[INFO] [1796832839.768106980] [map_saver]: Configuring
+[INFO] [1796832839.777444307] [map_saver]: Saving map from '/map' topic to 'ros2_ws/src/pushing_navigation/maps/competition' file
+[INFO] [1796832841.091505837] [map_io]: Received a 202 X 136 map @ 0.03 m/pix
+[INFO] [1796832841.123004204] [map_io]: Writing map occupancy data to ros2_ws/src/pushing_navigation/maps/competition.pgm
+[INFO] [1796832841.124539323] [map_io]: Writing map metadata to ros2_ws/src/pushing_navigation/maps/competition.yaml
+[INFO] [1796832841.124683505] [map_io]: Map saved
+[INFO] [1796832841.124694395] [map_saver]: Map saved successfully
+[INFO] [1796832841.125511699] [map_saver]: Destroying
+Finished UTC 2026-12-09T16:14:01+00:00
+Exit 0

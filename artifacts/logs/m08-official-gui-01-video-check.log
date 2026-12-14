@@ -1,0 +1,5 @@
+Started UTC 2026-12-12T13:55:18+00:00
+Command scripts/project exec python3 -c $'\nimport cv2\nvideo = cv2.VideoCapture("artifacts/videos/m08-official-gui-01.mp4")\ncount = int(video.get(cv2.CAP_PROP_FRAME_COUNT))\nfps = video.get(cv2.CAP_PROP_FPS)\nassert video.isOpened() and count > 4200 and 9.9 < fps < 10.1\nfor label, frame in (("start", 3), ("mid", count // 2), ("finish", count - 6)):\n    assert video.set(cv2.CAP_PROP_POS_FRAMES, frame)\n    ok, image = video.read()\n    assert ok and image.shape == (864, 1536, 3)\n    assert cv2.imwrite(f".runtime/recording/m08-gui-{label}.png", image)\nprint(f"{count} frames at {fps:.4f} fps, {count / fps:.2f} seconds, 1536 x 864")\n' 
+4307 frames at 10.0002 fps, 430.69 seconds, 1536 x 864
+Finished UTC 2026-12-12T13:55:18+00:00
+Exit 0

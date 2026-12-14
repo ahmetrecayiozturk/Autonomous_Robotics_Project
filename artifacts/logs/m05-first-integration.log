@@ -1,0 +1,10 @@
+Started UTC 2026-12-09T16:41:14+00:00
+Command scripts/project exec python3 tests/perception_runtime.py 
+official_start: expected ['blue'], observed ['blue'], samples 2
+between_blue_and_green: expected ['blue', 'green'], observed ['blue'], samples 6
+green_front: expected ['green'], observed ['green'], samples 7
+red_oblique: expected ['red'], observed ['red'], samples 6
+red_front: expected ['red'], observed ['red'], samples 8
+red_near: expected ['red'], observed ['red'], samples 6
+retreat_north: expected [], observed ['blue', 'green'], samples 8
+west_staging: expected ['green'], observed ['green'], samples 4

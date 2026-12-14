@@ -1,0 +1,44 @@
+Started UTC 2026-12-12T13:32:15+00:00
+Command scripts/project build --packages-select pushing_mission 
+Starting >>> pushing_mission
+Built target ament_cmake_python_symlink_pushing_mission_core
+running egg_info
+writing pushing_mission_core.egg-info/PKG-INFO
+writing dependency_links to pushing_mission_core.egg-info/dependency_links.txt
+writing top-level names to pushing_mission_core.egg-info/top_level.txt
+reading manifest file 'pushing_mission_core.egg-info/SOURCES.txt'
+writing manifest file 'pushing_mission_core.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_pushing_mission_core_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/pythonpath.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/pythonpath.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core-0.1.0-py3.12.egg-info/PKG-INFO
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core-0.1.0-py3.12.egg-info/top_level.txt
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core/__init__.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core/arena.py
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/lib/pushing_mission/cube_mission
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/ament_index/resource_index/package_run_dependencies/pushing_mission
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/ament_index/resource_index/parent_prefix_path/pushing_mission
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/path.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/environment/path.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/local_setup.bash
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/local_setup.sh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/local_setup.zsh
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/local_setup.dsv
+-- Symlinking: /project/ros2_ws/install/pushing_mission/share/pushing_mission/package.dsv
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/ament_index/resource_index/packages/pushing_mission
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/cmake/pushing_missionConfig.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/cmake/pushing_missionConfig-version.cmake
+-- Up-to-date symlink: /project/ros2_ws/install/pushing_mission/share/pushing_mission/package.xml
+Listing '/project/ros2_ws/install/pushing_mission/lib/python3.12/site-packages/pushing_mission_core'...
+Finished <<< pushing_mission [0.32s]
+
+Summary: 1 package finished [0.38s]
+Finished UTC 2026-12-12T13:32:16+00:00
+Exit 0

@@ -1,0 +1,39 @@
+Started UTC 2026-12-12T12:49:07+00:00
+Command scripts/project exec bash -c set\ -e\;\ python3\ tests/test_arena.py\;\ python3\ tests/test_robot.py\;\ python3\ tests/test_scoring.py\;\ python3\ tests/check_map.py\ --result\ .runtime/m08-checked-map.json\;\ rosdep\ check\ --from-paths\ ros2_ws/src\ --ignore-src\ --rosdistro\ jazzy\;\ python3\ -m\ py_compile\ tests/\*.py\ ros2_ws/src/pushing_mission/scripts/\{cube_mission\,command_mux\}\ ros2_ws/src/pushing_bringup/launch/competition.launch.py 
+test_boundary_faces_and_ground_height (__main__.ArenaTest.test_boundary_faces_and_ground_height) ... ok
+test_cubes_targets_and_start (__main__.ArenaTest.test_cubes_targets_and_start) ... ok
+test_inner_wall_endpoints (__main__.ArenaTest.test_inner_wall_endpoints) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+test_dimensions_and_pusher (__main__.RobotModelTest.test_dimensions_and_pusher) ... ok
+test_drive_and_scan_plane (__main__.RobotModelTest.test_drive_and_scan_plane) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.082s
+
+OK
+test_matching_target_and_entire_cube (__main__.ScoringTest.test_matching_target_and_entire_cube) ... ok
+test_orientation_changes_edge_outcome (__main__.ScoringTest.test_orientation_changes_edge_outcome) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+west: occupied return near 100.0% of known wall samples
+east: occupied return near 100.0% of known wall samples
+south: occupied return near 100.0% of known wall samples
+north: occupied return near 100.0% of known wall samples
+a_south: occupied return near 100.0% of known wall samples
+a_north: occupied return near 100.0% of known wall samples
+b_south: occupied return near 100.0% of known wall samples
+b_north: occupied return near 100.0% of known wall samples
+Free interior coverage 100.00% of 8004 samples
+Opening 1: 100.0% free in center lane
+Opening 2: 100.0% free in center lane
+Free fractions over all initial cube locations: {'red': 1.0, 'green': 1.0, 'blue': 1.0}
+All system dependencies have been satisfied
+Finished UTC 2026-12-12T12:49:09+00:00
+Exit 0

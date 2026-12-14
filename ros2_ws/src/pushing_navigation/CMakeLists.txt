@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(pushing_navigation)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY config maps rviz DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS scripts/explore_arena DESTINATION lib/${PROJECT_NAME})
+ament_package()

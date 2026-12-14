@@ -1,0 +1,4 @@
+*.pdf binary
+artifacts/logs/*.log -text whitespace=-blank-at-eol,-blank-at-eof
+*.pgm binary
+*.csv text eol=lf

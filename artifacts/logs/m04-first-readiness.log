@@ -1,0 +1,14 @@
+Started UTC 2026-12-09T16:19:22+00:00
+Command scripts/project validate m04 
+Traceback (most recent call last):
+  File "/project/tests/navigation_runtime.py", line 267, in <module>
+    main()
+  File "/project/tests/navigation_runtime.py", line 256, in main
+    initial_error = test.initialize()
+                    ^^^^^^^^^^^^^^^^^
+  File "/project/tests/navigation_runtime.py", line 122, in initialize
+    assert query.result().current_state.label == 'active'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Finished UTC 2026-12-09T16:19:24+00:00
+Exit 1

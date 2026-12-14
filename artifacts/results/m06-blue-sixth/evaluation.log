@@ -1,0 +1,68 @@
+Official spawn and all cube positions verified before start.
+{
+  "status": "FAIL",
+  "terminal": "SAFE_STOP",
+  "failure": "Nav2 failed: 6, ",
+  "expected": [
+    "blue"
+  ],
+  "delivered": {},
+  "final_poses": {
+    "green": {
+      "center_m": [
+        -1.6,
+        7.013984103031851e-19,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        -4.999574250739114e-18,
+        1.3367250396340377e-18,
+        1.2083087106688907e-18,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "red": {
+      "center_m": [
+        -1.6,
+        1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        6.111968264953066e-18,
+        -2.309194310181312e-19,
+        -4.715294443460233e-19,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "blue": {
+      "center_m": [
+        -0.7365409075047311,
+        -0.24393980532521975,
+        0.08999996080629505
+      ],
+      "orientation_xyzw": [
+        -8.655458265989738e-08,
+        9.822942469533073e-09,
+        -0.13240749438190527,
+        0.9911953669340359
+      ],
+      "fully_inside": false
+    }
+  },
+  "recoveries": 6,
+  "last_delivery_sim_s": null,
+  "last_delivery_wall_s": null,
+  "mission_duration_sim_s": 131.57,
+  "mission_duration_wall_s": 131.61477541923523,
+  "peak_linear_m_s": 0.4199999999754178,
+  "peak_angular_rad_s": 1.0499999997160006,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1638178938488153e-07,
+  "peak_guard_linear_m_s": 0.42,
+  "peak_guard_angular_rad_s": 1.05,
+  "minimum_robot_wall_clearance_m": 0.07823681831359863,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": []
+}

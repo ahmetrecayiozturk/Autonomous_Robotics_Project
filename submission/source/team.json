@@ -1,0 +1,20 @@
+{
+  "repository_url": "https://github.com/EmirhanKeven/Autonomous-Object-Pushing",
+  "students": [
+    {
+      "name": "Emirhan Keven",
+      "presentation_responsibility": "Robot design, simulation environment and SLAM mapping",
+      "contribution": null
+    },
+    {
+      "name": "Volkan Yılmaz",
+      "presentation_responsibility": "Navigation, localization and computer vision",
+      "contribution": null
+    },
+    {
+      "name": "Ahmet Recai Öztürk",
+      "presentation_responsibility": "Autonomous mission control, cube pushing and system testing",
+      "contribution": null
+    }
+  ]
+}

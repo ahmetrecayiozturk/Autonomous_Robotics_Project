@@ -1,0 +1,1783 @@
+Started UTC 2026-12-13T06:28:50+00:00
+Command timeout 240 docker build --progress=plain -t istun-pushing-public-audit:jazzy -f docker/Dockerfile.compatible docker 
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.compatible
+#1 transferring dockerfile: 1.06kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ros:jazzy-ros-base-noble
+#2 DONE 1.8s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/ros:jazzy-ros-base-noble@sha256:c7f97b40c5f31c00622bad14535a1fda6cc4d650f3c4c1b21e898cb68e68f75c
+#4 resolve docker.io/library/ros:jazzy-ros-base-noble@sha256:c7f97b40c5f31c00622bad14535a1fda6cc4d650f3c4c1b21e898cb68e68f75c done
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 0B / 28.10MB 0.2s
+#4 sha256:71696cae854a59320910440909260f6f2a81fa5e355240c3524755588ab48eb1 0B / 2.67kB 0.2s
+#4 sha256:95154af607b2dc3379fbc7517fd7a8998b8c7d05bb5f5e829142fb2cae9bdcfe 0B / 416.33kB 0.2s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 0B / 110.25MB 0.2s
+#4 sha256:71696cae854a59320910440909260f6f2a81fa5e355240c3524755588ab48eb1 2.67kB / 2.67kB 0.5s done
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 2.10MB / 28.10MB 0.8s
+#4 sha256:496e3cba336da59b133c6a7bd0e65327c8e6fc18ae9ca178b35d0d360bc89399 0B / 196B 0.2s
+#4 sha256:95154af607b2dc3379fbc7517fd7a8998b8c7d05bb5f5e829142fb2cae9bdcfe 416.33kB / 416.33kB 0.8s done
+#4 sha256:496e3cba336da59b133c6a7bd0e65327c8e6fc18ae9ca178b35d0d360bc89399 196B / 196B 0.4s done
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 0B / 120.77MB 0.2s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 4.19MB / 28.10MB 1.1s
+#4 sha256:e2bf4e6c659b718f64ac59c1a2fcad0e7be559e581fdcf6191da6529bc803e00 0B / 94.79kB 0.2s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 6.29MB / 28.10MB 1.7s
+#4 sha256:e2bf4e6c659b718f64ac59c1a2fcad0e7be559e581fdcf6191da6529bc803e00 94.79kB / 94.79kB 0.8s done
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 0B / 9.11MB 0.2s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 8.39MB / 28.10MB 2.3s
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 1.05MB / 9.11MB 0.8s
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 2.10MB / 9.11MB 1.4s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 10.49MB / 28.10MB 3.2s
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 3.15MB / 9.11MB 1.8s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 12.58MB / 28.10MB 3.9s
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 4.19MB / 9.11MB 2.3s
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 5.24MB / 9.11MB 2.6s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 6.29MB / 120.77MB 3.8s
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 6.29MB / 9.11MB 3.0s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 14.68MB / 28.10MB 4.8s
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 7.34MB / 9.11MB 3.5s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 5.24MB / 110.25MB 5.3s
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 8.39MB / 9.11MB 3.9s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 16.78MB / 28.10MB 5.9s
+#4 sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 9.11MB / 9.11MB 4.1s done
+#4 sha256:ed20268f5d16288a584877a72cd565ead48f258b7dcc76521ae4602c0a4fe6c6 0B / 683.38kB 0.2s
+#4 sha256:ed20268f5d16288a584877a72cd565ead48f258b7dcc76521ae4602c0a4fe6c6 683.38kB / 683.38kB 0.5s done
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 0B / 29.79MB 0.2s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 18.87MB / 28.10MB 6.8s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 12.58MB / 120.77MB 6.3s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 20.97MB / 28.10MB 7.7s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 2.10MB / 29.79MB 1.4s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 4.19MB / 29.79MB 2.3s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 23.07MB / 28.10MB 8.9s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 6.29MB / 29.79MB 3.2s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 11.53MB / 110.25MB 9.6s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 25.17MB / 28.10MB 9.9s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 18.87MB / 120.77MB 9.2s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 8.39MB / 29.79MB 3.9s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 10.49MB / 29.79MB 4.8s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 27.26MB / 28.10MB 11.4s
+#4 sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 28.10MB / 28.10MB 11.9s done
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 12.58MB / 29.79MB 5.7s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 17.83MB / 110.25MB 12.5s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 14.68MB / 29.79MB 6.6s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 25.17MB / 120.77MB 12.8s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 16.78MB / 29.79MB 7.5s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 24.12MB / 110.25MB 14.4s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 18.87MB / 29.79MB 8.3s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 20.97MB / 29.79MB 8.9s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 23.07MB / 29.79MB 9.5s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 25.17MB / 29.79MB 10.1s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 30.41MB / 110.25MB 17.0s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 27.26MB / 29.79MB 10.7s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 31.46MB / 120.77MB 16.5s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 29.36MB / 29.79MB 11.3s
+#4 sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 29.79MB / 29.79MB 11.5s done
+#4 extracting sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71
+#4 extracting sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71 0.4s done
+#4 extracting sha256:ed20268f5d16288a584877a72cd565ead48f258b7dcc76521ae4602c0a4fe6c6 0.0s done
+#4 extracting sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb
+#4 extracting sha256:cc59e4b6026ed06857c187f224edb4b46519c184bdab5ecc8ae4cd2341da64cb 0.1s done
+#4 extracting sha256:e2bf4e6c659b718f64ac59c1a2fcad0e7be559e581fdcf6191da6529bc803e00 done
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 36.70MB / 110.25MB 18.9s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 37.75MB / 120.77MB 18.8s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 42.99MB / 110.25MB 20.6s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 44.04MB / 120.77MB 20.3s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 49.28MB / 110.25MB 22.2s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 50.33MB / 120.77MB 21.8s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 55.57MB / 110.25MB 23.9s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 56.62MB / 120.77MB 23.3s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 61.87MB / 110.25MB 25.7s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 62.91MB / 120.77MB 24.8s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 69.21MB / 120.77MB 26.3s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 68.16MB / 110.25MB 27.5s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 75.50MB / 120.77MB 27.8s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 74.45MB / 110.25MB 29.1s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 81.79MB / 120.77MB 29.3s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 80.74MB / 110.25MB 30.9s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 88.08MB / 120.77MB 30.8s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 87.03MB / 110.25MB 32.9s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 94.37MB / 120.77MB 32.1s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 100.66MB / 120.77MB 33.5s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 93.32MB / 110.25MB 35.0s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 106.95MB / 120.77MB 34.8s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 99.61MB / 110.25MB 37.1s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 113.25MB / 120.77MB 36.3s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 119.54MB / 120.77MB 37.8s
+#4 sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 120.77MB / 120.77MB 38.1s done
+#4 extracting sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 105.91MB / 110.25MB 39.2s
+#4 sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 110.25MB / 110.25MB 40.0s done
+#4 extracting sha256:679a9532c445256e8fbbfb403d9cdfbe0e7a86e40c6b764b6f42e1586e6eaa71 2.3s done
+#4 DONE 41.3s
+
+#4 [1/2] FROM docker.io/library/ros:jazzy-ros-base-noble@sha256:c7f97b40c5f31c00622bad14535a1fda6cc4d650f3c4c1b21e898cb68e68f75c
+#4 extracting sha256:496e3cba336da59b133c6a7bd0e65327c8e6fc18ae9ca178b35d0d360bc89399 done
+#4 extracting sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa
+#4 extracting sha256:421e68bf1bb5cfe02ede68d0563bf315f8aa1cca8a79656e07b794d5b72128aa 0.9s done
+#4 DONE 42.2s
+
+#4 [1/2] FROM docker.io/library/ros:jazzy-ros-base-noble@sha256:c7f97b40c5f31c00622bad14535a1fda6cc4d650f3c4c1b21e898cb68e68f75c
+#4 extracting sha256:95154af607b2dc3379fbc7517fd7a8998b8c7d05bb5f5e829142fb2cae9bdcfe done
+#4 extracting sha256:71696cae854a59320910440909260f6f2a81fa5e355240c3524755588ab48eb1 done
+#4 extracting sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5
+#4 extracting sha256:104d04e91517bd897a70df5ac3db1cded5042c9b2fe5054c347aa80e2cbc52d5 0.5s done
+#4 DONE 42.7s
+
+#5 [2/2] RUN apt-get update     && apt-get install -y --no-install-recommends       build-essential git pkg-config qtbase5-dev libceres-dev libsuitesparse-dev       liblapack-dev libboost-all-dev libeigen3-dev libtbb-dev       python3-colcon-common-extensions python3-rosdep python3-opencv python3-scipy python3-matplotlib       ros-jazzy-ros-gz ros-jazzy-navigation2 ros-jazzy-nav2-bringup       ros-jazzy-slam-toolbox ros-jazzy-rviz2 ros-jazzy-robot-state-publisher       ros-jazzy-xacro ros-jazzy-cv-bridge ros-jazzy-rosidl-default-generators       ros-jazzy-rmw-fastrtps-cpp ros-jazzy-ament-lint-auto ros-jazzy-ament-cmake-gtest       ros-jazzy-ament-cmake-uncrustify ros-jazzy-ament-cmake-flake8 ros-jazzy-ament-cmake-cpplint       ros-jazzy-launch-testing     && if [ ! -f /etc/ros/rosdep/sources.list.d/20-default.list ]; then rosdep init; fi     && rosdep update --rosdistro jazzy     && rm -rf /var/lib/apt/lists/*
+#5 0.339 Get:1 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+#5 0.421 Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+#5 0.709 Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+#5 0.815 Get:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+#5 0.917 Get:5 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+#5 0.947 Get:6 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+#5 1.065 Get:7 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1615 kB]
+#5 1.492 Get:8 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+#5 1.949 Get:9 http://packages.ros.org/ros2/ubuntu noble InRelease [4679 B]
+#5 2.062 Get:10 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2442 kB]
+#5 2.353 Get:11 http://packages.ros.org/ros2/ubuntu noble/main Sources [2278 kB]
+#5 2.405 Get:12 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [68.4 kB]
+#5 2.406 Get:13 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1645 kB]
+#5 6.990 Get:14 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+#5 7.047 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.2 kB]
+#5 7.068 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2234 kB]
+#5 7.549 Get:17 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1915 kB]
+#5 7.891 Get:18 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2565 kB]
+#5 8.303 Get:19 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.3 kB]
+#5 8.309 Get:20 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+#5 8.312 Get:21 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+#5 10.19 Get:22 http://packages.ros.org/ros2/ubuntu noble/main amd64 Packages [2154 kB]
+#5 13.32 Fetched 39.3 MB in 13s (2979 kB/s)
+#5 13.32 Reading package lists...
+#5 14.14 Reading package lists...
+#5 14.73 Building dependency tree...
+#5 14.88 Reading state information...
+#5 15.06 build-essential is already the newest version (12.10ubuntu1).
+#5 15.06 git is already the newest version (1:2.43.0-1ubuntu7.5).
+#5 15.06 pkg-config is already the newest version (1.8.1-2build1).
+#5 15.06 pkg-config set to manually installed.
+#5 15.06 libeigen3-dev is already the newest version (3.4.0-4build0.1).
+#5 15.06 libeigen3-dev set to manually installed.
+#5 15.06 python3-colcon-common-extensions is already the newest version (0.3.0-100).
+#5 15.06 python3-rosdep is already the newest version (0.27.0-1).
+#5 15.06 ros-jazzy-robot-state-publisher is already the newest version (3.3.4-1noble.20261105.103958).
+#5 15.06 ros-jazzy-robot-state-publisher set to manually installed.
+#5 15.06 ros-jazzy-rosidl-default-generators is already the newest version (1.6.1-1noble.20261105.052201).
+#5 15.06 ros-jazzy-rosidl-default-generators set to manually installed.
+#5 15.06 ros-jazzy-rmw-fastrtps-cpp is already the newest version (8.4.5-1noble.20261105.065411).
+#5 15.06 ros-jazzy-rmw-fastrtps-cpp set to manually installed.
+#5 15.06 ros-jazzy-ament-lint-auto is already the newest version (0.17.5-1noble.20261025.225944).
+#5 15.06 ros-jazzy-ament-lint-auto set to manually installed.
+#5 15.06 ros-jazzy-ament-cmake-gtest is already the newest version (2.5.7-1noble.20261025.230436).
+#5 15.06 ros-jazzy-ament-cmake-gtest set to manually installed.
+#5 15.06 ros-jazzy-ament-cmake-uncrustify is already the newest version (0.17.5-1noble.20261031.121002).
+#5 15.06 ros-jazzy-ament-cmake-uncrustify set to manually installed.
+#5 15.06 ros-jazzy-ament-cmake-flake8 is already the newest version (0.17.5-1noble.20261025.225921).
+#5 15.06 ros-jazzy-ament-cmake-flake8 set to manually installed.
+#5 15.06 ros-jazzy-ament-cmake-cpplint is already the newest version (0.17.5-1noble.20261025.230429).
+#5 15.06 ros-jazzy-ament-cmake-cpplint set to manually installed.
+#5 15.06 ros-jazzy-launch-testing is already the newest version (3.4.13-1noble.20261025.202303).
+#5 15.06 ros-jazzy-launch-testing set to manually installed.
+#5 15.06 The following additional packages will be installed:
+#5 15.06   autoconf automake autotools-dev blt bsdutils comerr-dev cpp-13
+#5 15.06   cpp-13-x86-64-linux-gnu cppzmq-dev default-libmysqlclient-dev fonts-lyx
+#5 15.06   fonts-open-sans freeglut3-dev g++-13 g++-13-x86-64-linux-gnu gcc-13
+#5 15.06   gcc-13-base gcc-13-x86-64-linux-gnu gdal-data gdal-plugins gfortran-13
+#5 15.06   gfortran-13-x86-64-linux-gnu gir1.2-glib-2.0 gir1.2-ibus-1.0 glslang-dev
+#5 15.06   glslc graphicsmagick-libmagick-dev-compat hdf5-helpers hicolor-icon-theme
+#5 15.06   ibverbs-providers icu-devtools iso-codes krb5-multidev libaec-dev libaec0
+#5 15.06   libamd-comgr2 libamd3 libamdhip64-5 libaom-dev libarmadillo-dev
+#5 15.06   libarmadillo12 libarpack2-dev libarpack2t64 libasound2-data libasound2-dev
+#5 15.06   libasound2t64 libass9 libassimp-dev libassimp5 libasyncns0 libavahi-client3
+#5 15.06   libavahi-common-data libavahi-common3 libavc1394-0 libavcodec-dev
+#5 15.06   libavcodec60 libavdevice-dev libavdevice60 libavfilter-dev libavfilter9
+#5 15.06   libavformat-dev libavformat60 libavutil-dev libavutil58 libbenchmark-dev
+#5 15.06   libbenchmark1.8.3 libblas-dev libblkid-dev libblkid1 libblosc-dev libblosc1
+#5 15.06   libbluray2 libboost-atomic-dev libboost-atomic1.83-dev libboost-atomic1.83.0
+#5 15.06   libboost-chrono-dev libboost-chrono1.83-dev libboost-chrono1.83.0t64
+#5 15.06   libboost-container-dev libboost-container1.83-dev libboost-container1.83.0
+#5 15.06   libboost-context-dev libboost-context1.83-dev libboost-context1.83.0
+#5 15.06   libboost-coroutine-dev libboost-coroutine1.83-dev libboost-coroutine1.83.0
+#5 15.06   libboost-date-time-dev libboost-date-time1.83-dev libboost-date-time1.83.0
+#5 15.06   libboost-dev libboost-exception-dev libboost-exception1.83-dev
+#5 15.06   libboost-fiber-dev libboost-fiber1.83-dev libboost-fiber1.83.0
+#5 15.06   libboost-filesystem-dev libboost-filesystem1.83-dev
+#5 15.06   libboost-filesystem1.83.0 libboost-graph-dev libboost-graph-parallel-dev
+#5 15.06   libboost-graph-parallel1.83-dev libboost-graph-parallel1.83.0
+#5 15.06   libboost-graph1.83-dev libboost-graph1.83.0 libboost-iostreams-dev
+#5 15.06   libboost-iostreams1.83-dev libboost-iostreams1.83.0 libboost-json-dev
+#5 15.06   libboost-json1.83-dev libboost-json1.83.0 libboost-locale-dev
+#5 15.06   libboost-locale1.83-dev libboost-locale1.83.0 libboost-log-dev
+#5 15.06   libboost-log1.83-dev libboost-log1.83.0 libboost-math-dev
+#5 15.06   libboost-math1.83-dev libboost-math1.83.0 libboost-mpi-dev
+#5 15.06   libboost-mpi-python-dev libboost-mpi-python1.83-dev
+#5 15.06   libboost-mpi-python1.83.0 libboost-mpi1.83-dev libboost-mpi1.83.0
+#5 15.06   libboost-nowide-dev libboost-nowide1.83-dev libboost-nowide1.83.0
+#5 15.06   libboost-numpy-dev libboost-numpy1.83-dev libboost-numpy1.83.0
+#5 15.06   libboost-program-options-dev libboost-program-options1.83-dev
+#5 15.06   libboost-program-options1.83.0 libboost-python-dev libboost-python1.83-dev
+#5 15.06   libboost-python1.83.0 libboost-random-dev libboost-random1.83-dev
+#5 15.06   libboost-random1.83.0 libboost-regex-dev libboost-regex1.83-dev
+#5 15.06   libboost-regex1.83.0 libboost-serialization-dev
+#5 15.06   libboost-serialization1.83-dev libboost-serialization1.83.0
+#5 15.06   libboost-stacktrace-dev libboost-stacktrace1.83-dev
+#5 15.06   libboost-stacktrace1.83.0 libboost-system-dev libboost-system1.83-dev
+#5 15.06   libboost-system1.83.0 libboost-test-dev libboost-test1.83-dev
+#5 15.06   libboost-test1.83.0 libboost-thread-dev libboost-thread1.83-dev
+#5 15.06   libboost-thread1.83.0 libboost-timer-dev libboost-timer1.83-dev
+#5 15.06   libboost-timer1.83.0 libboost-tools-dev libboost-type-erasure-dev
+#5 15.06   libboost-type-erasure1.83-dev libboost-type-erasure1.83.0 libboost-url-dev
+#5 15.06   libboost-url1.83-dev libboost-url1.83.0 libboost-wave-dev
+#5 15.06   libboost-wave1.83-dev libboost-wave1.83.0 libboost1.83-dev
+#5 15.06   libboost1.83-tools-dev libbrotli-dev libbs2b0 libbsd-dev libbtf2 libbz2-dev
+#5 15.06   libcaca0 libcairo-gobject2 libcamd3 libcap-dev libcap2-bin libcbor0.10
+#5 15.06   libccd-dev libccd2 libccolamd3 libcdio-cdda2t64 libcdio-paranoia2t64
+#5 15.06   libcdio19t64 libceres4t64 libcfitsio-dev libcfitsio10t64 libcharls2
+#5 15.06   libcholmod5 libchromaprint1 libcjson1 libclang1-18 libcli11-dev
+#5 15.06   libcodec2-1.2 libcolamd3 libcups2t64 libcurl4-openssl-dev libcxsparse4
+#5 15.06   libdav1d-dev libdav1d7 libdbus-1-3 libdbus-1-dev libdc1394-25 libdc1394-dev
+#5 15.06   libde265-0 libde265-dev libdecor-0-0 libdecor-0-dev libdeflate-dev
+#5 15.06   libdouble-conversion3 libdraco8 libdrm-amdgpu1 libdrm-common libdrm-dev
+#5 15.06   libdrm-intel1 libdrm-nouveau2 libdrm-radeon1 libdrm2 libdw-dev libdw1t64
+#5 15.06   libedit2 libegl-dev libegl-mesa0 libegl1 libelf-dev libelf1t64 libevdev2
+#5 15.06   libevent-2.1-7t64 libevent-core-2.1-7t64 libevent-dev
+#5 15.06   libevent-extra-2.1-7t64 libevent-openssl-2.1-7t64 libevent-pthreads-2.1-7t64
+#5 15.06   libexif-dev libexif12 libexpected-dev libfabric1 libfcl-dev libfcl0.7
+#5 15.06   libffi-dev libfftw3-double3 libfido2-1 libflac12t64 libflann-dev libflann1.9
+#5 15.06   libflite1 libfreeimage-dev libfreeimage3 libfreetype-dev libfreexl-dev
+#5 15.06   libfreexl1 libfyba-dev libfyba0t64 libgbm-dev libgbm1 libgcc-13-dev
+#5 15.06   libgdal-dev libgdal34t64 libgdcm-dev libgdcm3.0t64 libgdk-pixbuf-2.0-0
+#5 15.06   libgdk-pixbuf2.0-common libgeographiclib-dev libgeographiclib26
+#5 15.06   libgeos-c1t64 libgeos-dev libgeos3.12.1t64 libgeotiff-dev libgeotiff5
+#5 15.06   libgflags-dev libgflags2.2 libgfortran-13-dev libgif-dev libgif7
+#5 15.06   libgirepository-2.0-0 libgl-dev libgl1 libgl1-mesa-dev libgl1-mesa-dri
+#5 15.06   libgl2ps1.4 libgles-dev libgles1 libgles2 libglew-dev libglew2.2
+#5 15.06   libglib2.0-bin libglib2.0-data libglib2.0-dev libglib2.0-dev-bin
+#5 15.06   libglu1-mesa libglu1-mesa-dev libglut-dev libglut3.12 libglvnd-core-dev
+#5 15.06   libglvnd-dev libglvnd0 libglx-dev libglx-mesa0 libglx0 libgme0
+#5 15.06   libgoogle-glog-dev libgoogle-glog0v6t64 libgphoto2-6t64 libgphoto2-dev
+#5 15.06   libgphoto2-port12t64 libgraphics-magick-perl libgraphicsmagick++-q16-12t64
+#5 15.06   libgraphicsmagick++1-dev libgraphicsmagick-q16-3t64 libgraphicsmagick1-dev
+#5 15.06   libgsm1 libgssrpc4t64 libgstreamer-plugins-base1.0-0 libgstreamer1.0-0
+#5 15.06   libgts-dev libgudev-1.0-0 libhdf4-0-alt libhdf4-alt-dev libhdf5-103-1t64
+#5 15.06   libhdf5-cpp-103-1t64 libhdf5-dev libhdf5-fortran-102t64 libhdf5-hl-100t64
+#5 15.06   libhdf5-hl-cpp-100t64 libhdf5-hl-fortran-100t64 libhdf5-mpi-dev
+#5 15.06   libhdf5-openmpi-103-1t64 libhdf5-openmpi-cpp-103-1t64 libhdf5-openmpi-dev
+#5 15.06   libhdf5-openmpi-fortran-102t64 libhdf5-openmpi-hl-100t64
+#5 15.06   libhdf5-openmpi-hl-cpp-100t64 libhdf5-openmpi-hl-fortran-100t64 libheif-dev
+#5 15.06   libheif-plugin-aomdec libheif1 libhsa-runtime64-1 libhsakmt1 libhwloc-dev
+#5 15.06   libhwloc-plugins libhwloc15 libhwy-dev libhwy1t64 libibus-1.0-5
+#5 15.06   libibus-1.0-dev libibverbs-dev libibverbs1 libice-dev libicu-dev libicu74
+#5 15.06   libiec61883-0 libimagequant0 libimath-3-1-29t64 libimath-dev libinput-bin
+#5 15.06   libinput10 libjack-jackd2-0 libjbig-dev libjpeg-dev libjpeg-turbo8-dev
+#5 15.06   libjpeg8-dev libjs-jquery-ui libjson-c-dev libjson-c5 libjsoncpp-dev
+#5 15.06   libjxl-dev libjxl0.7 libjxr0t64 libkadm5clnt-mit12 libkadm5srv-mit12
+#5 15.06   libkdb5-10t64 libklu2 libkml-dev libkmlbase1t64 libkmlconvenience1t64
+#5 15.06   libkmldom1t64 libkmlengine1t64 libkmlregionator1t64 libkmlxsd1t64
+#5 15.06   libkrb5-dev liblbfgsb0 liblcms2-2 liblcms2-dev libldl3 liblept5 liblerc-dev
+#5 15.06   liblilv-0-0 libllvm17t64 libllvm18 libllvm20 libltdl-dev liblzma-dev
+#5 15.06   libmbedcrypto7t64 libmd-dev libmd4c0 libminizip-dev libminizip1t64
+#5 15.06   libmount-dev libmount1 libmp3lame0 libmpg123-0t64 libmtdev1t64 libmunge2
+#5 15.06   libmysofa1 libmysqlclient-dev libmysqlclient21 libnanoflann-dev libncurses6
+#5 15.06   libnetcdf-dev libnetcdf19t64 libnl-3-200 libnl-3-dev libnl-route-3-200
+#5 15.06   libnl-route-3-dev libnorm-dev libnorm1t64 libnspr4 libnss3 libnuma-dev
+#5 15.06   liboctomap-dev liboctomap1.9t64 libodbc2 libodbccr2 libodbcinst2 libode-dev
+#5 15.06   libode8t64 libogdi-dev libogdi4.1 libogg-dev libogg0 libogre-1.9-dev
+#5 15.06   libogre-1.9.0t64 libomp-18-dev libomp-dev libomp5-18 libopenal-data
+#5 15.06   libopenal1 libopencv-calib3d-dev libopencv-calib3d406t64
+#5 15.06   libopencv-contrib-dev libopencv-contrib406t64 libopencv-core-dev
+#5 15.06   libopencv-core406t64 libopencv-dev libopencv-dnn-dev libopencv-dnn406t64
+#5 15.06   libopencv-features2d-dev libopencv-features2d406t64 libopencv-flann-dev
+#5 15.06   libopencv-flann406t64 libopencv-highgui-dev libopencv-highgui406t64
+#5 15.06   libopencv-imgcodecs-dev libopencv-imgcodecs406t64 libopencv-imgproc-dev
+#5 15.06   libopencv-imgproc406t64 libopencv-ml-dev libopencv-ml406t64
+#5 15.06   libopencv-objdetect-dev libopencv-objdetect406t64 libopencv-photo-dev
+#5 15.06   libopencv-photo406t64 libopencv-shape-dev libopencv-shape406t64
+#5 15.06   libopencv-stitching-dev libopencv-stitching406t64 libopencv-superres-dev
+#5 15.06   libopencv-superres406t64 libopencv-video-dev libopencv-video406t64
+#5 15.06   libopencv-videoio-dev libopencv-videoio406t64 libopencv-videostab-dev
+#5 15.06   libopencv-videostab406t64 libopencv-viz-dev libopencv-viz406t64
+#5 15.06   libopenexr-3-1-30 libopenexr-dev libopengl-dev libopengl0 libopenjp2-7
+#5 15.06   libopenjp2-7-dev libopenmpi-dev libopenmpi3t64 libopenmpt0t64 libopus0
+#5 15.06   liborc-0.4-0t64 libparu0 libpciaccess-dev libpciaccess0 libpcre16-3
+#5 15.06   libpcre2-16-0 libpcre2-32-0 libpcre2-dev libpcre2-posix3 libpcre3
+#5 15.06   libpcre3-dev libpcre32-3 libpcrecpp0v5 libpgm-5.3-0t64 libpgm-dev
+#5 15.06   libplacebo338 libpmix-dev libpmix2t64 libpng-dev libpocketsphinx3
+#5 15.06   libpoco-dev libpocoactiverecord80t64 libpococrypto80t64 libpocodata80t64
+#5 15.06   libpocodatamysql80t64 libpocodataodbc80t64 libpocodatapostgresql80t64
+#5 15.06   libpocodatasqlite80t64 libpocoencodings80t64 libpocofoundation80t64
+#5 15.06   libpocojson80t64 libpocojwt80t64 libpocomongodb80t64 libpoconet80t64
+#5 15.06   libpoconetssl80t64 libpocoredis80t64 libpocoutil80t64 libpocoxml80t64
+#5 15.06   libpocozip80t64 libpoppler-dev libpoppler-private-dev libpoppler134
+#5 15.06   libpostproc-dev libpostproc57 libpq-dev libpq5 libproj-dev libproj25
+#5 15.06   libprotobuf-dev libprotobuf-lite32t64 libprotobuf32t64 libprotoc-dev
+#5 15.06   libprotoc32t64 libpsm-infinipath1 libpsm2-2 libpthread-stubs0-dev
+#5 15.06   libpugixml-dev libpugixml1v5 libpulse-dev libpulse-mainloop-glib0 libpulse0
+#5 15.06   libpyside2-dev libpyside2-py3-5.15t64 libqhull-dev libqhull-r8.0 libqhull8.0
+#5 15.06   libqhullcpp8.0 libqt5charts5 libqt5concurrent5t64 libqt5core5t64
+#5 15.06   libqt5dbus5t64 libqt5designer5 libqt5gui5t64 libqt5help5 libqt5location5
+#5 15.06   libqt5location5-plugins libqt5network5t64 libqt5opengl5t64
+#5 15.06   libqt5positioning5 libqt5positioning5-plugins libqt5positioningquick5
+#5 15.06   libqt5printsupport5t64 libqt5qml5 libqt5qmlmodels5 libqt5qmlworkerscript5
+#5 15.06   libqt5quick5 libqt5quickcontrols2-5 libqt5quickparticles5 libqt5quickshapes5
+#5 15.06   libqt5quicktemplates2-5 libqt5quicktest5 libqt5quickwidgets5
+#5 15.06   libqt5serialport5 libqt5sql5t64 libqt5svg5 libqt5test5t64 libqt5widgets5t64
+#5 15.06   libqt5xml5t64 librabbitmq4 libraqm0 librav1e0 libraw1394-11 libraw1394-dev
+#5 15.06   libraw23t64 librbio4 librdmacm1t64 librist4 librsvg2-2 librttopo-dev
+#5 15.06   librttopo1 librubberband2 libruby libruby3.2 libsamplerate0
+#5 15.06   libsamplerate0-dev libsdl2-2.0-0 libsdl2-dev libselinux1-dev
+#5 15.06   libsensors-config libsensors5 libsepol-dev libserd-0-0 libshaderc-dev
+#5 15.06   libshaderc1 libsharpyuv-dev libshiboken2-dev libshiboken2-py3-5.15t64
+#5 15.06   libshine3 libslang2 libsm-dev libsmartcols1 libsnappy1v5 libsndfile1
+#5 15.06   libsndio-dev libsndio7.0 libsocket++1 libsodium-dev libsodium23 libsord-0-0
+#5 15.06   libsoxr0 libspatialite-dev libspatialite8t64 libspeex1 libspex2
+#5 15.06   libsphinxbase3t64 libspqr4 libsratom-0-0 libsrt1.5-gnutls libssh-gcrypt-4
+#5 15.06   libstdc++-13-dev libsuitesparse-mongoose3 libsuitesparseconfig7
+#5 15.06   libsuperlu-dev libsuperlu6 libsvtav1enc1d1 libswresample-dev libswresample4
+#5 15.06   libswscale-dev libswscale7 libsz2 libtbb12 libtbbbind-2-5 libtbbmalloc2
+#5 15.06   libtcl8.6 libtesseract5 libtheora-dev libtheora0 libtiff-dev libtiff6
+#5 15.06   libtiffxx6 libtirpc-common libtirpc-dev libtirpc3t64 libtk8.6 libtwolame0
+#5 15.06   libucx0 libudev-dev libudfread0 libumfpack6 libunibreak5 libunwind-dev
+#5 15.06   libunwind8 liburdfdom-dev liburdfdom-headers-dev liburdfdom-model-state4.0
+#5 15.06   liburdfdom-model4.0 liburdfdom-sensor4.0 liburdfdom-world4.0
+#5 15.06   liburiparser-dev liburiparser1 libusb-1.0-0 libuuid1 libva-drm2 libva-x11-2
+#5 15.06   libva2 libvdpau1 libvidstab1.1 libvorbis0a libvorbisenc2 libvorbisfile3
+#5 15.06   libvpl2 libvpx9 libvtk9.1t64 libvulkan-dev libvulkan1 libwacom-common
+#5 15.06   libwacom9 libwayland-bin libwayland-client0 libwayland-cursor0
+#5 15.06   libwayland-dev libwayland-egl1 libwayland-server0 libwebp-dev
+#5 15.06   libwebpdecoder3 libwebpdemux2 libwebpmux3 libwmf-0.2-7 libwmf-dev
+#5 15.06   libwmflite-0.2-7 libx11-dev libx11-xcb-dev libx11-xcb1 libx264-164
+#5 15.06   libx265-199 libx265-dev libxau-dev libxaw7-dev libxcb-dri3-0 libxcb-glx0
+#5 15.06   libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-present0 libxcb-randr0
+#5 15.06   libxcb-randr0-dev libxcb-render-util0 libxcb-render0-dev libxcb-shape0
+#5 15.06   libxcb-sync1 libxcb-util1 libxcb-xfixes0 libxcb-xinerama0 libxcb-xinput0
+#5 15.06   libxcb-xkb1 libxcb1-dev libxcursor-dev libxcursor1 libxdmcp-dev
+#5 15.06   libxerces-c-dev libxerces-c3.2t64 libxext-dev libxfixes-dev libxfixes3
+#5 15.06   libxft2 libxi-dev libxi6 libxinerama-dev libxinerama1 libxkbcommon-dev
+#5 15.06   libxkbcommon-x11-0 libxkbcommon0 libxml2-dev libxmu-dev libxmu-headers
+#5 15.06   libxnvctrl0 libxpm-dev libxrandr-dev libxrandr2 libxrender-dev libxshmfence1
+#5 15.06   libxsimd-dev libxss-dev libxss1 libxt-dev libxtensor-dev libxv-dev libxv1
+#5 15.06   libxvidcore4 libxxf86vm-dev libxxf86vm1 libzimg2 libzip-dev libzip4t64
+#5 15.06   libzix-0-0 libzmq3-dev libzmq5 libzvbi-common libzvbi0t64 libzzip-0-13t64
+#5 15.06   libzzip-dev m4 mesa-libgallium mount mpi-default-bin mpi-default-dev
+#5 15.06   mysql-common nlohmann-json3-dev ocl-icd-libopencl1 openmpi-bin
+#5 15.06   openmpi-common openssh-client proj-data protobuf-compiler pyqt5-dev
+#5 15.06   python-matplotlib-data python3-appdirs python3-attr python3-brotli
+#5 15.06   python3-contourpy python3-cycler python3-decorator python3-fonttools
+#5 15.06   python3-fs python3-jinja2 python3-kiwisolver python3-lz4 python3-markupsafe
+#5 15.06   python3-mpmath python3-pil python3-pil.imagetk python3-protobuf
+#5 15.06   python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.sip python3-pyside2.qtcore
+#5 15.06   python3-pyside2.qtgui python3-pyside2.qtsvg python3-pyside2.qtwidgets
+#5 15.06   python3-sip python3-sip-dev python3-sympy python3-tk python3-typeguard
+#5 15.06   python3-tz python3-ufolib2 python3-unicodedata2
+#5 15.06   qml-module-qt-labs-folderlistmodel qml-module-qt-labs-platform
+#5 15.06   qml-module-qt-labs-settings qml-module-qtcharts
+#5 15.06   qml-module-qtgraphicaleffects qml-module-qtlocation qml-module-qtpositioning
+#5 15.06   qml-module-qtqml qml-module-qtqml-models2 qml-module-qtquick-controls
+#5 15.06   qml-module-qtquick-controls2 qml-module-qtquick-dialogs
+#5 15.06   qml-module-qtquick-extras qml-module-qtquick-layouts
+#5 15.06   qml-module-qtquick-privatewidgets qml-module-qtquick-templates2
+#5 15.06   qml-module-qtquick-window2 qml-module-qtquick2 qt5-qmake qt5-qmake-bin
+#5 15.06   qt5-qmltooling-plugins qtbase5-dev-tools qtchooser qtdeclarative5-dev
+#5 15.06   qtdeclarative5-dev-tools qtquickcontrols2-5-dev rake rapidjson-dev
+#5 15.06   ros-jazzy-actuator-msgs ros-jazzy-angles ros-jazzy-backward-ros
+#5 15.06   ros-jazzy-behaviortree-cpp ros-jazzy-bond ros-jazzy-bondcpp
+#5 15.06   ros-jazzy-compressed-depth-image-transport
+#5 15.06   ros-jazzy-compressed-image-transport ros-jazzy-control-msgs
+#5 15.06   ros-jazzy-control-toolbox ros-jazzy-controller-interface
+#5 15.06   ros-jazzy-costmap-queue ros-jazzy-diagnostic-updater
+#5 15.06   ros-jazzy-diff-drive-controller ros-jazzy-dwb-core ros-jazzy-dwb-critics
+#5 15.06   ros-jazzy-dwb-msgs ros-jazzy-dwb-plugins ros-jazzy-filters
+#5 15.06   ros-jazzy-generate-parameter-library ros-jazzy-generate-parameter-library-py
+#5 15.06   ros-jazzy-geographic-msgs ros-jazzy-gps-msgs ros-jazzy-gz-cmake-vendor
+#5 15.06   ros-jazzy-gz-common-vendor ros-jazzy-gz-dartsim-vendor
+#5 15.06   ros-jazzy-gz-fuel-tools-vendor ros-jazzy-gz-gui-vendor
+#5 15.06   ros-jazzy-gz-math-vendor ros-jazzy-gz-msgs-vendor
+#5 15.06   ros-jazzy-gz-ogre-next-vendor ros-jazzy-gz-physics-vendor
+#5 15.06   ros-jazzy-gz-plugin-vendor ros-jazzy-gz-rendering-vendor
+#5 15.06   ros-jazzy-gz-sensors-vendor ros-jazzy-gz-sim-vendor
+#5 15.06   ros-jazzy-gz-tools-vendor ros-jazzy-gz-transport-vendor
+#5 15.06   ros-jazzy-gz-utils-vendor ros-jazzy-hardware-interface
+#5 15.06   ros-jazzy-image-transport ros-jazzy-image-transport-plugins
+#5 15.06   ros-jazzy-interactive-markers ros-jazzy-joint-limits
+#5 15.06   ros-jazzy-joint-state-broadcaster ros-jazzy-joint-state-publisher
+#5 15.06   ros-jazzy-laser-geometry ros-jazzy-libcurl-vendor ros-jazzy-map-msgs
+#5 15.06   ros-jazzy-marine-acoustic-msgs ros-jazzy-nav-2d-msgs ros-jazzy-nav-2d-utils
+#5 15.06   ros-jazzy-nav2-amcl ros-jazzy-nav2-behavior-tree ros-jazzy-nav2-behaviors
+#5 15.06   ros-jazzy-nav2-bt-navigator ros-jazzy-nav2-collision-monitor
+#5 15.06   ros-jazzy-nav2-common ros-jazzy-nav2-constrained-smoother
+#5 15.06   ros-jazzy-nav2-controller ros-jazzy-nav2-core ros-jazzy-nav2-costmap-2d
+#5 15.06   ros-jazzy-nav2-dwb-controller ros-jazzy-nav2-graceful-controller
+#5 15.06   ros-jazzy-nav2-lifecycle-manager ros-jazzy-nav2-map-server
+#5 15.06   ros-jazzy-nav2-minimal-tb3-sim ros-jazzy-nav2-minimal-tb4-description
+#5 15.06   ros-jazzy-nav2-minimal-tb4-sim ros-jazzy-nav2-mppi-controller
+#5 15.06   ros-jazzy-nav2-msgs ros-jazzy-nav2-navfn-planner ros-jazzy-nav2-planner
+#5 15.06   ros-jazzy-nav2-regulated-pure-pursuit-controller
+#5 15.06   ros-jazzy-nav2-rotation-shim-controller ros-jazzy-nav2-route
+#5 15.06   ros-jazzy-nav2-rviz-plugins ros-jazzy-nav2-simple-commander
+#5 15.06   ros-jazzy-nav2-smac-planner ros-jazzy-nav2-smoother
+#5 15.06   ros-jazzy-nav2-theta-star-planner ros-jazzy-nav2-util
+#5 15.06   ros-jazzy-nav2-velocity-smoother ros-jazzy-nav2-voxel-grid
+#5 15.06   ros-jazzy-nav2-waypoint-follower ros-jazzy-ompl ros-jazzy-opennav-docking
+#5 15.06   ros-jazzy-opennav-docking-bt ros-jazzy-opennav-docking-core
+#5 15.06   ros-jazzy-pal-statistics ros-jazzy-pal-statistics-msgs
+#5 15.06   ros-jazzy-parameter-traits ros-jazzy-point-cloud-transport
+#5 15.06   ros-jazzy-python-qt-binding ros-jazzy-qt-gui ros-jazzy-qt-gui-cpp
+#5 15.06   ros-jazzy-qt-gui-py-common ros-jazzy-realtime-tools
+#5 15.06   ros-jazzy-resource-retriever ros-jazzy-robot-localization
+#5 15.06   ros-jazzy-ros-gz-bridge ros-jazzy-ros-gz-image ros-jazzy-ros-gz-interfaces
+#5 15.06   ros-jazzy-ros-gz-sim ros-jazzy-ros-gz-sim-demos ros-jazzy-rqt-gui
+#5 15.06   ros-jazzy-rqt-gui-cpp ros-jazzy-rqt-gui-py ros-jazzy-rqt-image-view
+#5 15.06   ros-jazzy-rqt-plot ros-jazzy-rqt-py-common ros-jazzy-rqt-topic ros-jazzy-rsl
+#5 15.06   ros-jazzy-rviz-assimp-vendor ros-jazzy-rviz-common
+#5 15.06   ros-jazzy-rviz-default-plugins ros-jazzy-rviz-ogre-vendor
+#5 15.06   ros-jazzy-rviz-rendering ros-jazzy-sdformat-urdf ros-jazzy-sdformat-vendor
+#5 15.06   ros-jazzy-simulation-interfaces ros-jazzy-smclib
+#5 15.06   ros-jazzy-tango-icons-vendor ros-jazzy-tcb-span
+#5 15.06   ros-jazzy-theora-image-transport ros-jazzy-tl-expected ros-jazzy-vision-msgs
+#5 15.06   ros-jazzy-zstd-image-transport ruby ruby-net-telnet ruby-rubygems ruby-sdbm
+#5 15.06   ruby-webrick ruby-xmlrpc ruby3.2 rubygems-integration shared-mime-info
+#5 15.06   shiboken2 sip-dev spirv-headers spirv-tools tango-icon-theme tk8.6-blt2.5
+#5 15.06   unicode-data unixodbc-common unixodbc-dev util-linux uuid-dev x11proto-dev
+#5 15.06   xkb-data xorg-sgml-doctools xtl-dev xtrans-dev
+#5 15.06 Suggested packages:
+#5 15.06   autoconf-archive gnu-standards autoconf-doc libtool gettext blt-demo
+#5 15.06   doc-base gcc-13-locales cpp-13-doc g++-13-multilib gcc-13-doc
+#5 15.06   gcc-13-multilib gfortran-13-multilib gfortran-13-doc libcoarrays-dev
+#5 15.06   glslang-tools isoquery krb5-doc libitpp-dev alsa-utils libasound2-doc
+#5 15.06   libasound2-plugins libcuda1 libnvcuvid1 libnvidia-encode1 libbenchmark-tools
+#5 15.06   liblapack-doc libbluray-bdj libboost-doc libboost1.83-doc gccxml
+#5 15.06   libboost-contract1.83-dev libmpfrc++-dev libntl-dev xsltproc doxygen
+#5 15.06   docbook-xml docbook-xsl default-jdk fop manpages-dev cups-common
+#5 15.06   libcurl4-doc libidn-dev libldap2-dev librtmp-dev libssh2-1-dev libfftw3-bin
+#5 15.06   libfftw3-dev freetype2-doc geographiclib-doc geographiclib-tools libgdal-doc
+#5 15.06   libgeotiff-epsg geotiff-bin gdal-bin glew-utils gir1.2-glib-2.0-dev
+#5 15.06   libglib2.0-doc libgdk-pixbuf2.0-bin gphoto2 graphicsmagick-dbg
+#5 15.06   graphicsmagick krb5-user libvisual-0.4-plugins gstreamer1.0-tools libgts-doc
+#5 15.06   libhdf4-doc hdf4-tools libhdf5-doc libheif-plugin-libde265
+#5 15.06   libheif-plugin-x265 libheif-plugin-ffmpegdec libheif-plugin-jpegdec
+#5 15.06   libheif-plugin-jpegenc libheif-plugin-j2kdec libheif-plugin-j2kenc
+#5 15.06   libheif-plugin-rav1e libheif-plugin-svtenc libhwloc-contrib-plugins
+#5 15.06   libice-doc icu-doc jackd2 libjs-jquery-ui-docs liblcms2-utils libtool-doc
+#5 15.06   liblzma-doc cryptsetup-bin netcdf-bin netcdf-doc libnorm-doc odbc-postgresql
+#5 15.06   tdsodbc ogdi-bin ogre-1.9-doc libogre-1.9.0v5-dbg libomp-18-doc
+#5 15.06   libportaudio2 opencv-doc openmpi-doc opus-tools pciutils postgresql-doc-16
+#5 15.06   proj-bin pulseaudio qgnomeplatform-qt5 qt5-image-formats-plugins
+#5 15.06   libraw1394-doc librsvg2-bin xdg-utils lm-sensors serdi libsm-doc sndiod
+#5 15.06   sordi speex libstdc++-13-doc libsuperlu-doc libtbb-doc tcl8.6 tk8.6 vtk9-doc
+#5 15.06   vtk9-examples libwacom-bin libwayland-doc libwmf-0.2-7-gtk libwmf-doc
+#5 15.06   libx11-doc libx265-doc libxaw-doc libxcb-doc libxerces-c-doc libxext-doc
+#5 15.06   libxsimd-doc libxt-doc xtensor-doc m4-doc nfs-common opencl-icd gfortran
+#5 15.06   | fortran-compiler keychain libpam-ssh monkeysphere ssh-askpass
+#5 15.06   protobuf-mode-el python-attr-doc python-cycler-doc python-jinja2-doc
+#5 15.06   cm-super-minimal dvipng ffmpeg fonts-staypuft ghostscript gir1.2-gtk-3.0
+#5 15.06   inkscape ipython3 librsvg2-common python3-cairocffi python3-gi
+#5 15.06   python3-gi-cairo python3-gobject python3-tornado texlive-extra-utils
+#5 15.06   texlive-latex-extra python-mpmath-doc python3-gmpy2 python-pil-doc
+#5 15.06   python-pyside2-doc python-scipy-doc python-sip-doc texlive-fonts-extra
+#5 15.06   python-sympy-doc tix python3-tk-dbg firebird-dev rapidjson-doc ri ruby-dev
+#5 15.06   bundler gnome-icon-theme kdelibs-data dosfstools kbd util-linux-extra
+#5 15.06   util-linux-locales
+#5 15.06 Recommended packages:
+#5 15.06   bsdextrautils alsa-ucm-conf alsa-topology-conf libaacs0 bzip2-doc libpam-cap
+#5 15.06   libcfitsio-doc dbus default-libdecor-0-plugin-1 | libdecor-0-plugin-1
+#5 15.06   libexif-doc proj-bin libgdk-pixbuf2.0-bin libgphoto2-l10n ghostscript
+#5 15.06   fonts-urw-base35 gstreamer1.0-plugins-base libheif-plugin-aomenc
+#5 15.06   javascript-common libtool libgpm2 opencv-data libopencv-java
+#5 15.06   libcoarrays-openmpi-dev libpng-tools pocketsphinx-en-us poppler-data
+#5 15.06   qttranslations5-l10n qt5-gtk-platformtheme qtwayland5 geoclue-2.0
+#5 15.06   libqt5sql5-sqlite | libqt5sql5-mysql | libqt5sql5-odbc | libqt5sql5-psql
+#5 15.06   | libqt5sql5-tds | libqt5sql5-ibase libraw1394-tools librsvg2-common
+#5 15.06   libgraphblas-dev uuid-runtime va-driver-all | va-driver vdpau-driver-all
+#5 15.06   | vdpau-driver mesa-vulkan-drivers | vulkan-icd xauth python3-babel
+#5 15.06   python3-olefile isympy-common libqt5opengl5-dev zip fonts-lato
+#5 16.60 The following NEW packages will be installed:
+#5 16.60   autoconf automake autotools-dev blt comerr-dev cppzmq-dev
+#5 16.60   default-libmysqlclient-dev fonts-lyx fonts-open-sans freeglut3-dev gdal-data
+#5 16.60   gdal-plugins gfortran-13 gfortran-13-x86-64-linux-gnu gir1.2-glib-2.0
+#5 16.60   gir1.2-ibus-1.0 glslang-dev glslc graphicsmagick-libmagick-dev-compat
+#5 16.60   hdf5-helpers hicolor-icon-theme ibverbs-providers icu-devtools iso-codes
+#5 16.60   krb5-multidev libaec-dev libaec0 libamd-comgr2 libamd3 libamdhip64-5
+#5 16.60   libaom-dev libarmadillo-dev libarmadillo12 libarpack2-dev libarpack2t64
+#5 16.60   libasound2-data libasound2-dev libasound2t64 libass9 libassimp-dev
+#5 16.60   libassimp5 libasyncns0 libavahi-client3 libavahi-common-data
+#5 16.60   libavahi-common3 libavc1394-0 libavcodec-dev libavcodec60 libavdevice-dev
+#5 16.60   libavdevice60 libavfilter-dev libavfilter9 libavformat-dev libavformat60
+#5 16.60   libavutil-dev libavutil58 libbenchmark-dev libbenchmark1.8.3 libblas-dev
+#5 16.60   libblkid-dev libblosc-dev libblosc1 libbluray2 libboost-all-dev
+#5 16.60   libboost-atomic-dev libboost-atomic1.83-dev libboost-atomic1.83.0
+#5 16.60   libboost-chrono-dev libboost-chrono1.83-dev libboost-chrono1.83.0t64
+#5 16.60   libboost-container-dev libboost-container1.83-dev libboost-container1.83.0
+#5 16.60   libboost-context-dev libboost-context1.83-dev libboost-context1.83.0
+#5 16.60   libboost-coroutine-dev libboost-coroutine1.83-dev libboost-coroutine1.83.0
+#5 16.60   libboost-date-time-dev libboost-date-time1.83-dev libboost-date-time1.83.0
+#5 16.60   libboost-dev libboost-exception-dev libboost-exception1.83-dev
+#5 16.60   libboost-fiber-dev libboost-fiber1.83-dev libboost-fiber1.83.0
+#5 16.60   libboost-filesystem-dev libboost-filesystem1.83-dev
+#5 16.60   libboost-filesystem1.83.0 libboost-graph-dev libboost-graph-parallel-dev
+#5 16.60   libboost-graph-parallel1.83-dev libboost-graph-parallel1.83.0
+#5 16.60   libboost-graph1.83-dev libboost-graph1.83.0 libboost-iostreams-dev
+#5 16.60   libboost-iostreams1.83-dev libboost-iostreams1.83.0 libboost-json-dev
+#5 16.60   libboost-json1.83-dev libboost-json1.83.0 libboost-locale-dev
+#5 16.60   libboost-locale1.83-dev libboost-locale1.83.0 libboost-log-dev
+#5 16.60   libboost-log1.83-dev libboost-log1.83.0 libboost-math-dev
+#5 16.60   libboost-math1.83-dev libboost-math1.83.0 libboost-mpi-dev
+#5 16.60   libboost-mpi-python-dev libboost-mpi-python1.83-dev
+#5 16.60   libboost-mpi-python1.83.0 libboost-mpi1.83-dev libboost-mpi1.83.0
+#5 16.60   libboost-nowide-dev libboost-nowide1.83-dev libboost-nowide1.83.0
+#5 16.60   libboost-numpy-dev libboost-numpy1.83-dev libboost-numpy1.83.0
+#5 16.60   libboost-program-options-dev libboost-program-options1.83-dev
+#5 16.60   libboost-program-options1.83.0 libboost-python-dev libboost-python1.83-dev
+#5 16.60   libboost-python1.83.0 libboost-random-dev libboost-random1.83-dev
+#5 16.60   libboost-random1.83.0 libboost-regex-dev libboost-regex1.83-dev
+#5 16.60   libboost-regex1.83.0 libboost-serialization-dev
+#5 16.60   libboost-serialization1.83-dev libboost-serialization1.83.0
+#5 16.60   libboost-stacktrace-dev libboost-stacktrace1.83-dev
+#5 16.60   libboost-stacktrace1.83.0 libboost-system-dev libboost-system1.83-dev
+#5 16.60   libboost-system1.83.0 libboost-test-dev libboost-test1.83-dev
+#5 16.60   libboost-test1.83.0 libboost-thread-dev libboost-thread1.83-dev
+#5 16.60   libboost-thread1.83.0 libboost-timer-dev libboost-timer1.83-dev
+#5 16.60   libboost-timer1.83.0 libboost-tools-dev libboost-type-erasure-dev
+#5 16.60   libboost-type-erasure1.83-dev libboost-type-erasure1.83.0 libboost-url-dev
+#5 16.60   libboost-url1.83-dev libboost-url1.83.0 libboost-wave-dev
+#5 16.60   libboost-wave1.83-dev libboost-wave1.83.0 libboost1.83-dev
+#5 16.60   libboost1.83-tools-dev libbrotli-dev libbs2b0 libbsd-dev libbtf2 libbz2-dev
+#5 16.60   libcaca0 libcairo-gobject2 libcamd3 libcap-dev libcap2-bin libcbor0.10
+#5 16.60   libccd-dev libccd2 libccolamd3 libcdio-cdda2t64 libcdio-paranoia2t64
+#5 16.60   libcdio19t64 libceres-dev libceres4t64 libcfitsio-dev libcfitsio10t64
+#5 16.60   libcharls2 libcholmod5 libchromaprint1 libcjson1 libclang1-18 libcli11-dev
+#5 16.60   libcodec2-1.2 libcolamd3 libcups2t64 libcurl4-openssl-dev libcxsparse4
+#5 16.60   libdav1d-dev libdav1d7 libdbus-1-dev libdc1394-25 libdc1394-dev libde265-0
+#5 16.60   libde265-dev libdecor-0-0 libdecor-0-dev libdeflate-dev
+#5 16.60   libdouble-conversion3 libdraco8 libdrm-amdgpu1 libdrm-common libdrm-dev
+#5 16.60   libdrm-intel1 libdrm-nouveau2 libdrm-radeon1 libdrm2 libdw-dev libdw1t64
+#5 16.60   libedit2 libegl-dev libegl-mesa0 libegl1 libelf-dev libelf1t64 libevdev2
+#5 16.60   libevent-2.1-7t64 libevent-core-2.1-7t64 libevent-dev
+#5 16.60   libevent-extra-2.1-7t64 libevent-openssl-2.1-7t64 libevent-pthreads-2.1-7t64
+#5 16.60   libexif-dev libexif12 libexpected-dev libfabric1 libfcl-dev libfcl0.7
+#5 16.60   libffi-dev libfftw3-double3 libfido2-1 libflac12t64 libflann-dev libflann1.9
+#5 16.60   libflite1 libfreeimage-dev libfreeimage3 libfreetype-dev libfreexl-dev
+#5 16.60   libfreexl1 libfyba-dev libfyba0t64 libgbm-dev libgbm1 libgdal-dev
+#5 16.60   libgdal34t64 libgdcm-dev libgdcm3.0t64 libgdk-pixbuf-2.0-0
+#5 16.60   libgdk-pixbuf2.0-common libgeographiclib-dev libgeographiclib26
+#5 16.60   libgeos-c1t64 libgeos-dev libgeos3.12.1t64 libgeotiff-dev libgeotiff5
+#5 16.60   libgflags-dev libgflags2.2 libgfortran-13-dev libgif-dev libgif7
+#5 16.60   libgirepository-2.0-0 libgl-dev libgl1 libgl1-mesa-dev libgl1-mesa-dri
+#5 16.60   libgl2ps1.4 libgles-dev libgles1 libgles2 libglew-dev libglew2.2
+#5 16.60   libglib2.0-bin libglib2.0-data libglib2.0-dev libglib2.0-dev-bin
+#5 16.60   libglu1-mesa libglu1-mesa-dev libglut-dev libglut3.12 libglvnd-core-dev
+#5 16.60   libglvnd-dev libglvnd0 libglx-dev libglx-mesa0 libglx0 libgme0
+#5 16.60   libgoogle-glog-dev libgoogle-glog0v6t64 libgphoto2-6t64 libgphoto2-dev
+#5 16.60   libgphoto2-port12t64 libgraphics-magick-perl libgraphicsmagick++-q16-12t64
+#5 16.60   libgraphicsmagick++1-dev libgraphicsmagick-q16-3t64 libgraphicsmagick1-dev
+#5 16.60   libgsm1 libgssrpc4t64 libgstreamer-plugins-base1.0-0 libgstreamer1.0-0
+#5 16.60   libgts-dev libgudev-1.0-0 libhdf4-0-alt libhdf4-alt-dev libhdf5-103-1t64
+#5 16.60   libhdf5-cpp-103-1t64 libhdf5-dev libhdf5-fortran-102t64 libhdf5-hl-100t64
+#5 16.60   libhdf5-hl-cpp-100t64 libhdf5-hl-fortran-100t64 libhdf5-mpi-dev
+#5 16.60   libhdf5-openmpi-103-1t64 libhdf5-openmpi-cpp-103-1t64 libhdf5-openmpi-dev
+#5 16.60   libhdf5-openmpi-fortran-102t64 libhdf5-openmpi-hl-100t64
+#5 16.60   libhdf5-openmpi-hl-cpp-100t64 libhdf5-openmpi-hl-fortran-100t64 libheif-dev
+#5 16.60   libhsa-runtime64-1 libhsakmt1 libhwloc-dev libhwloc-plugins libhwloc15
+#5 16.60   libhwy-dev libhwy1t64 libibus-1.0-5 libibus-1.0-dev libibverbs-dev
+#5 16.60   libibverbs1 libice-dev libicu-dev libiec61883-0 libimagequant0
+#5 16.60   libimath-3-1-29t64 libimath-dev libinput-bin libinput10 libjack-jackd2-0
+#5 16.60   libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev libjs-jquery-ui
+#5 16.60   libjson-c-dev libjson-c5 libjsoncpp-dev libjxl-dev libjxl0.7 libjxr0t64
+#5 16.60   libkadm5clnt-mit12 libkadm5srv-mit12 libkdb5-10t64 libklu2 libkml-dev
+#5 16.60   libkmlbase1t64 libkmlconvenience1t64 libkmldom1t64 libkmlengine1t64
+#5 16.60   libkmlregionator1t64 libkmlxsd1t64 libkrb5-dev liblapack-dev liblbfgsb0
+#5 16.60   liblcms2-2 liblcms2-dev libldl3 liblept5 liblerc-dev liblilv-0-0
+#5 16.60   libllvm17t64 libllvm18 libllvm20 libltdl-dev liblzma-dev libmbedcrypto7t64
+#5 16.60   libmd-dev libmd4c0 libminizip-dev libminizip1t64 libmount-dev libmp3lame0
+#5 16.60   libmpg123-0t64 libmtdev1t64 libmunge2 libmysofa1 libmysqlclient-dev
+#5 16.60   libmysqlclient21 libnanoflann-dev libncurses6 libnetcdf-dev libnetcdf19t64
+#5 16.60   libnl-3-200 libnl-3-dev libnl-route-3-200 libnl-route-3-dev libnorm-dev
+#5 16.60   libnorm1t64 libnspr4 libnss3 libnuma-dev liboctomap-dev liboctomap1.9t64
+#5 16.60   libodbc2 libodbccr2 libodbcinst2 libode-dev libode8t64 libogdi-dev
+#5 16.60   libogdi4.1 libogg-dev libogg0 libogre-1.9-dev libogre-1.9.0t64 libomp-18-dev
+#5 16.60   libomp-dev libomp5-18 libopenal-data libopenal1 libopencv-calib3d-dev
+#5 16.60   libopencv-calib3d406t64 libopencv-contrib-dev libopencv-contrib406t64
+#5 16.60   libopencv-core-dev libopencv-core406t64 libopencv-dev libopencv-dnn-dev
+#5 16.60   libopencv-dnn406t64 libopencv-features2d-dev libopencv-features2d406t64
+#5 16.60   libopencv-flann-dev libopencv-flann406t64 libopencv-highgui-dev
+#5 16.60   libopencv-highgui406t64 libopencv-imgcodecs-dev libopencv-imgcodecs406t64
+#5 16.60   libopencv-imgproc-dev libopencv-imgproc406t64 libopencv-ml-dev
+#5 16.60   libopencv-ml406t64 libopencv-objdetect-dev libopencv-objdetect406t64
+#5 16.60   libopencv-photo-dev libopencv-photo406t64 libopencv-shape-dev
+#5 16.60   libopencv-shape406t64 libopencv-stitching-dev libopencv-stitching406t64
+#5 16.60   libopencv-superres-dev libopencv-superres406t64 libopencv-video-dev
+#5 16.60   libopencv-video406t64 libopencv-videoio-dev libopencv-videoio406t64
+#5 16.60   libopencv-videostab-dev libopencv-videostab406t64 libopencv-viz-dev
+#5 16.60   libopencv-viz406t64 libopenexr-3-1-30 libopenexr-dev libopengl-dev
+#5 16.60   libopengl0 libopenjp2-7 libopenjp2-7-dev libopenmpi-dev libopenmpi3t64
+#5 16.60   libopenmpt0t64 libopus0 liborc-0.4-0t64 libparu0 libpciaccess-dev
+#5 16.60   libpciaccess0 libpcre16-3 libpcre2-16-0 libpcre2-32-0 libpcre2-dev
+#5 16.60   libpcre2-posix3 libpcre3 libpcre3-dev libpcre32-3 libpcrecpp0v5
+#5 16.60   libpgm-5.3-0t64 libpgm-dev libplacebo338 libpmix-dev libpmix2t64 libpng-dev
+#5 16.60   libpocketsphinx3 libpoco-dev libpocoactiverecord80t64 libpococrypto80t64
+#5 16.60   libpocodata80t64 libpocodatamysql80t64 libpocodataodbc80t64
+#5 16.60   libpocodatapostgresql80t64 libpocodatasqlite80t64 libpocoencodings80t64
+#5 16.60   libpocofoundation80t64 libpocojson80t64 libpocojwt80t64 libpocomongodb80t64
+#5 16.60   libpoconet80t64 libpoconetssl80t64 libpocoredis80t64 libpocoutil80t64
+#5 16.60   libpocoxml80t64 libpocozip80t64 libpoppler-dev libpoppler-private-dev
+#5 16.60   libpoppler134 libpostproc-dev libpostproc57 libpq-dev libpq5 libproj-dev
+#5 16.60   libproj25 libprotobuf-dev libprotobuf-lite32t64 libprotobuf32t64
+#5 16.60   libprotoc-dev libprotoc32t64 libpsm-infinipath1 libpsm2-2
+#5 16.60   libpthread-stubs0-dev libpugixml-dev libpugixml1v5 libpulse-dev
+#5 16.60   libpulse-mainloop-glib0 libpulse0 libpyside2-dev libpyside2-py3-5.15t64
+#5 16.60   libqhull-dev libqhull-r8.0 libqhull8.0 libqhullcpp8.0 libqt5charts5
+#5 16.60   libqt5concurrent5t64 libqt5core5t64 libqt5dbus5t64 libqt5designer5
+#5 16.60   libqt5gui5t64 libqt5help5 libqt5location5 libqt5location5-plugins
+#5 16.60   libqt5network5t64 libqt5opengl5t64 libqt5positioning5
+#5 16.60   libqt5positioning5-plugins libqt5positioningquick5 libqt5printsupport5t64
+#5 16.60   libqt5qml5 libqt5qmlmodels5 libqt5qmlworkerscript5 libqt5quick5
+#5 16.60   libqt5quickcontrols2-5 libqt5quickparticles5 libqt5quickshapes5
+#5 16.60   libqt5quicktemplates2-5 libqt5quicktest5 libqt5quickwidgets5
+#5 16.60   libqt5serialport5 libqt5sql5t64 libqt5svg5 libqt5test5t64 libqt5widgets5t64
+#5 16.60   libqt5xml5t64 librabbitmq4 libraqm0 librav1e0 libraw1394-11 libraw1394-dev
+#5 16.60   libraw23t64 librbio4 librdmacm1t64 librist4 librsvg2-2 librttopo-dev
+#5 16.60   librttopo1 librubberband2 libruby libruby3.2 libsamplerate0
+#5 16.60   libsamplerate0-dev libsdl2-2.0-0 libsdl2-dev libselinux1-dev
+#5 16.60   libsensors-config libsensors5 libsepol-dev libserd-0-0 libshaderc-dev
+#5 16.60   libshaderc1 libsharpyuv-dev libshiboken2-dev libshiboken2-py3-5.15t64
+#5 16.60   libshine3 libslang2 libsm-dev libsnappy1v5 libsndfile1 libsndio-dev
+#5 16.60   libsndio7.0 libsocket++1 libsodium-dev libsodium23 libsord-0-0 libsoxr0
+#5 16.60   libspatialite-dev libspatialite8t64 libspeex1 libspex2 libsphinxbase3t64
+#5 16.60   libspqr4 libsratom-0-0 libsrt1.5-gnutls libssh-gcrypt-4 libsuitesparse-dev
+#5 16.60   libsuitesparse-mongoose3 libsuitesparseconfig7 libsuperlu-dev libsuperlu6
+#5 16.60   libsvtav1enc1d1 libswresample-dev libswresample4 libswscale-dev libswscale7
+#5 16.60   libsz2 libtbb-dev libtbb12 libtbbbind-2-5 libtbbmalloc2 libtcl8.6
+#5 16.60   libtesseract5 libtheora-dev libtheora0 libtiff-dev libtiffxx6
+#5 16.60   libtirpc-common libtirpc-dev libtirpc3t64 libtk8.6 libtwolame0 libucx0
+#5 16.60   libudev-dev libudfread0 libumfpack6 libunibreak5 libunwind-dev libunwind8
+#5 16.60   liburdfdom-dev liburdfdom-headers-dev liburdfdom-model-state4.0
+#5 16.60   liburdfdom-model4.0 liburdfdom-sensor4.0 liburdfdom-world4.0
+#5 16.60   liburiparser-dev liburiparser1 libusb-1.0-0 libva-drm2 libva-x11-2 libva2
+#5 16.60   libvdpau1 libvidstab1.1 libvorbis0a libvorbisenc2 libvorbisfile3 libvpl2
+#5 16.60   libvpx9 libvtk9.1t64 libvulkan-dev libvulkan1 libwacom-common libwacom9
+#5 16.60   libwayland-bin libwayland-client0 libwayland-cursor0 libwayland-dev
+#5 16.60   libwayland-egl1 libwayland-server0 libwebp-dev libwebpdecoder3 libwebpdemux2
+#5 16.60   libwebpmux3 libwmf-0.2-7 libwmf-dev libwmflite-0.2-7 libx11-dev
+#5 16.60   libx11-xcb-dev libx11-xcb1 libx264-164 libx265-199 libx265-dev libxau-dev
+#5 16.60   libxaw7-dev libxcb-dri3-0 libxcb-glx0 libxcb-icccm4 libxcb-image0
+#5 16.60   libxcb-keysyms1 libxcb-present0 libxcb-randr0 libxcb-randr0-dev
+#5 16.60   libxcb-render-util0 libxcb-render0-dev libxcb-shape0 libxcb-sync1
+#5 16.60   libxcb-util1 libxcb-xfixes0 libxcb-xinerama0 libxcb-xinput0 libxcb-xkb1
+#5 16.60   libxcb1-dev libxcursor-dev libxcursor1 libxdmcp-dev libxerces-c-dev
+#5 16.60   libxerces-c3.2t64 libxext-dev libxfixes-dev libxfixes3 libxft2 libxi-dev
+#5 16.60   libxi6 libxinerama-dev libxinerama1 libxkbcommon-dev libxkbcommon-x11-0
+#5 16.60   libxkbcommon0 libxml2-dev libxmu-dev libxmu-headers libxnvctrl0 libxpm-dev
+#5 16.60   libxrandr-dev libxrandr2 libxrender-dev libxshmfence1 libxsimd-dev
+#5 16.60   libxss-dev libxss1 libxt-dev libxtensor-dev libxv-dev libxv1 libxvidcore4
+#5 16.60   libxxf86vm-dev libxxf86vm1 libzimg2 libzip-dev libzip4t64 libzix-0-0
+#5 16.60   libzmq3-dev libzmq5 libzvbi-common libzvbi0t64 libzzip-0-13t64 libzzip-dev
+#5 16.60   m4 mesa-libgallium mpi-default-bin mpi-default-dev mysql-common
+#5 16.60   nlohmann-json3-dev ocl-icd-libopencl1 openmpi-bin openmpi-common
+#5 16.60   openssh-client proj-data protobuf-compiler pyqt5-dev python-matplotlib-data
+#5 16.60   python3-appdirs python3-attr python3-brotli python3-contourpy python3-cycler
+#5 16.60   python3-decorator python3-fonttools python3-fs python3-jinja2
+#5 16.60   python3-kiwisolver python3-lz4 python3-markupsafe python3-matplotlib
+#5 16.60   python3-mpmath python3-opencv python3-pil python3-pil.imagetk
+#5 16.60   python3-protobuf python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.sip
+#5 16.60   python3-pyside2.qtcore python3-pyside2.qtgui python3-pyside2.qtsvg
+#5 16.60   python3-pyside2.qtwidgets python3-scipy python3-sip python3-sip-dev
+#5 16.60   python3-sympy python3-tk python3-typeguard python3-tz python3-ufolib2
+#5 16.60   python3-unicodedata2 qml-module-qt-labs-folderlistmodel
+#5 16.60   qml-module-qt-labs-platform qml-module-qt-labs-settings qml-module-qtcharts
+#5 16.60   qml-module-qtgraphicaleffects qml-module-qtlocation qml-module-qtpositioning
+#5 16.60   qml-module-qtqml qml-module-qtqml-models2 qml-module-qtquick-controls
+#5 16.60   qml-module-qtquick-controls2 qml-module-qtquick-dialogs
+#5 16.60   qml-module-qtquick-extras qml-module-qtquick-layouts
+#5 16.60   qml-module-qtquick-privatewidgets qml-module-qtquick-templates2
+#5 16.60   qml-module-qtquick-window2 qml-module-qtquick2 qt5-qmake qt5-qmake-bin
+#5 16.60   qt5-qmltooling-plugins qtbase5-dev qtbase5-dev-tools qtchooser
+#5 16.60   qtdeclarative5-dev qtdeclarative5-dev-tools qtquickcontrols2-5-dev rake
+#5 16.60   rapidjson-dev ros-jazzy-actuator-msgs ros-jazzy-angles
+#5 16.60   ros-jazzy-backward-ros ros-jazzy-behaviortree-cpp ros-jazzy-bond
+#5 16.60   ros-jazzy-bondcpp ros-jazzy-compressed-depth-image-transport
+#5 16.60   ros-jazzy-compressed-image-transport ros-jazzy-control-msgs
+#5 16.60   ros-jazzy-control-toolbox ros-jazzy-controller-interface
+#5 16.60   ros-jazzy-costmap-queue ros-jazzy-cv-bridge ros-jazzy-diagnostic-updater
+#5 16.60   ros-jazzy-diff-drive-controller ros-jazzy-dwb-core ros-jazzy-dwb-critics
+#5 16.60   ros-jazzy-dwb-msgs ros-jazzy-dwb-plugins ros-jazzy-filters
+#5 16.60   ros-jazzy-generate-parameter-library ros-jazzy-generate-parameter-library-py
+#5 16.60   ros-jazzy-geographic-msgs ros-jazzy-gps-msgs ros-jazzy-gz-cmake-vendor
+#5 16.60   ros-jazzy-gz-common-vendor ros-jazzy-gz-dartsim-vendor
+#5 16.60   ros-jazzy-gz-fuel-tools-vendor ros-jazzy-gz-gui-vendor
+#5 16.60   ros-jazzy-gz-math-vendor ros-jazzy-gz-msgs-vendor
+#5 16.60   ros-jazzy-gz-ogre-next-vendor ros-jazzy-gz-physics-vendor
+#5 16.60   ros-jazzy-gz-plugin-vendor ros-jazzy-gz-rendering-vendor
+#5 16.60   ros-jazzy-gz-sensors-vendor ros-jazzy-gz-sim-vendor
+#5 16.60   ros-jazzy-gz-tools-vendor ros-jazzy-gz-transport-vendor
+#5 16.60   ros-jazzy-gz-utils-vendor ros-jazzy-hardware-interface
+#5 16.60   ros-jazzy-image-transport ros-jazzy-image-transport-plugins
+#5 16.60   ros-jazzy-interactive-markers ros-jazzy-joint-limits
+#5 16.60   ros-jazzy-joint-state-broadcaster ros-jazzy-joint-state-publisher
+#5 16.60   ros-jazzy-laser-geometry ros-jazzy-libcurl-vendor ros-jazzy-map-msgs
+#5 16.60   ros-jazzy-marine-acoustic-msgs ros-jazzy-nav-2d-msgs ros-jazzy-nav-2d-utils
+#5 16.60   ros-jazzy-nav2-amcl ros-jazzy-nav2-behavior-tree ros-jazzy-nav2-behaviors
+#5 16.60   ros-jazzy-nav2-bringup ros-jazzy-nav2-bt-navigator
+#5 16.60   ros-jazzy-nav2-collision-monitor ros-jazzy-nav2-common
+#5 16.60   ros-jazzy-nav2-constrained-smoother ros-jazzy-nav2-controller
+#5 16.60   ros-jazzy-nav2-core ros-jazzy-nav2-costmap-2d ros-jazzy-nav2-dwb-controller
+#5 16.60   ros-jazzy-nav2-graceful-controller ros-jazzy-nav2-lifecycle-manager
+#5 16.60   ros-jazzy-nav2-map-server ros-jazzy-nav2-minimal-tb3-sim
+#5 16.60   ros-jazzy-nav2-minimal-tb4-description ros-jazzy-nav2-minimal-tb4-sim
+#5 16.60   ros-jazzy-nav2-mppi-controller ros-jazzy-nav2-msgs
+#5 16.60   ros-jazzy-nav2-navfn-planner ros-jazzy-nav2-planner
+#5 16.60   ros-jazzy-nav2-regulated-pure-pursuit-controller
+#5 16.60   ros-jazzy-nav2-rotation-shim-controller ros-jazzy-nav2-route
+#5 16.60   ros-jazzy-nav2-rviz-plugins ros-jazzy-nav2-simple-commander
+#5 16.60   ros-jazzy-nav2-smac-planner ros-jazzy-nav2-smoother
+#5 16.60   ros-jazzy-nav2-theta-star-planner ros-jazzy-nav2-util
+#5 16.60   ros-jazzy-nav2-velocity-smoother ros-jazzy-nav2-voxel-grid
+#5 16.60   ros-jazzy-nav2-waypoint-follower ros-jazzy-navigation2 ros-jazzy-ompl
+#5 16.60   ros-jazzy-opennav-docking ros-jazzy-opennav-docking-bt
+#5 16.60   ros-jazzy-opennav-docking-core ros-jazzy-pal-statistics
+#5 16.60   ros-jazzy-pal-statistics-msgs ros-jazzy-parameter-traits
+#5 16.60   ros-jazzy-point-cloud-transport ros-jazzy-python-qt-binding ros-jazzy-qt-gui
+#5 16.60   ros-jazzy-qt-gui-cpp ros-jazzy-qt-gui-py-common ros-jazzy-realtime-tools
+#5 16.60   ros-jazzy-resource-retriever ros-jazzy-robot-localization ros-jazzy-ros-gz
+#5 16.60   ros-jazzy-ros-gz-bridge ros-jazzy-ros-gz-image ros-jazzy-ros-gz-interfaces
+#5 16.60   ros-jazzy-ros-gz-sim ros-jazzy-ros-gz-sim-demos ros-jazzy-rqt-gui
+#5 16.60   ros-jazzy-rqt-gui-cpp ros-jazzy-rqt-gui-py ros-jazzy-rqt-image-view
+#5 16.60   ros-jazzy-rqt-plot ros-jazzy-rqt-py-common ros-jazzy-rqt-topic ros-jazzy-rsl
+#5 16.60   ros-jazzy-rviz-assimp-vendor ros-jazzy-rviz-common
+#5 16.60   ros-jazzy-rviz-default-plugins ros-jazzy-rviz-ogre-vendor
+#5 16.60   ros-jazzy-rviz-rendering ros-jazzy-rviz2 ros-jazzy-sdformat-urdf
+#5 16.60   ros-jazzy-sdformat-vendor ros-jazzy-simulation-interfaces
+#5 16.60   ros-jazzy-slam-toolbox ros-jazzy-smclib ros-jazzy-tango-icons-vendor
+#5 16.60   ros-jazzy-tcb-span ros-jazzy-theora-image-transport ros-jazzy-tl-expected
+#5 16.60   ros-jazzy-vision-msgs ros-jazzy-xacro ros-jazzy-zstd-image-transport ruby
+#5 16.60   ruby-net-telnet ruby-rubygems ruby-sdbm ruby-webrick ruby-xmlrpc ruby3.2
+#5 16.60   rubygems-integration shared-mime-info shiboken2 sip-dev spirv-headers
+#5 16.60   spirv-tools tango-icon-theme tk8.6-blt2.5 unicode-data unixodbc-common
+#5 16.60   unixodbc-dev x11proto-dev xkb-data xorg-sgml-doctools xtl-dev xtrans-dev
+#5 16.60 The following packages will be upgraded:
+#5 16.60   bsdutils cpp-13 cpp-13-x86-64-linux-gnu g++-13 g++-13-x86-64-linux-gnu
+#5 16.60   gcc-13 gcc-13-base gcc-13-x86-64-linux-gnu libblkid1 libdbus-1-3
+#5 16.60   libgcc-13-dev libheif-plugin-aomdec libheif1 libicu74 libmount1
+#5 16.60   libsmartcols1 libstdc++-13-dev libtiff6 libuuid1 mount util-linux uuid-dev
+#5 16.79 22 upgraded, 1005 newly installed, 0 to remove and 44 not upgraded.
+#5 16.79 Need to get 698 MB of archives.
+#5 16.79 After this operation, 3167 MB of additional disk space will be used.
+#5 16.79 Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 bsdutils amd64 1:2.39.3-9ubuntu6.7 [96.8 kB]
+#5 16.84 Get:2 http://security.ubuntu.com/ubuntu noble-security/main amd64 g++-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.2 [12.2 MB]
+#5 17.05 Get:3 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 util-linux amd64 2.39.3-9ubuntu6.7 [1128 kB]
+#5 18.10 Get:4 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 mount amd64 2.39.3-9ubuntu6.7 [118 kB]
+#5 18.21 Get:5 http://archive.ubuntu.com/ubuntu noble/main amd64 shared-mime-info amd64 2.4-4 [474 kB]
+#5 18.45 Get:6 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-actuator-msgs amd64 0.0.1-4noble.20261105.054428 [104 kB]
+#5 18.56 Get:7 http://archive.ubuntu.com/ubuntu noble/universe amd64 libdouble-conversion3 amd64 3.3.0-1build1 [40.3 kB]
+#5 18.59 Get:8 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libicu74 amd64 74.2-1ubuntu3.3 [10.9 MB]
+#5 19.89 Get:9 http://security.ubuntu.com/ubuntu noble-security/main amd64 g++-13 amd64 13.3.0-6ubuntu2~24.04.2 [16.1 kB]
+#5 19.90 Get:10 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.2 [21.1 MB]
+#5 23.28 Get:11 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-13 amd64 13.3.0-6ubuntu2~24.04.2 [494 kB]
+#5 23.29 Get:12 http://security.ubuntu.com/ubuntu noble-security/main amd64 cpp-13 amd64 13.3.0-6ubuntu2~24.04.2 [1042 B]
+#5 23.29 Get:13 http://security.ubuntu.com/ubuntu noble-security/main amd64 cpp-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.2 [10.7 MB]
+#5 24.38 Get:14 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-angles amd64 1.16.1-1noble.20261025.230138 [13.9 kB]
+#5 24.40 Get:15 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-backward-ros amd64 1.0.8-1noble.20260225.051215 [57.5 kB]
+#5 24.93 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpcre2-16-0 amd64 10.42-4ubuntu2.2 [212 kB]
+#5 24.95 Get:17 http://security.ubuntu.com/ubuntu noble-security/main amd64 libstdc++-13-dev amd64 13.3.0-6ubuntu2~24.04.2 [2420 kB]
+#5 25.09 Get:18 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5core5t64 amd64 5.15.13+dfsg-1ubuntu1 [2011 kB]
+#5 25.12 Get:19 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-behaviortree-cpp amd64 4.11.0-1noble.20261109.015207 [681 kB]
+#5 25.43 Get:20 http://security.ubuntu.com/ubuntu noble-security/main amd64 libgcc-13-dev amd64 13.3.0-6ubuntu2~24.04.2 [2681 kB]
+#5 25.84 Get:21 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-13-base amd64 13.3.0-6ubuntu2~24.04.2 [51.8 kB]
+#5 25.84 Get:22 http://security.ubuntu.com/ubuntu noble-security/main amd64 libxi6 amd64 2:1.8.1-1ubuntu0.2 [34.0 kB]
+#5 25.84 Get:23 http://security.ubuntu.com/ubuntu noble-security/main amd64 libgfortran-13-dev amd64 13.3.0-6ubuntu2~24.04.2 [928 kB]
+#5 25.91 Get:24 http://security.ubuntu.com/ubuntu noble-security/main amd64 gfortran-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.2 [11.4 MB]
+#5 26.26 Get:25 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdrm-common all 2.4.125-1ubuntu0.1~24.04.2 [9250 B]
+#5 26.26 Get:26 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdrm2 amd64 2.4.125-1ubuntu0.1~24.04.2 [41.4 kB]
+#5 26.26 Get:27 http://archive.ubuntu.com/ubuntu noble/main amd64 libglvnd0 amd64 1.7.0-1build1 [69.6 kB]
+#5 26.27 Get:28 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdrm-amdgpu1 amd64 2.4.125-1ubuntu0.1~24.04.2 [21.4 kB]
+#5 26.29 Get:29 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpciaccess0 amd64 0.17-3ubuntu0.24.04.3 [19.2 kB]
+#5 26.30 Get:30 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdrm-intel1 amd64 2.4.125-1ubuntu0.1~24.04.2 [63.9 kB]
+#5 26.31 Get:31 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libelf1t64 amd64 0.190-1.1ubuntu0.2 [58.0 kB]
+#5 26.33 Get:32 http://archive.ubuntu.com/ubuntu noble/main amd64 libedit2 amd64 3.1-20230828-1build1 [97.6 kB]
+#5 26.37 Get:33 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libllvm20 amd64 1:20.1.2-0ubuntu1~24.04.3 [30.6 MB]
+#5 27.99 Get:34 http://security.ubuntu.com/ubuntu noble-security/main amd64 gfortran-13 amd64 13.3.0-6ubuntu2~24.04.2 [13.9 kB]
+#5 27.99 Get:35 http://security.ubuntu.com/ubuntu noble-security/main amd64 libcups2t64 amd64 2.4.7-1.2ubuntu7.17 [275 kB]
+#5 28.03 Get:36 http://security.ubuntu.com/ubuntu noble-security/main amd64 libheif1 amd64 1.17.6-1ubuntu4.11 [281 kB]
+#5 28.82 Get:37 http://security.ubuntu.com/ubuntu noble-security/main amd64 libheif-plugin-aomdec amd64 1.17.6-1ubuntu4.11 [12.3 kB]
+#5 28.82 Get:38 http://security.ubuntu.com/ubuntu noble-security/universe amd64 libheif-dev amd64 1.17.6-1ubuntu4.11 [41.7 kB]
+#5 28.82 Get:39 http://security.ubuntu.com/ubuntu noble-security/main amd64 libxi-dev amd64 2:1.8.1-1ubuntu0.2 [195 kB]
+#5 30.01 Get:40 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-bond amd64 4.2.0-1noble.20261105.054459 [55.5 kB]
+#5 30.24 Get:41 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-smclib amd64 4.2.0-1noble.20261025.230251 [14.1 kB]
+#5 30.24 Get:42 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-bondcpp amd64 4.2.0-1noble.20261105.091739 [124 kB]
+#5 30.89 Get:43 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-cv-bridge amd64 4.1.0-1noble.20261105.092050 [125 kB]
+#5 31.52 Get:44 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-image-transport amd64 5.1.8-1noble.20261105.094051 [414 kB]
+#5 33.07 Get:45 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-compressed-depth-image-transport amd64 4.0.7-1noble.20261105.115010 [202 kB]
+#5 33.09 Get:46 http://archive.ubuntu.com/ubuntu noble/main amd64 libsensors-config all 1:3.6.0-9build1 [5546 B]
+#5 33.09 Get:47 http://archive.ubuntu.com/ubuntu noble/main amd64 libsensors5 amd64 1:3.6.0-9build1 [26.6 kB]
+#5 33.09 Get:48 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx11-xcb1 amd64 2:1.8.7-1ubuntu0.1 [7796 B]
+#5 33.09 Get:49 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-dri3-0 amd64 1.15-1ubuntu2 [7142 B]
+#5 33.09 Get:50 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-present0 amd64 1.15-1ubuntu2 [5676 B]
+#5 33.09 Get:51 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-randr0 amd64 1.15-1ubuntu2 [17.9 kB]
+#5 33.09 Get:52 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-sync1 amd64 1.15-1ubuntu2 [9312 B]
+#5 33.09 Get:53 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-xfixes0 amd64 1.15-1ubuntu2 [10.2 kB]
+#5 33.09 Get:54 http://archive.ubuntu.com/ubuntu noble/main amd64 libxshmfence1 amd64 1.3-1build5 [4764 B]
+#5 33.16 Get:55 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 mesa-libgallium amd64 25.2.8-0ubuntu0.24.04.5 [10.8 MB]
+#5 33.74 Get:56 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-compressed-image-transport amd64 4.0.7-1noble.20261105.115017 [202 kB]
+#5 34.67 Get:57 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgbm1 amd64 25.2.8-0ubuntu0.24.04.5 [34.2 kB]
+#5 34.75 Get:58 http://archive.ubuntu.com/ubuntu noble/main amd64 libwayland-client0 amd64 1.22.0-2.1build1 [26.4 kB]
+#5 34.75 Get:59 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libegl-mesa0 amd64 25.2.8-0ubuntu0.24.04.5 [117 kB]
+#5 34.92 Get:60 http://archive.ubuntu.com/ubuntu noble/main amd64 libegl1 amd64 1.7.0-1build1 [28.7 kB]
+#5 34.92 Get:61 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-glx0 amd64 1.15-1ubuntu2 [24.8 kB]
+#5 34.93 Get:62 http://archive.ubuntu.com/ubuntu noble/main amd64 libxxf86vm1 amd64 1:1.1.4-1build4 [9282 B]
+#5 34.93 Get:63 http://archive.ubuntu.com/ubuntu noble/main amd64 libvulkan1 amd64 1.3.275.0-1build1 [142 kB]
+#5 34.93 Get:64 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgl1-mesa-dri amd64 25.2.8-0ubuntu0.24.04.5 [38.0 kB]
+#5 34.93 Get:65 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libglx-mesa0 amd64 25.2.8-0ubuntu0.24.04.5 [110 kB]
+#5 34.96 Get:66 http://archive.ubuntu.com/ubuntu noble/main amd64 libglx0 amd64 1.7.0-1build1 [38.6 kB]
+#5 34.97 Get:67 http://archive.ubuntu.com/ubuntu noble/main amd64 libgl1 amd64 1.7.0-1build1 [102 kB]
+#5 35.01 Get:68 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-control-msgs amd64 5.11.0-1noble.20261105.065814 [913 kB]
+#5 35.03 Get:69 http://archive.ubuntu.com/ubuntu noble/main amd64 libevdev2 amd64 1.13.1+dfsg-1build1 [37.8 kB]
+#5 35.03 Get:70 http://archive.ubuntu.com/ubuntu noble/main amd64 libmtdev1t64 amd64 1.1.6-1.1build1 [14.4 kB]
+#5 35.04 Get:71 http://archive.ubuntu.com/ubuntu noble/main amd64 libgudev-1.0-0 amd64 1:238-5ubuntu1 [15.9 kB]
+#5 35.04 Get:72 http://archive.ubuntu.com/ubuntu noble/main amd64 libwacom-common all 2.10.0-2 [63.4 kB]
+#5 35.05 Get:73 http://archive.ubuntu.com/ubuntu noble/main amd64 libwacom9 amd64 2.10.0-2 [23.9 kB]
+#5 35.05 Get:74 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libinput-bin amd64 1.25.0-1ubuntu3.7 [23.6 kB]
+#5 35.06 Get:75 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libinput10 amd64 1.25.0-1ubuntu3.7 [133 kB]
+#5 35.07 Get:76 http://archive.ubuntu.com/ubuntu noble/universe amd64 libmd4c0 amd64 0.4.8-1build1 [42.3 kB]
+#5 35.09 Get:77 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdbus-1-3 amd64 1.14.10-4ubuntu4.2 [211 kB]
+#5 35.14 Get:78 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5dbus5t64 amd64 5.15.13+dfsg-1ubuntu1 [220 kB]
+#5 35.17 Get:79 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5network5t64 amd64 5.15.13+dfsg-1ubuntu1 [723 kB]
+#5 35.36 Get:80 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-icccm4 amd64 0.4.1-1.1build3 [10.8 kB]
+#5 35.36 Get:81 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-util1 amd64 0.4.0-1build3 [10.7 kB]
+#5 35.36 Get:82 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-image0 amd64 0.4.0-2build1 [10.8 kB]
+#5 35.36 Get:83 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-keysyms1 amd64 0.4.0-1build4 [7956 B]
+#5 35.36 Get:84 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-render-util0 amd64 0.3.9-1build4 [9608 B]
+#5 35.36 Get:85 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-shape0 amd64 1.15-1ubuntu2 [6100 B]
+#5 35.36 Get:86 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-xinerama0 amd64 1.15-1ubuntu2 [5410 B]
+#5 35.36 Get:87 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-xinput0 amd64 1.15-1ubuntu2 [33.2 kB]
+#5 35.36 Get:88 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-xkb1 amd64 1.15-1ubuntu2 [32.3 kB]
+#5 35.42 Get:89 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 xkb-data all 2.41-2ubuntu1.1 [397 kB]
+#5 35.48 Get:90 http://archive.ubuntu.com/ubuntu noble/main amd64 libxkbcommon0 amd64 1.6.0-1build1 [122 kB]
+#5 35.49 Get:91 http://archive.ubuntu.com/ubuntu noble/main amd64 libxkbcommon-x11-0 amd64 1.6.0-1build1 [14.5 kB]
+#5 35.49 Get:92 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5gui5t64 amd64 5.15.13+dfsg-1ubuntu1 [3748 kB]
+#5 36.13 Get:93 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libqt5qml5 amd64 5.15.13+dfsg-1ubuntu0.1 [1482 kB]
+#5 36.26 Get:94 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libqt5qmlmodels5 amd64 5.15.13+dfsg-1ubuntu0.1 [203 kB]
+#5 36.28 Get:95 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libqt5quick5 amd64 5.15.13+dfsg-1ubuntu0.1 [1733 kB]
+#5 36.54 Get:96 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qml-module-qtquick-window2 amd64 5.15.13+dfsg-1ubuntu0.1 [26.2 kB]
+#5 36.54 Get:97 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libqt5qmlworkerscript5 amd64 5.15.13+dfsg-1ubuntu0.1 [33.6 kB]
+#5 36.54 Get:98 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qml-module-qtquick2 amd64 5.15.13+dfsg-1ubuntu0.1 [33.7 kB]
+#5 36.54 Get:99 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtgraphicaleffects amd64 5.15.13-1 [74.4 kB]
+#5 36.55 Get:100 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qml-module-qtqml amd64 5.15.13+dfsg-1ubuntu0.1 [17.3 kB]
+#5 36.56 Get:101 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qml-module-qtqml-models2 amd64 5.15.13+dfsg-1ubuntu0.1 [18.1 kB]
+#5 36.56 Get:102 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qml-module-qtquick-layouts amd64 5.15.13+dfsg-1ubuntu0.1 [54.6 kB]
+#5 36.57 Get:103 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5widgets5t64 amd64 5.15.13+dfsg-1ubuntu1 [2561 kB]
+#5 36.90 Get:104 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtquick-controls amd64 5.15.13-1 [574 kB]
+#5 36.96 Get:105 http://archive.ubuntu.com/ubuntu noble/universe amd64 fonts-open-sans all 1.11-2 [635 kB]
+#5 37.12 Get:106 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtquick-extras amd64 5.15.13-1 [88.0 kB]
+#5 37.32 Get:107 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libblkid1 amd64 2.39.3-9ubuntu6.7 [125 kB]
+#5 37.33 Get:108 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmount1 amd64 2.39.3-9ubuntu6.7 [134 kB]
+#5 37.33 Get:109 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsmartcols1 amd64 2.39.3-9ubuntu6.7 [66.5 kB]
+#5 37.33 Get:110 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 uuid-dev amd64 2.39.3-9ubuntu6.7 [33.5 kB]
+#5 37.33 Get:111 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libuuid1 amd64 2.39.3-9ubuntu6.7 [36.7 kB]
+#5 37.33 Get:112 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 gir1.2-glib-2.0 amd64 2.80.0-6ubuntu3.10 [183 kB]
+#5 37.33 Get:113 http://archive.ubuntu.com/ubuntu noble/main amd64 iso-codes all 4.16.0-1 [3492 kB]
+#5 38.22 Get:114 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcap2-bin amd64 1:2.66-5ubuntu2.4 [34.1 kB]
+#5 38.22 Get:115 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libglib2.0-data all 2.80.0-6ubuntu3.10 [50.2 kB]
+#5 38.22 Get:116 http://archive.ubuntu.com/ubuntu noble/main amd64 libjson-c5 amd64 0.17-1build1 [35.3 kB]
+#5 38.22 Get:117 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libslang2 amd64 2.3.3-3ubuntu0.1 [506 kB]
+#5 38.27 Get:118 http://archive.ubuntu.com/ubuntu noble/main amd64 libtirpc-common all 1.3.4+ds-1.1build1 [8094 B]
+#5 38.27 Get:119 http://archive.ubuntu.com/ubuntu noble/main amd64 libtirpc3t64 amd64 1.3.4+ds-1.1build1 [82.6 kB]
+#5 38.28 Get:120 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnl-3-200 amd64 3.7.0-0.3build1.1 [55.7 kB]
+#5 38.29 Get:121 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnl-route-3-200 amd64 3.7.0-0.3build1.1 [189 kB]
+#5 38.34 Get:122 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libibverbs1 amd64 50.0-2ubuntu0.2 [68.0 kB]
+#5 38.48 Get:123 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 ibverbs-providers amd64 50.0-2ubuntu0.2 [381 kB]
+#5 38.49 Get:124 http://archive.ubuntu.com/ubuntu noble/main amd64 libcbor0.10 amd64 0.10.2-1.2ubuntu2 [25.8 kB]
+#5 38.49 Get:125 http://archive.ubuntu.com/ubuntu noble/main amd64 libfido2-1 amd64 1.14.0-1build3 [83.5 kB]
+#5 38.49 Get:126 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libncurses6 amd64 6.4+20240113-1ubuntu2.2 [112 kB]
+#5 38.49 Get:127 http://archive.ubuntu.com/ubuntu noble/main amd64 libusb-1.0-0 amd64 2:1.0.27-1 [54.0 kB]
+#5 38.50 Get:128 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 openssh-client amd64 1:9.6p1-3ubuntu13.20 [909 kB]
+#5 38.64 Get:129 http://archive.ubuntu.com/ubuntu noble/main amd64 m4 amd64 1.4.19-4build1 [244 kB]
+#5 38.68 Get:130 http://archive.ubuntu.com/ubuntu noble/main amd64 autoconf all 2.71-3 [339 kB]
+#5 38.72 Get:131 http://archive.ubuntu.com/ubuntu noble/main amd64 autotools-dev all 20220109.1 [44.9 kB]
+#5 38.86 Get:132 http://archive.ubuntu.com/ubuntu noble/main amd64 automake all 1:1.16.5-1.3ubuntu1 [558 kB]
+#5 39.29 Get:133 http://archive.ubuntu.com/ubuntu noble/main amd64 libtcl8.6 amd64 8.6.14+dfsg-1build1 [988 kB]
+#5 39.46 Get:134 http://archive.ubuntu.com/ubuntu noble/main amd64 libxft2 amd64 2.3.6-1build1 [45.3 kB]
+#5 39.46 Get:135 http://archive.ubuntu.com/ubuntu noble/main amd64 libxss1 amd64 1:1.2.3-1build3 [7204 B]
+#5 39.46 Get:136 http://archive.ubuntu.com/ubuntu noble/main amd64 libtk8.6 amd64 8.6.14-1build1 [779 kB]
+#5 39.68 Get:137 http://archive.ubuntu.com/ubuntu noble/main amd64 tk8.6-blt2.5 amd64 2.5.3+dfsg-7build1 [630 kB]
+#5 39.85 Get:138 http://archive.ubuntu.com/ubuntu noble/main amd64 blt amd64 2.5.3+dfsg-7build1 [4840 B]
+#5 39.85 Get:139 http://archive.ubuntu.com/ubuntu noble/universe amd64 libnorm1t64 amd64 1.5.9+dfsg-3.1build1 [154 kB]
+#5 39.85 Get:140 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpgm-5.3-0t64 amd64 5.3.128~dfsg-2.1build1 [167 kB]
+#5 39.85 Get:141 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsodium23 amd64 1.0.18-1ubuntu0.24.04.1 [161 kB]
+#5 39.86 Get:142 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzmq5 amd64 4.3.5-1build2 [260 kB]
+#5 39.88 Get:143 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpgm-dev amd64 5.3.128~dfsg-2.1build1 [212 kB]
+#5 39.89 Get:144 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsodium-dev amd64 1.0.18-1ubuntu0.24.04.1 [185 kB]
+#5 39.91 Get:145 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 icu-devtools amd64 74.2-1ubuntu3.3 [212 kB]
+#5 39.97 Get:146 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libicu-dev amd64 74.2-1ubuntu3.3 [11.9 MB]
+#5 41.85 Get:147 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libxml2-dev amd64 2.9.14+dfsg-1.3ubuntu3.10 [781 kB]
+#5 42.03 Get:148 http://archive.ubuntu.com/ubuntu noble/universe amd64 libnorm-dev amd64 1.5.9+dfsg-3.1build1 [429 kB]
+#5 42.03 Get:149 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 comerr-dev amd64 2.1-1.47.0-2.4~exp1ubuntu4.1 [43.8 kB]
+#5 42.03 Get:150 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgssrpc4t64 amd64 1.20.1-6ubuntu2.12 [57.8 kB]
+#5 42.03 Get:151 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkadm5clnt-mit12 amd64 1.20.1-6ubuntu2.12 [40.1 kB]
+#5 42.03 Get:152 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkdb5-10t64 amd64 1.20.1-6ubuntu2.12 [40.4 kB]
+#5 42.03 Get:153 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkadm5srv-mit12 amd64 1.20.1-6ubuntu2.12 [53.1 kB]
+#5 42.03 Get:154 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 krb5-multidev amd64 1.20.1-6ubuntu2.12 [125 kB]
+#5 42.11 Get:155 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkrb5-dev amd64 1.20.1-6ubuntu2.12 [11.9 kB]
+#5 42.11 Get:156 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmd-dev amd64 1.1.0-2build1.1 [45.5 kB]
+#5 42.18 Get:157 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libbsd-dev amd64 0.12.1-1build1.1 [169 kB]
+#5 42.18 Get:158 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzmq3-dev amd64 4.3.5-1build2 [527 kB]
+#5 42.29 Get:159 http://archive.ubuntu.com/ubuntu noble/universe amd64 cppzmq-dev amd64 4.10.0-1build1 [26.0 kB]
+#5 42.29 Get:160 http://archive.ubuntu.com/ubuntu noble/main amd64 mysql-common all 5.8+1.1.0build1 [6746 B]
+#5 42.29 Get:161 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmysqlclient21 amd64 8.0.46-0ubuntu0.24.04.6 [1256 kB]
+#5 42.48 Get:162 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmysqlclient-dev amd64 8.0.46-0ubuntu0.24.04.6 [1592 kB]
+#5 42.72 Get:163 http://archive.ubuntu.com/ubuntu noble/main amd64 default-libmysqlclient-dev amd64 1.1.0build1 [3132 B]
+#5 42.72 Get:164 http://archive.ubuntu.com/ubuntu noble/universe amd64 fonts-lyx all 2.4.0~RC3-1build4 [171 kB]
+#5 42.74 Get:165 http://archive.ubuntu.com/ubuntu noble/universe amd64 libglut3.12 amd64 3.4.0-1build1 [98.0 kB]
+#5 42.75 Get:166 http://archive.ubuntu.com/ubuntu noble/main amd64 xorg-sgml-doctools all 1:1.11-1.1 [10.9 kB]
+#5 42.75 Get:167 http://archive.ubuntu.com/ubuntu noble/main amd64 x11proto-dev all 2023.2-1 [602 kB]
+#5 42.84 Get:168 http://archive.ubuntu.com/ubuntu noble/main amd64 libxau-dev amd64 1:1.0.9-1build6 [9570 B]
+#5 42.84 Get:169 http://archive.ubuntu.com/ubuntu noble/main amd64 libxdmcp-dev amd64 1:1.1.3-0ubuntu6 [26.5 kB]
+#5 42.85 Get:170 http://archive.ubuntu.com/ubuntu noble/main amd64 xtrans-dev all 1.4.0-1 [68.9 kB]
+#5 42.86 Get:171 http://archive.ubuntu.com/ubuntu noble/main amd64 libpthread-stubs0-dev amd64 0.4-1build3 [4746 B]
+#5 42.86 Get:172 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb1-dev amd64 1.15-1ubuntu2 [85.8 kB]
+#5 42.87 Get:173 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx11-dev amd64 2:1.8.7-1ubuntu0.1 [732 kB]
+#5 42.99 Get:174 http://archive.ubuntu.com/ubuntu noble/main amd64 libglx-dev amd64 1.7.0-1build1 [14.2 kB]
+#5 43.00 Get:175 http://archive.ubuntu.com/ubuntu noble/main amd64 libgl-dev amd64 1.7.0-1build1 [102 kB]
+#5 43.02 Get:176 http://archive.ubuntu.com/ubuntu noble/main amd64 libglvnd-core-dev amd64 1.7.0-1build1 [13.6 kB]
+#5 43.02 Get:177 http://archive.ubuntu.com/ubuntu noble/main amd64 libegl-dev amd64 1.7.0-1build1 [18.2 kB]
+#5 43.02 Get:178 http://archive.ubuntu.com/ubuntu noble/main amd64 libgles1 amd64 1.7.0-1build1 [11.6 kB]
+#5 43.02 Get:179 http://archive.ubuntu.com/ubuntu noble/main amd64 libgles2 amd64 1.7.0-1build1 [17.1 kB]
+#5 43.05 Get:180 http://archive.ubuntu.com/ubuntu noble/main amd64 libgles-dev amd64 1.7.0-1build1 [50.5 kB]
+#5 43.06 Get:181 http://archive.ubuntu.com/ubuntu noble/main amd64 libopengl0 amd64 1.7.0-1build1 [32.8 kB]
+#5 43.06 Get:182 http://archive.ubuntu.com/ubuntu noble/main amd64 libopengl-dev amd64 1.7.0-1build1 [3454 B]
+#5 43.12 Get:183 http://archive.ubuntu.com/ubuntu noble/main amd64 libglvnd-dev amd64 1.7.0-1build1 [3198 B]
+#5 43.12 Get:184 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgl1-mesa-dev amd64 25.2.8-0ubuntu0.24.04.5 [22.9 kB]
+#5 43.12 Get:185 http://archive.ubuntu.com/ubuntu noble/main amd64 libglu1-mesa amd64 9.0.2-1.1build1 [152 kB]
+#5 43.15 Get:186 http://archive.ubuntu.com/ubuntu noble/main amd64 libglu1-mesa-dev amd64 9.0.2-1.1build1 [237 kB]
+#5 43.18 Get:187 http://archive.ubuntu.com/ubuntu noble/main amd64 libxext-dev amd64 2:1.3.4-1build2 [83.5 kB]
+#5 43.19 Get:188 http://archive.ubuntu.com/ubuntu noble/main amd64 libice-dev amd64 2:1.0.10-1build3 [51.0 kB]
+#5 43.21 Get:189 http://archive.ubuntu.com/ubuntu noble/main amd64 libsm-dev amd64 2:1.2.3-1build3 [17.8 kB]
+#5 43.21 Get:190 http://archive.ubuntu.com/ubuntu noble/main amd64 libxt-dev amd64 1:1.2.1-1.2build1 [394 kB]
+#5 43.29 Get:191 http://archive.ubuntu.com/ubuntu noble/universe amd64 libglut-dev amd64 3.4.0-1build1 [125 kB]
+#5 43.45 Get:192 http://archive.ubuntu.com/ubuntu noble/universe amd64 freeglut3-dev amd64 3.4.0-1build1 [2022 B]
+#5 43.45 Get:193 http://archive.ubuntu.com/ubuntu noble/universe amd64 gdal-data all 3.8.4+dfsg-3ubuntu3 [261 kB]
+#5 43.45 Get:194 http://archive.ubuntu.com/ubuntu noble/universe amd64 gdal-plugins amd64 3.8.4+dfsg-3ubuntu3 [24.8 kB]
+#5 43.45 Get:195 http://archive.ubuntu.com/ubuntu noble/main amd64 libibus-1.0-5 amd64 1.5.29-2 [181 kB]
+#5 43.45 Get:196 http://archive.ubuntu.com/ubuntu noble/main amd64 gir1.2-ibus-1.0 amd64 1.5.29-2 [86.3 kB]
+#5 43.45 Get:197 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 spirv-tools amd64 2025.1~rc1-1~ubuntu0.24.04.2 [4410 kB]
+#5 43.97 Get:198 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 glslang-dev amd64 15.1.0-2~ubuntu0.24.04.2 [1434 kB]
+#5 44.13 Get:199 http://archive.ubuntu.com/ubuntu noble/universe amd64 libshaderc1 amd64 2023.8-1build1 [2423 kB]
+#5 44.48 Get:200 http://archive.ubuntu.com/ubuntu noble/universe amd64 glslc amd64 2023.8-1build1 [76.0 kB]
+#5 44.49 Get:201 http://archive.ubuntu.com/ubuntu noble/universe amd64 hdf5-helpers amd64 1.10.10+repack-3.1ubuntu4 [15.8 kB]
+#5 44.49 Get:202 http://archive.ubuntu.com/ubuntu noble/main amd64 hicolor-icon-theme all 0.17-2 [9976 B]
+#5 44.49 Get:203 http://archive.ubuntu.com/ubuntu noble/universe amd64 libaec0 amd64 1.1.2-1build1 [22.9 kB]
+#5 44.49 Get:204 http://archive.ubuntu.com/ubuntu noble/main amd64 libllvm17t64 amd64 1:17.0.6-9ubuntu1 [26.2 MB]
+#5 46.00 Get:205 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-filters amd64 2.2.2-1noble.20261105.102704 [80.2 kB]
+#5 46.21 Get:206 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-generate-parameter-library-py amd64 0.7.7-1noble.20261006.141408 [58.2 kB]
+#5 46.41 Get:207 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-tcb-span amd64 1.3.2-1noble.20260618.160922 [11.0 kB]
+#5 46.41 Get:208 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-rsl amd64 1.3.0-1noble.20261105.103048 [18.2 kB]
+#5 46.41 Get:209 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-tl-expected amd64 1.3.2-1noble.20260618.160931 [17.5 kB]
+#5 46.42 Get:210 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-parameter-traits amd64 0.7.7-1noble.20261105.103430 [10.8 kB]
+#5 46.42 Get:211 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-generate-parameter-library amd64 0.7.7-1noble.20261105.103719 [9534 B]
+#5 46.42 Get:212 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-realtime-tools amd64 3.14.1-1noble.20261105.103417 [55.2 kB]
+#5 46.62 Get:213 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-control-toolbox amd64 4.11.1-1noble.20261105.110503 [196 kB]
+#5 47.46 Get:214 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-joint-limits amd64 4.50.0-1noble.20261105.103758 [84.1 kB]
+#5 48.16 Get:215 http://archive.ubuntu.com/ubuntu noble/universe amd64 libamd-comgr2 amd64 6.0+git20231212.4510c28+dfsg-3build2 [14.4 MB]
+#5 48.34 Get:216 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-pal-statistics-msgs amd64 2.8.2-1noble.20261105.054408 [83.4 kB]
+#5 49.21 Get:217 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-pal-statistics amd64 2.8.2-1noble.20261105.091426 [105 kB]
+#5 50.11 Get:218 http://archive.ubuntu.com/ubuntu noble/main amd64 libsuitesparseconfig7 amd64 1:7.6.1+dfsg-1build1 [12.9 kB]
+#5 50.11 Get:219 http://archive.ubuntu.com/ubuntu noble/universe amd64 libamd3 amd64 1:7.6.1+dfsg-1build1 [27.2 kB]
+#5 50.11 Get:220 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhsakmt1 amd64 5.7.0-1build1 [62.9 kB]
+#5 50.11 Get:221 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhsa-runtime64-1 amd64 5.7.1-2build1 [491 kB]
+#5 50.15 Get:222 http://archive.ubuntu.com/ubuntu noble/universe amd64 libamdhip64-5 amd64 5.7.1-3 [9621 kB]
+#5 51.40 Get:223 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libaom-dev amd64 3.8.2-2ubuntu0.2 [2266 kB]
+#5 51.57 Get:224 http://archive.ubuntu.com/ubuntu noble/universe amd64 libarpack2t64 amd64 3.9.1-1.1build2 [106 kB]
+#5 51.59 Get:225 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsuperlu6 amd64 6.0.1+dfsg1-1build1 [180 kB]
+#5 51.61 Get:226 http://archive.ubuntu.com/ubuntu noble/universe amd64 libarmadillo12 amd64 1:12.6.7+dfsg-1build2 [106 kB]
+#5 51.62 Get:227 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libblas-dev amd64 3.12.0-3build1.1 [170 kB]
+#5 51.64 Get:228 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liblapack-dev amd64 3.12.0-3build1.1 [5196 kB]
+#5 51.70 Get:229 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-cmake-vendor amd64 0.0.12-1noble.20261025.230435 [198 kB]
+#5 52.40 Get:230 http://archive.ubuntu.com/ubuntu noble/universe amd64 libarpack2-dev amd64 3.9.1-1.1build2 [122 kB]
+#5 52.40 Get:231 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsz2 amd64 1.1.2-1build1 [5476 B]
+#5 52.40 Get:232 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-103-1t64 amd64 1.10.10+repack-3.1ubuntu4 [1270 kB]
+#5 52.46 Get:233 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-fortran-102t64 amd64 1.10.10+repack-3.1ubuntu4 [85.2 kB]
+#5 52.47 Get:234 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-hl-100t64 amd64 1.10.10+repack-3.1ubuntu4 [56.0 kB]
+#5 52.47 Get:235 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-hl-fortran-100t64 amd64 1.10.10+repack-3.1ubuntu4 [31.5 kB]
+#5 52.48 Get:236 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-cpp-103-1t64 amd64 1.10.10+repack-3.1ubuntu4 [128 kB]
+#5 52.49 Get:237 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-hl-cpp-100t64 amd64 1.10.10+repack-3.1ubuntu4 [11.2 kB]
+#5 52.49 Get:238 http://archive.ubuntu.com/ubuntu noble/main amd64 libjpeg-turbo8-dev amd64 2.1.5-2ubuntu2 [295 kB]
+#5 52.53 Get:239 http://archive.ubuntu.com/ubuntu noble/main amd64 libjpeg8-dev amd64 8c-2ubuntu11 [1484 B]
+#5 52.58 Get:240 http://archive.ubuntu.com/ubuntu noble/main amd64 libjpeg-dev amd64 8c-2ubuntu11 [1482 B]
+#5 52.58 Get:241 http://archive.ubuntu.com/ubuntu noble/universe amd64 libaec-dev amd64 1.1.2-1build1 [19.8 kB]
+#5 52.58 Get:242 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcurl4-openssl-dev amd64 8.5.0-2ubuntu10.16 [447 kB]
+#5 52.63 Get:243 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-dev amd64 1.10.10+repack-3.1ubuntu4 [2777 kB]
+#5 52.96 Get:244 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsuperlu-dev amd64 6.0.1+dfsg1-1build1 [20.7 kB]
+#5 52.96 Get:245 http://archive.ubuntu.com/ubuntu noble/universe amd64 libarmadillo-dev amd64 1:12.6.7+dfsg-1build2 [409 kB]
+#5 53.12 Get:246 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2-data all 1.2.11-1ubuntu0.6 [21.8 kB]
+#5 53.25 Get:247 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2t64 amd64 1.2.11-1ubuntu0.6 [397 kB]
+#5 53.54 Get:248 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2-dev amd64 1.2.11-1ubuntu0.6 [115 kB]
+#5 53.57 Get:249 http://archive.ubuntu.com/ubuntu noble/universe amd64 libunibreak5 amd64 5.1-2build1 [25.0 kB]
+#5 53.57 Get:250 http://archive.ubuntu.com/ubuntu noble/universe amd64 libass9 amd64 1:0.17.1-2build1 [104 kB]
+#5 53.60 Get:251 http://archive.ubuntu.com/ubuntu noble/universe amd64 libdraco8 amd64 1.5.6+dfsg-3build1 [833 kB]
+#5 53.84 Get:252 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libminizip1t64 amd64 1:1.3.dfsg-3.1ubuntu2.3 [22.2 kB]
+#5 53.84 Get:253 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpugixml1v5 amd64 1.14-0.1build1 [91.9 kB]
+#5 53.84 Get:254 http://archive.ubuntu.com/ubuntu noble/universe amd64 libassimp5 amd64 5.3.1+ds-2build1 [2273 kB]
+#5 54.14 Get:255 http://archive.ubuntu.com/ubuntu noble/main amd64 libasyncns0 amd64 0.8-6build4 [11.3 kB]
+#5 54.14 Get:256 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libavahi-common-data amd64 0.8-13ubuntu6.2 [30.1 kB]
+#5 54.14 Get:257 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libavahi-common3 amd64 0.8-13ubuntu6.2 [23.4 kB]
+#5 54.14 Get:258 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libavahi-client3 amd64 0.8-13ubuntu6.2 [26.8 kB]
+#5 54.14 Get:259 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva2 amd64 2.20.0-2ubuntu0.2 [66.4 kB]
+#5 54.14 Get:260 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva-drm2 amd64 2.20.0-2ubuntu0.2 [7124 B]
+#5 54.14 Get:261 http://archive.ubuntu.com/ubuntu noble/main amd64 libxfixes3 amd64 1:6.0.0-2build1 [10.8 kB]
+#5 54.14 Get:262 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva-x11-2 amd64 2.20.0-2ubuntu0.2 [12.0 kB]
+#5 54.14 Get:263 http://archive.ubuntu.com/ubuntu noble/main amd64 libvdpau1 amd64 1.5-2build1 [27.8 kB]
+#5 54.20 Get:264 http://archive.ubuntu.com/ubuntu noble/universe amd64 libvpl2 amd64 2023.3.0-1build1 [99.8 kB]
+#5 54.21 Get:265 http://archive.ubuntu.com/ubuntu noble/universe amd64 ocl-icd-libopencl1 amd64 2.3.2-1build1 [38.5 kB]
+#5 54.26 Get:266 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavutil58 amd64 7:6.1.1-3ubuntu5 [401 kB]
+#5 54.31 Get:267 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcodec2-1.2 amd64 1.2.0-2build1 [8998 kB]
+#5 55.60 Get:268 http://archive.ubuntu.com/ubuntu noble/universe amd64 libdav1d7 amd64 1.4.1-1build1 [604 kB]
+#5 55.61 Get:269 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgsm1 amd64 1.0.22-1build1 [27.8 kB]
+#5 55.61 Get:270 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhwy1t64 amd64 1.0.7-8.1build1 [584 kB]
+#5 55.63 Get:271 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liblcms2-2 amd64 2.14-2ubuntu0.1 [161 kB]
+#5 55.64 Get:272 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libjxl0.7 amd64 0.7.0-10.2ubuntu6.1 [1001 kB]
+#5 55.75 Get:273 http://archive.ubuntu.com/ubuntu noble/main amd64 libmp3lame0 amd64 3.100-6build1 [142 kB]
+#5 55.76 Get:274 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libopenjp2-7 amd64 2.5.0-2ubuntu0.6 [174 kB]
+#5 55.92 Get:275 http://archive.ubuntu.com/ubuntu noble/main amd64 libopus0 amd64 1.4-1build1 [208 kB]
+#5 55.94 Get:276 http://archive.ubuntu.com/ubuntu noble/universe amd64 librav1e0 amd64 0.7.1-2 [1022 kB]
+#5 56.14 Get:277 http://archive.ubuntu.com/ubuntu noble/main amd64 libcairo-gobject2 amd64 1.18.0-3build1 [127 kB]
+#5 56.14 Get:278 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgdk-pixbuf2.0-common all 2.42.10+dfsg-3ubuntu3.3 [8302 B]
+#5 56.14 Get:279 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtiff6 amd64 4.5.1+git230720-4ubuntu2.7 [201 kB]
+#5 56.14 Get:280 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgdk-pixbuf-2.0-0 amd64 2.42.10+dfsg-3ubuntu3.3 [147 kB]
+#5 56.14 Get:281 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 librsvg2-2 amd64 2.58.0+dfsg-1ubuntu0.1 [2141 kB]
+#5 56.31 Get:282 http://archive.ubuntu.com/ubuntu noble/universe amd64 libshine3 amd64 3.1.1-2build1 [23.2 kB]
+#5 56.31 Get:283 http://archive.ubuntu.com/ubuntu noble/main amd64 libsnappy1v5 amd64 1.1.10-1build1 [28.6 kB]
+#5 56.31 Get:284 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libspeex1 amd64 1.2.1-2ubuntu2.24.04.2 [59.8 kB]
+#5 56.32 Get:285 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsvtav1enc1d1 amd64 1.7.0+dfsg-2build1 [2425 kB]
+#5 56.61 Get:286 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsoxr0 amd64 0.1.3-4build3 [80.0 kB]
+#5 56.62 Get:287 http://archive.ubuntu.com/ubuntu noble/universe amd64 libswresample4 amd64 7:6.1.1-3ubuntu5 [63.8 kB]
+#5 56.62 Get:288 http://archive.ubuntu.com/ubuntu noble/main amd64 libogg0 amd64 1.3.5-3build1 [22.7 kB]
+#5 56.63 Get:289 http://archive.ubuntu.com/ubuntu noble/main amd64 libtheora0 amd64 1.1.1+dfsg.1-16.1build3 [211 kB]
+#5 56.65 Get:290 http://archive.ubuntu.com/ubuntu noble/main amd64 libtwolame0 amd64 0.4.0-2build3 [52.3 kB]
+#5 56.66 Get:291 http://archive.ubuntu.com/ubuntu noble/main amd64 libvorbis0a amd64 1.3.7-1build3 [97.6 kB]
+#5 56.67 Get:292 http://archive.ubuntu.com/ubuntu noble/main amd64 libvorbisenc2 amd64 1.3.7-1build3 [80.8 kB]
+#5 56.67 Get:293 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libvpx9 amd64 1.14.0-1ubuntu2.3 [1143 kB]
+#5 56.75 Get:294 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-utils-vendor amd64 0.0.5-1noble.20261025.230754 [105 kB]
+#5 56.91 Get:295 http://archive.ubuntu.com/ubuntu noble/main amd64 libwebpmux3 amd64 1.3.2-0.4build3 [25.7 kB]
+#5 56.91 Get:296 http://archive.ubuntu.com/ubuntu noble/universe amd64 libx264-164 amd64 2:0.164.3108+git31e19f9-1 [604 kB]
+#5 56.97 Get:297 http://archive.ubuntu.com/ubuntu noble/universe amd64 libx265-199 amd64 3.5-2build1 [1226 kB]
+#5 57.02 Get:298 http://archive.ubuntu.com/ubuntu noble/universe amd64 libxvidcore4 amd64 2:1.3.7-1build1 [219 kB]
+#5 57.04 Get:299 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzvbi-common all 0.2.42-2 [42.4 kB]
+#5 57.05 Get:300 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzvbi0t64 amd64 0.2.42-2 [261 kB]
+#5 57.08 Get:301 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavcodec60 amd64 7:6.1.1-3ubuntu5 [5851 kB]
+#5 57.87 Get:302 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavutil-dev amd64 7:6.1.1-3ubuntu5 [547 kB]
+#5 57.93 Get:303 http://archive.ubuntu.com/ubuntu noble/universe amd64 libswresample-dev amd64 7:6.1.1-3ubuntu5 [79.7 kB]
+#5 58.07 Get:304 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavcodec-dev amd64 7:6.1.1-3ubuntu5 [6504 kB]
+#5 58.76 Get:305 http://archive.ubuntu.com/ubuntu noble/main amd64 libraw1394-11 amd64 2.1.2-2build3 [26.2 kB]
+#5 58.76 Get:306 http://archive.ubuntu.com/ubuntu noble/main amd64 libavc1394-0 amd64 0.5.4-5build3 [15.4 kB]
+#5 58.76 Get:307 http://archive.ubuntu.com/ubuntu noble/universe amd64 libudfread0 amd64 1.1.2-1build1 [19.0 kB]
+#5 58.76 Get:308 http://archive.ubuntu.com/ubuntu noble/universe amd64 libbluray2 amd64 1:1.3.4-1build1 [159 kB]
+#5 58.79 Get:309 http://archive.ubuntu.com/ubuntu noble/universe amd64 libchromaprint1 amd64 1.5.1-5 [30.5 kB]
+#5 58.79 Get:310 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgme0 amd64 0.6.3-7build1 [134 kB]
+#5 58.80 Get:311 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmpg123-0t64 amd64 1.32.5-1ubuntu1.1 [169 kB]
+#5 58.82 Get:312 http://archive.ubuntu.com/ubuntu noble/main amd64 libvorbisfile3 amd64 1.3.7-1build3 [17.1 kB]
+#5 58.82 Get:313 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopenmpt0t64 amd64 0.7.3-1.1build3 [647 kB]
+#5 58.91 Get:314 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 librabbitmq4 amd64 0.11.0-1ubuntu0.2 [38.3 kB]
+#5 58.91 Get:315 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcjson1 amd64 1.7.17-1 [24.8 kB]
+#5 58.97 Get:316 http://archive.ubuntu.com/ubuntu noble/universe amd64 libmbedcrypto7t64 amd64 2.28.8-1 [209 kB]
+#5 58.99 Get:317 http://archive.ubuntu.com/ubuntu noble/universe amd64 librist4 amd64 0.2.10+dfsg-2 [74.9 kB]
+#5 59.00 Get:318 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsrt1.5-gnutls amd64 1.5.3-1build2 [316 kB]
+#5 59.04 Get:319 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libssh-gcrypt-4 amd64 0.10.6-2ubuntu0.6 [227 kB]
+#5 59.06 Get:320 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavformat60 amd64 7:6.1.1-3ubuntu5 [1153 kB]
+#5 59.20 Get:321 http://archive.ubuntu.com/ubuntu noble/universe amd64 libbs2b0 amd64 3.1.0+dfsg-7build1 [10.6 kB]
+#5 59.20 Get:322 http://archive.ubuntu.com/ubuntu noble/universe amd64 libflite1 amd64 2.2-6build3 [13.6 MB]
+#5 60.15 Get:323 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-math-vendor amd64 0.0.11-1noble.20261025.231053 [1104 kB]
+#5 61.31 Get:324 http://archive.ubuntu.com/ubuntu noble/universe amd64 libserd-0-0 amd64 0.32.2-1 [43.6 kB]
+#5 61.31 Get:325 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzix-0-0 amd64 0.4.2-2build1 [23.6 kB]
+#5 61.31 Get:326 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsord-0-0 amd64 0.16.16-2build1 [15.8 kB]
+#5 61.31 Get:327 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsratom-0-0 amd64 0.6.16-1build1 [17.3 kB]
+#5 61.31 Get:328 http://archive.ubuntu.com/ubuntu noble/universe amd64 liblilv-0-0 amd64 0.24.22-1build1 [41.0 kB]
+#5 61.33 Get:329 http://archive.ubuntu.com/ubuntu noble/universe amd64 libmysofa1 amd64 1.3.2+dfsg-2ubuntu2 [1158 kB]
+#5 61.54 Get:330 http://archive.ubuntu.com/ubuntu noble/universe amd64 libplacebo338 amd64 6.338.2-2build1 [2654 kB]
+#5 61.77 Get:331 http://archive.ubuntu.com/ubuntu noble/main amd64 libflac12t64 amd64 1.4.3+ds-2.1ubuntu2 [197 kB]
+#5 61.79 Get:332 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsndfile1 amd64 1.2.2-1ubuntu5.24.04.3 [210 kB]
+#5 61.92 Get:333 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpulse0 amd64 1:16.1+dfsg1-2ubuntu10.1 [292 kB]
+#5 61.95 Get:334 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsphinxbase3t64 amd64 0.8+5prealpha+1-17build2 [126 kB]
+#5 61.96 Get:335 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocketsphinx3 amd64 0.8.0+real5prealpha+1-15ubuntu5 [133 kB]
+#5 61.97 Get:336 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpostproc57 amd64 7:6.1.1-3ubuntu5 [49.9 kB]
+#5 61.97 Get:337 http://archive.ubuntu.com/ubuntu noble/main amd64 libfftw3-double3 amd64 3.3.10-1ubuntu3 [838 kB]
+#5 62.01 Get:338 http://archive.ubuntu.com/ubuntu noble/main amd64 libsamplerate0 amd64 0.2.2-4build1 [1344 kB]
+#5 62.15 Get:339 http://archive.ubuntu.com/ubuntu noble/universe amd64 librubberband2 amd64 3.3.0+dfsg-2build1 [130 kB]
+#5 62.16 Get:340 http://archive.ubuntu.com/ubuntu noble/universe amd64 libswscale7 amd64 7:6.1.1-3ubuntu5 [193 kB]
+#5 62.18 Get:341 http://archive.ubuntu.com/ubuntu noble/universe amd64 libvidstab1.1 amd64 1.1.0-2build1 [38.5 kB]
+#5 62.19 Get:342 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzimg2 amd64 3.0.5+ds1-1build1 [254 kB]
+#5 62.21 Get:343 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavfilter9 amd64 7:6.1.1-3ubuntu5 [4235 kB]
+#5 62.85 Get:344 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcaca0 amd64 0.99.beta20-4ubuntu0.2 [209 kB]
+#5 62.86 Get:345 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcdio19t64 amd64 2.1.0-4.1ubuntu1.2 [62.4 kB]
+#5 62.87 Get:346 http://archive.ubuntu.com/ubuntu noble/main amd64 libcdio-cdda2t64 amd64 10.2+2.0.1-1.1build2 [16.5 kB]
+#5 62.88 Get:347 http://archive.ubuntu.com/ubuntu noble/main amd64 libcdio-paranoia2t64 amd64 10.2+2.0.1-1.1build2 [16.6 kB]
+#5 62.88 Get:348 http://archive.ubuntu.com/ubuntu noble/universe amd64 libdc1394-25 amd64 2.2.6-4build1 [90.1 kB]
+#5 63.00 Get:349 http://archive.ubuntu.com/ubuntu noble/main amd64 libiec61883-0 amd64 1.2.0-6build1 [24.5 kB]
+#5 63.13 Get:350 http://archive.ubuntu.com/ubuntu noble/main amd64 libjack-jackd2-0 amd64 1.9.21~dfsg-3ubuntu3 [289 kB]
+#5 63.35 Get:351 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopenal-data all 1:1.23.1-4build1 [161 kB]
+#5 63.38 Get:352 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsndio7.0 amd64 1.9.0-0.3build3 [29.6 kB]
+#5 63.39 Get:353 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopenal1 amd64 1:1.23.1-4build1 [540 kB]
+#5 63.46 Get:354 http://archive.ubuntu.com/ubuntu noble/main amd64 libdecor-0-0 amd64 0.2.2-1build2 [16.5 kB]
+#5 63.46 Get:355 http://archive.ubuntu.com/ubuntu noble/main amd64 libwayland-cursor0 amd64 1.22.0-2.1build1 [10.4 kB]
+#5 63.46 Get:356 http://archive.ubuntu.com/ubuntu noble/main amd64 libwayland-egl1 amd64 1.22.0-2.1build1 [5628 B]
+#5 63.46 Get:357 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcursor1 amd64 1:1.2.1-1build1 [20.7 kB]
+#5 63.46 Get:358 http://archive.ubuntu.com/ubuntu noble/main amd64 libxrandr2 amd64 2:1.5.2-2build1 [19.7 kB]
+#5 63.46 Get:359 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsdl2-2.0-0 amd64 2.30.0+dfsg-1ubuntu3.1 [686 kB]
+#5 63.78 Get:360 http://archive.ubuntu.com/ubuntu noble/main amd64 libxv1 amd64 2:1.0.11-1.1build1 [10.7 kB]
+#5 63.78 Get:361 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavdevice60 amd64 7:6.1.1-3ubuntu5 [82.3 kB]
+#5 63.78 Get:362 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavformat-dev amd64 7:6.1.1-3ubuntu5 [1398 kB]
+#5 63.80 Get:363 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpostproc-dev amd64 7:6.1.1-3ubuntu5 [50.3 kB]
+#5 63.84 Get:364 http://archive.ubuntu.com/ubuntu noble/universe amd64 libswscale-dev amd64 7:6.1.1-3ubuntu5 [224 kB]
+#5 63.94 Get:365 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavfilter-dev amd64 7:6.1.1-3ubuntu5 [2265 kB]
+#5 64.13 Get:366 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavdevice-dev amd64 7:6.1.1-3ubuntu5 [94.6 kB]
+#5 64.13 Get:367 http://archive.ubuntu.com/ubuntu noble/universe amd64 libbenchmark1.8.3 amd64 1.8.3-3 [160 kB]
+#5 64.16 Get:368 http://archive.ubuntu.com/ubuntu noble/universe amd64 libbenchmark-dev amd64 1.8.3-3 [86.8 kB]
+#5 64.17 Get:369 http://archive.ubuntu.com/ubuntu noble/universe amd64 libblosc1 amd64 1.21.5+ds-1build1 [36.2 kB]
+#5 64.17 Get:370 http://archive.ubuntu.com/ubuntu noble/universe amd64 libblosc-dev amd64 1.21.5+ds-1build1 [43.7 kB]
+#5 64.17 Get:371 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost1.83-dev amd64 1.83.0-2.1ubuntu3.3 [10.7 MB]
+#5 65.43 Get:372 http://archive.ubuntu.com/ubuntu noble/main amd64 libboost-dev amd64 1.83.0.1ubuntu2 [4308 B]
+#5 65.43 Get:373 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost1.83-tools-dev amd64 1.83.0-2.1ubuntu3.3 [1402 kB]
+#5 65.65 Get:374 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-tools-dev amd64 1.83.0.1ubuntu2 [4238 B]
+#5 65.65 Get:375 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-atomic1.83.0 amd64 1.83.0-2.1ubuntu3.3 [240 kB]
+#5 65.65 Get:376 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-atomic1.83-dev amd64 1.83.0-2.1ubuntu3.3 [235 kB]
+#5 65.66 Get:377 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-atomic-dev amd64 1.83.0.1ubuntu2 [4360 B]
+#5 65.66 Get:378 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-chrono1.83.0t64 amd64 1.83.0-2.1ubuntu3.3 [245 kB]
+#5 65.74 Get:379 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-chrono1.83-dev amd64 1.83.0-2.1ubuntu3.3 [246 kB]
+#5 65.77 Get:380 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-chrono-dev amd64 1.83.0.1ubuntu2 [4672 B]
+#5 65.77 Get:381 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-container1.83.0 amd64 1.83.0-2.1ubuntu3.3 [261 kB]
+#5 65.78 Get:382 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-container1.83-dev amd64 1.83.0-2.1ubuntu3.3 [267 kB]
+#5 65.80 Get:383 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-container-dev amd64 1.83.0.1ubuntu2 [4530 B]
+#5 65.80 Get:384 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-date-time1.83.0 amd64 1.83.0-2.1ubuntu3.3 [236 kB]
+#5 65.82 Get:385 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-serialization1.83.0 amd64 1.83.0-2.1ubuntu3.3 [342 kB]
+#5 65.86 Get:386 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-serialization1.83-dev amd64 1.83.0-2.1ubuntu3.3 [387 kB]
+#5 65.91 Get:387 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-date-time1.83-dev amd64 1.83.0-2.1ubuntu3.3 [239 kB]
+#5 65.94 Get:388 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-system1.83.0 amd64 1.83.0-2.1ubuntu3.3 [236 kB]
+#5 65.97 Get:389 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-system1.83-dev amd64 1.83.0-2.1ubuntu3.3 [231 kB]
+#5 66.00 Get:390 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-thread1.83.0 amd64 1.83.0-2.1ubuntu3.3 [276 kB]
+#5 66.20 Get:391 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-thread1.83-dev amd64 1.83.0-2.1ubuntu3.3 [282 kB]
+#5 66.22 Get:392 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-context1.83.0 amd64 1.83.0-2.1ubuntu3.3 [237 kB]
+#5 66.24 Get:393 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-context1.83-dev amd64 1.83.0-2.1ubuntu3.3 [232 kB]
+#5 66.26 Get:394 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-context-dev amd64 1.83.0.1ubuntu2 [4276 B]
+#5 66.26 Get:395 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-coroutine1.83.0 amd64 1.83.0-2.1ubuntu3.3 [234 kB]
+#5 66.27 Get:396 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-coroutine1.83-dev amd64 1.83.0-2.1ubuntu3.3 [237 kB]
+#5 66.27 Get:397 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-coroutine-dev amd64 1.83.0.1ubuntu2 [4344 B]
+#5 66.27 Get:398 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-date-time-dev amd64 1.83.0.1ubuntu2 [4058 B]
+#5 66.27 Get:399 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-exception1.83-dev amd64 1.83.0-2.1ubuntu3.3 [229 kB]
+#5 66.28 Get:400 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-exception-dev amd64 1.83.0.1ubuntu2 [4058 B]
+#5 66.32 Get:401 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-filesystem1.83.0 amd64 1.83.0-2.1ubuntu3.3 [284 kB]
+#5 66.36 Get:402 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-filesystem1.83-dev amd64 1.83.0-2.1ubuntu3.3 [301 kB]
+#5 66.39 Get:403 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-fiber1.83.0 amd64 1.83.0-2.1ubuntu3.3 [254 kB]
+#5 66.42 Get:404 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-fiber1.83-dev amd64 1.83.0-2.1ubuntu3.3 [268 kB]
+#5 66.45 Get:405 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-fiber-dev amd64 1.83.0.1ubuntu2 [4486 B]
+#5 66.46 Get:406 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-filesystem-dev amd64 1.83.0.1ubuntu2 [4096 B]
+#5 66.46 Get:407 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-graph1.83.0 amd64 1.83.0-2.1ubuntu3.3 [361 kB]
+#5 66.50 Get:408 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-regex1.83.0 amd64 1.83.0-2.1ubuntu3.3 [340 kB]
+#5 66.62 Get:409 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-regex1.83-dev amd64 1.83.0-2.1ubuntu3.3 [355 kB]
+#5 66.65 Get:410 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-test1.83.0 amd64 1.83.0-2.1ubuntu3.3 [454 kB]
+#5 66.70 Get:411 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-test1.83-dev amd64 1.83.0-2.1ubuntu3.3 [566 kB]
+#5 66.70 Get:412 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-graph1.83-dev amd64 1.83.0-2.1ubuntu3.3 [399 kB]
+#5 66.74 Get:413 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-graph-dev amd64 1.83.0.1ubuntu2 [4160 B]
+#5 66.74 Get:414 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-core-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [92.0 kB]
+#5 66.75 Get:415 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-pthreads-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [7984 B]
+#5 66.75 Get:416 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpsm-infinipath1 amd64 3.3+20.604758e7-6.3build1 [178 kB]
+#5 66.77 Get:417 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpsm2-2 amd64 11.2.185-2build1 [194 kB]
+#5 66.80 Get:418 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 librdmacm1t64 amd64 50.0-2ubuntu0.2 [70.7 kB]
+#5 66.81 Get:419 http://archive.ubuntu.com/ubuntu noble/universe amd64 libfabric1 amd64 1.17.0-3build2 [657 kB]
+#5 66.88 Get:420 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhwloc15 amd64 2.10.0-1build1 [172 kB]
+#5 66.90 Get:421 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libmunge2 amd64 0.5.15-4ubuntu0.1 [14.8 kB]
+#5 66.90 Get:422 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libxnvctrl0 amd64 510.47.03-0ubuntu4.24.04.1 [12.7 kB]
+#5 66.90 Get:423 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhwloc-plugins amd64 2.10.0-1build1 [15.7 kB]
+#5 66.90 Get:424 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpmix2t64 amd64 5.0.1-4.1build1 [697 kB]
+#5 67.06 Get:425 http://archive.ubuntu.com/ubuntu noble/universe amd64 libucx0 amd64 1.16.0+ds-5ubuntu1 [1140 kB]
+#5 67.12 Get:426 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopenmpi3t64 amd64 4.1.6-7ubuntu2 [2563 kB]
+#5 67.50 Get:427 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-mpi1.83.0 amd64 1.83.0-2.1ubuntu3.3 [271 kB]
+#5 67.51 Get:428 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-graph-parallel1.83.0 amd64 1.83.0-2.1ubuntu3.3 [278 kB]
+#5 67.57 Get:429 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-graph-parallel1.83-dev amd64 1.83.0-2.1ubuntu3.3 [288 kB]
+#5 67.58 Get:430 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-graph-parallel-dev amd64 1.83.0.1ubuntu2 [4192 B]
+#5 67.58 Get:431 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-iostreams1.83.0 amd64 1.83.0-2.1ubuntu3.3 [260 kB]
+#5 67.58 Get:432 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-iostreams1.83-dev amd64 1.83.0-2.1ubuntu3.3 [264 kB]
+#5 67.60 Get:433 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-iostreams-dev amd64 1.83.0.1ubuntu2 [4046 B]
+#5 67.60 Get:434 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-json1.83.0 amd64 1.83.0-2.1ubuntu3.3 [365 kB]
+#5 67.78 Get:435 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-json1.83-dev amd64 1.83.0-2.1ubuntu3.3 [380 kB]
+#5 67.79 Get:436 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-json-dev amd64 1.83.0.1ubuntu2 [4172 B]
+#5 67.79 Get:437 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-locale1.83.0 amd64 1.83.0-2.1ubuntu3.3 [413 kB]
+#5 67.80 Get:438 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-locale1.83-dev amd64 1.83.0-2.1ubuntu3.3 [582 kB]
+#5 67.84 Get:439 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-locale-dev amd64 1.83.0.1ubuntu2 [4378 B]
+#5 67.84 Get:440 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-log1.83.0 amd64 1.83.0-2.1ubuntu3.3 [679 kB]
+#5 67.95 Get:441 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-log1.83-dev amd64 1.83.0-2.1ubuntu3.3 [937 kB]
+#5 68.09 Get:442 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-log-dev amd64 1.83.0.1ubuntu2 [4260 B]
+#5 68.09 Get:443 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-math1.83.0 amd64 1.83.0-2.1ubuntu3.3 [440 kB]
+#5 68.38 Get:444 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-math1.83-dev amd64 1.83.0-2.1ubuntu3.3 [586 kB]
+#5 68.44 Get:445 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-math-dev amd64 1.83.0.1ubuntu2 [4264 B]
+#5 68.44 Get:446 http://archive.ubuntu.com/ubuntu noble/universe amd64 openmpi-common all 4.1.6-7ubuntu2 [170 kB]
+#5 68.44 Get:447 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnl-3-dev amd64 3.7.0-0.3build1.1 [99.5 kB]
+#5 68.44 Get:448 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnl-route-3-dev amd64 3.7.0-0.3build1.1 [216 kB]
+#5 68.44 Get:449 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libibverbs-dev amd64 50.0-2ubuntu0.2 [686 kB]
+#5 68.57 Get:450 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnuma-dev amd64 2.0.18-1ubuntu0.24.04.1 [37.0 kB]
+#5 68.78 Get:451 http://archive.ubuntu.com/ubuntu noble/main amd64 libltdl-dev amd64 2.4.7-7build1 [168 kB]
+#5 68.94 Get:452 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhwloc-dev amd64 2.10.0-1build1 [268 kB]
+#5 69.03 Get:453 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [145 kB]
+#5 69.07 Get:454 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-extra-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [64.7 kB]
+#5 69.07 Get:455 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-openssl-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [15.8 kB]
+#5 69.07 Get:456 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-dev amd64 2.1.12-stable-9ubuntu2.3 [274 kB]
+#5 69.12 Get:457 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpmix-dev amd64 5.0.1-4.1build1 [4018 kB]
+#5 69.90 Get:458 http://archive.ubuntu.com/ubuntu noble/universe amd64 libjs-jquery-ui all 1.13.2+dfsg-1 [252 kB]
+#5 69.90 Get:459 http://archive.ubuntu.com/ubuntu noble/universe amd64 openmpi-bin amd64 4.1.6-7ubuntu2 [114 kB]
+#5 69.90 Get:460 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopenmpi-dev amd64 4.1.6-7ubuntu2 [864 kB]
+#5 69.97 Get:461 http://archive.ubuntu.com/ubuntu noble/universe amd64 mpi-default-dev amd64 1.15build1 [3154 B]
+#5 69.97 Get:462 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-mpi1.83-dev amd64 1.83.0-2.1ubuntu3.3 [296 kB]
+#5 70.01 Get:463 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-mpi-dev amd64 1.83.0.1ubuntu2 [4144 B]
+#5 70.01 Get:464 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-python1.83.0 amd64 1.83.0-2.1ubuntu3.3 [312 kB]
+#5 70.07 Get:465 http://archive.ubuntu.com/ubuntu noble/universe amd64 mpi-default-bin amd64 1.15build1 [2376 B]
+#5 70.07 Get:466 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-mpi-python1.83.0 amd64 1.83.0-2.1ubuntu3.3 [362 kB]
+#5 70.21 Get:467 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-mpi-python1.83-dev amd64 1.83.0-2.1ubuntu3.3 [237 kB]
+#5 70.21 Get:468 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-mpi-python-dev amd64 1.83.0.1ubuntu2 [4196 B]
+#5 70.21 Get:469 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-numpy1.83.0 amd64 1.83.0-2.1ubuntu3.3 [242 kB]
+#5 70.21 Get:470 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-numpy1.83-dev amd64 1.83.0-2.1ubuntu3.3 [247 kB]
+#5 70.21 Get:471 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-numpy-dev amd64 1.83.0.1ubuntu2 [4100 B]
+#5 70.21 Get:472 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-program-options1.83.0 amd64 1.83.0-2.1ubuntu3.3 [321 kB]
+#5 70.23 Get:473 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-program-options1.83-dev amd64 1.83.0-2.1ubuntu3.3 [388 kB]
+#5 70.27 Get:474 http://archive.ubuntu.com/ubuntu noble/main amd64 libboost-program-options-dev amd64 1.83.0.1ubuntu2 [4086 B]
+#5 70.27 Get:475 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-python1.83-dev amd64 1.83.0-2.1ubuntu3.3 [337 kB]
+#5 70.31 Get:476 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-python-dev amd64 1.83.0.1ubuntu2 [4344 B]
+#5 70.36 Get:477 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-random1.83.0 amd64 1.83.0-2.1ubuntu3.3 [243 kB]
+#5 70.44 Get:478 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-random1.83-dev amd64 1.83.0-2.1ubuntu3.3 [241 kB]
+#5 70.47 Get:479 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-random-dev amd64 1.83.0.1ubuntu2 [4062 B]
+#5 70.47 Get:480 http://archive.ubuntu.com/ubuntu noble/main amd64 libboost-regex-dev amd64 1.83.0.1ubuntu2 [4324 B]
+#5 70.47 Get:481 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-serialization-dev amd64 1.83.0.1ubuntu2 [4280 B]
+#5 70.47 Get:482 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-stacktrace1.83.0 amd64 1.83.0-2.1ubuntu3.3 [290 kB]
+#5 70.49 Get:483 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-stacktrace1.83-dev amd64 1.83.0-2.1ubuntu3.3 [246 kB]
+#5 70.54 Get:484 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-stacktrace-dev amd64 1.83.0.1ubuntu2 [4068 B]
+#5 70.54 Get:485 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-system-dev amd64 1.83.0.1ubuntu2 [4206 B]
+#5 70.54 Get:486 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-test-dev amd64 1.83.0.1ubuntu2 [4090 B]
+#5 70.54 Get:487 http://archive.ubuntu.com/ubuntu noble/main amd64 libboost-thread-dev amd64 1.83.0.1ubuntu2 [4088 B]
+#5 70.60 Get:488 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-timer1.83.0 amd64 1.83.0-2.1ubuntu3.3 [241 kB]
+#5 70.63 Get:489 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-timer1.83-dev amd64 1.83.0-2.1ubuntu3.3 [237 kB]
+#5 70.66 Get:490 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-timer-dev amd64 1.83.0.1ubuntu2 [4190 B]
+#5 70.66 Get:491 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-type-erasure1.83.0 amd64 1.83.0-2.1ubuntu3.3 [246 kB]
+#5 70.71 Get:492 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-type-erasure1.83-dev amd64 1.83.0-2.1ubuntu3.3 [250 kB]
+#5 70.74 Get:493 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-type-erasure-dev amd64 1.83.0.1ubuntu2 [4162 B]
+#5 70.75 Get:494 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-url1.83.0 amd64 1.83.0-2.1ubuntu3.3 [344 kB]
+#5 70.87 Get:495 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-url1.83-dev amd64 1.83.0-2.1ubuntu3.3 [444 kB]
+#5 70.89 Get:496 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-url-dev amd64 1.83.0.1ubuntu2 [4192 B]
+#5 70.89 Get:497 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-wave1.83.0 amd64 1.83.0-2.1ubuntu3.3 [454 kB]
+#5 70.89 Get:498 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-wave1.83-dev amd64 1.83.0-2.1ubuntu3.3 [499 kB]
+#5 70.94 Get:499 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-wave-dev amd64 1.83.0.1ubuntu2 [4096 B]
+#5 70.94 Get:500 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-nowide1.83.0 amd64 1.83.0-2.1ubuntu3.3 [241 kB]
+#5 70.97 Get:501 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libboost-nowide1.83-dev amd64 1.83.0-2.1ubuntu3.3 [236 kB]
+#5 70.99 Get:502 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-nowide-dev amd64 1.83.0.1ubuntu2 [4136 B]
+#5 70.99 Get:503 http://archive.ubuntu.com/ubuntu noble/universe amd64 libboost-all-dev amd64 1.83.0.1ubuntu2 [2286 B]
+#5 70.99 Get:504 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libbrotli-dev amd64 1.1.0-2ubuntu0.1 [353 kB]
+#5 71.03 Get:505 http://archive.ubuntu.com/ubuntu noble/universe amd64 libbtf2 amd64 1:7.6.1+dfsg-1build1 [13.6 kB]
+#5 71.03 Get:506 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libbz2-dev amd64 1.0.8-5.1ubuntu0.1 [33.6 kB]
+#5 71.03 Get:507 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcamd3 amd64 1:7.6.1+dfsg-1build1 [23.8 kB]
+#5 71.03 Get:508 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcap-dev amd64 1:2.66-5ubuntu2.4 [596 kB]
+#5 71.10 Get:509 http://archive.ubuntu.com/ubuntu noble/universe amd64 libccolamd3 amd64 1:7.6.1+dfsg-1build1 [25.9 kB]
+#5 71.10 Get:510 http://archive.ubuntu.com/ubuntu noble/main amd64 libcolamd3 amd64 1:7.6.1+dfsg-1build1 [19.4 kB]
+#5 71.10 Get:511 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcholmod5 amd64 1:7.6.1+dfsg-1build1 [667 kB]
+#5 71.27 Get:512 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgflags2.2 amd64 2.2.2-2build1 [74.5 kB]
+#5 71.27 Get:513 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libunwind8 amd64 1.6.2-3build1.1 [55.3 kB]
+#5 71.27 Get:514 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgoogle-glog0v6t64 amd64 0.6.0-2.1build1 [62.9 kB]
+#5 71.28 Get:515 http://archive.ubuntu.com/ubuntu noble/universe amd64 libspqr4 amd64 1:7.6.1+dfsg-1build1 [135 kB]
+#5 71.29 Get:516 http://archive.ubuntu.com/ubuntu noble/universe amd64 libceres4t64 amd64 2.2.0+dfsg-4.1ubuntu2 [1074 kB]
+#5 71.36 Get:517 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgflags-dev amd64 2.2.2-2build1 [109 kB]
+#5 71.55 Get:518 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liblzma-dev amd64 5.6.1+really5.4.5-1ubuntu0.4 [176 kB]
+#5 71.56 Get:519 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libunwind-dev amd64 1.6.2-3build1.1 [1906 kB]
+#5 71.64 Get:520 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgoogle-glog-dev amd64 0.6.0-2.1build1 [107 kB]
+#5 71.65 Get:521 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcxsparse4 amd64 1:7.6.1+dfsg-1build1 [75.1 kB]
+#5 71.67 Get:522 http://archive.ubuntu.com/ubuntu noble/universe amd64 libklu2 amd64 1:7.6.1+dfsg-1build1 [79.0 kB]
+#5 71.67 Get:523 http://archive.ubuntu.com/ubuntu noble/universe amd64 libldl3 amd64 1:7.6.1+dfsg-1build1 [13.3 kB]
+#5 71.67 Get:524 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsuitesparse-mongoose3 amd64 1:7.6.1+dfsg-1build1 [33.5 kB]
+#5 71.68 Get:525 http://archive.ubuntu.com/ubuntu noble/universe amd64 libumfpack6 amd64 1:7.6.1+dfsg-1build1 [268 kB]
+#5 71.71 Get:526 http://archive.ubuntu.com/ubuntu noble/universe amd64 librbio4 amd64 1:7.6.1+dfsg-1build1 [26.5 kB]
+#5 71.71 Get:527 http://archive.ubuntu.com/ubuntu noble/universe amd64 libspex2 amd64 1:7.6.1+dfsg-1build1 [35.0 kB]
+#5 71.81 Get:528 http://archive.ubuntu.com/ubuntu noble/universe amd64 libparu0 amd64 1:7.6.1+dfsg-1build1 [50.0 kB]
+#5 71.81 Get:529 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsuitesparse-dev amd64 1:7.6.1+dfsg-1build1 [1535 kB]
+#5 71.93 Get:530 http://archive.ubuntu.com/ubuntu noble/universe amd64 libceres-dev amd64 2.2.0+dfsg-4.1ubuntu2 [1703 kB]
+#5 72.21 Get:531 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcfitsio10t64 amd64 4.3.1-1.1build2 [528 kB]
+#5 72.26 Get:532 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcfitsio-dev amd64 4.3.1-1.1build2 [598 kB]
+#5 72.32 Get:533 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcharls2 amd64 2.4.2-2build2 [90.4 kB]
+#5 72.34 Get:534 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libllvm18 amd64 1:18.1.3-1ubuntu1 [27.5 MB]
+#5 75.70 Get:535 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libclang1-18 amd64 1:18.1.3-1ubuntu1 [7803 kB]
+#5 76.61 Get:536 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcli11-dev all 2.4.1+ds-1 [77.4 kB]
+#5 76.61 Get:537 http://archive.ubuntu.com/ubuntu noble/universe amd64 libdav1d-dev amd64 1.4.1-1build1 [25.3 kB]
+#5 76.61 Get:538 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdbus-1-dev amd64 1.14.10-4ubuntu4.2 [190 kB]
+#5 76.63 Get:539 http://archive.ubuntu.com/ubuntu noble/main amd64 libraw1394-dev amd64 2.1.2-2build3 [38.3 kB]
+#5 76.63 Get:540 http://archive.ubuntu.com/ubuntu noble/universe amd64 libdc1394-dev amd64 2.2.6-4build1 [119 kB]
+#5 76.64 Get:541 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libde265-0 amd64 1.0.15-1ubuntu0.2 [167 kB]
+#5 76.64 Get:542 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libde265-dev amd64 1.0.15-1ubuntu0.2 [12.6 kB]
+#5 76.64 Get:543 http://archive.ubuntu.com/ubuntu noble/main amd64 libwayland-server0 amd64 1.22.0-2.1build1 [33.9 kB]
+#5 76.64 Get:544 http://archive.ubuntu.com/ubuntu noble/main amd64 libwayland-bin amd64 1.22.0-2.1build1 [20.6 kB]
+#5 76.66 Get:545 http://archive.ubuntu.com/ubuntu noble/main amd64 libffi-dev amd64 3.4.6-1build1 [62.8 kB]
+#5 76.70 Get:546 http://archive.ubuntu.com/ubuntu noble/main amd64 libwayland-dev amd64 1.22.0-2.1build1 [71.3 kB]
+#5 76.71 Get:547 http://archive.ubuntu.com/ubuntu noble/main amd64 libdecor-0-dev amd64 0.2.2-1build2 [5726 B]
+#5 76.71 Get:548 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdeflate-dev amd64 1.19-1build1.1 [50.9 kB]
+#5 76.72 Get:549 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdrm-radeon1 amd64 2.4.125-1ubuntu0.1~24.04.2 [20.8 kB]
+#5 76.72 Get:550 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdrm-nouveau2 amd64 2.4.125-1ubuntu0.1~24.04.2 [17.6 kB]
+#5 76.86 Get:551 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpciaccess-dev amd64 0.17-3ubuntu0.24.04.3 [22.0 kB]
+#5 77.00 Get:552 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdrm-dev amd64 2.4.125-1ubuntu0.1~24.04.2 [314 kB]
+#5 77.24 Get:553 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libelf-dev amd64 0.190-1.1ubuntu0.2 [68.5 kB]
+#5 77.25 Get:554 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdw1t64 amd64 0.190-1.1ubuntu0.2 [261 kB]
+#5 77.31 Get:555 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdw-dev amd64 0.190-1.1ubuntu0.2 [340 kB]
+#5 77.35 Get:556 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libexif12 amd64 0.6.24-1ubuntu0.24.04.1 [88.3 kB]
+#5 77.36 Get:557 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libexif-dev amd64 0.6.24-1ubuntu0.24.04.1 [110 kB]
+#5 77.38 Get:558 http://archive.ubuntu.com/ubuntu noble/universe amd64 libexpected-dev all 1.1.0-2 [19.1 kB]
+#5 77.39 Get:559 http://archive.ubuntu.com/ubuntu noble/universe amd64 libccd2 amd64 2.1-2 [21.8 kB]
+#5 77.39 Get:560 http://archive.ubuntu.com/ubuntu noble/universe amd64 liboctomap1.9t64 amd64 1.9.7+dfsg-3.1build3 [81.6 kB]
+#5 77.40 Get:561 http://archive.ubuntu.com/ubuntu noble/universe amd64 libfcl0.7 amd64 0.7.0-3build2 [846 kB]
+#5 77.63 Get:562 http://archive.ubuntu.com/ubuntu noble/universe amd64 libflann1.9 amd64 1.9.2+dfsg-2build1 [794 kB]
+#5 77.64 Get:563 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-openmpi-103-1t64 amd64 1.10.10+repack-3.1ubuntu4 [1325 kB]
+#5 77.91 Get:564 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-openmpi-fortran-102t64 amd64 1.10.10+repack-3.1ubuntu4 [85.5 kB]
+#5 77.92 Get:565 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-openmpi-hl-100t64 amd64 1.10.10+repack-3.1ubuntu4 [56.4 kB]
+#5 77.93 Get:566 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-openmpi-hl-fortran-100t64 amd64 1.10.10+repack-3.1ubuntu4 [31.7 kB]
+#5 77.93 Get:567 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-openmpi-cpp-103-1t64 amd64 1.10.10+repack-3.1ubuntu4 [127 kB]
+#5 77.95 Get:568 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-openmpi-hl-cpp-100t64 amd64 1.10.10+repack-3.1ubuntu4 [11.2 kB]
+#5 77.95 Get:569 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-openmpi-dev amd64 1.10.10+repack-3.1ubuntu4 [2850 kB]
+#5 78.23 Get:570 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf5-mpi-dev amd64 1.10.10+repack-3.1ubuntu4 [4622 B]
+#5 78.23 Get:571 http://archive.ubuntu.com/ubuntu noble/universe amd64 libflann-dev amd64 1.9.2+dfsg-2build1 [816 kB]
+#5 78.40 Get:572 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpng-dev amd64 1.6.43-5ubuntu0.7 [265 kB]
+#5 78.43 Get:573 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libfreetype-dev amd64 2.13.2+dfsg-1ubuntu0.2 [574 kB]
+#5 78.48 Get:574 http://archive.ubuntu.com/ubuntu noble/universe amd64 libfyba0t64 amd64 4.1.1-11build1 [119 kB]
+#5 78.48 Get:575 http://archive.ubuntu.com/ubuntu noble/universe amd64 libfyba-dev amd64 4.1.1-11build1 [178 kB]
+#5 78.53 Get:576 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgbm-dev amd64 25.2.8-0ubuntu0.24.04.5 [12.8 kB]
+#5 78.54 Get:577 http://archive.ubuntu.com/ubuntu noble/universe amd64 libfreexl1 amd64 2.0.0-1build2 [41.7 kB]
+#5 78.54 Get:578 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgeos3.12.1t64 amd64 3.12.1-3build1 [849 kB]
+#5 78.62 Get:579 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgeos-c1t64 amd64 3.12.1-3build1 [94.5 kB]
+#5 78.62 Get:580 http://archive.ubuntu.com/ubuntu noble/universe amd64 proj-data all 9.4.0-1build2 [7885 kB]
+#5 79.55 Get:581 http://archive.ubuntu.com/ubuntu noble/universe amd64 libproj25 amd64 9.4.0-1build2 [1396 kB]
+#5 79.68 Get:582 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgeotiff5 amd64 1.7.1-5build1 [62.9 kB]
+#5 79.68 Get:583 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgif7 amd64 5.2.2-1ubuntu1.2 [35.6 kB]
+#5 79.69 Get:584 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf4-0-alt amd64 4.2.16-4build1 [282 kB]
+#5 79.72 Get:585 http://archive.ubuntu.com/ubuntu noble/universe amd64 liburiparser1 amd64 0.9.7+dfsg-2build1 [35.8 kB]
+#5 79.72 Get:586 http://archive.ubuntu.com/ubuntu noble/universe amd64 libkmlbase1t64 amd64 1.3.0-12build1 [49.9 kB]
+#5 79.74 Get:587 http://archive.ubuntu.com/ubuntu noble/universe amd64 libkmldom1t64 amd64 1.3.0-12build1 [156 kB]
+#5 79.76 Get:588 http://archive.ubuntu.com/ubuntu noble/universe amd64 libkmlengine1t64 amd64 1.3.0-12build1 [71.4 kB]
+#5 79.77 Get:589 http://archive.ubuntu.com/ubuntu noble/universe amd64 libnetcdf19t64 amd64 1:4.9.2-5ubuntu4 [473 kB]
+#5 79.84 Get:590 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libodbc2 amd64 2.3.12-1ubuntu0.24.04.1 [158 kB]
+#5 79.86 Get:591 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 unixodbc-common all 2.3.12-1ubuntu0.24.04.1 [8806 B]
+#5 79.86 Get:592 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libodbcinst2 amd64 2.3.12-1ubuntu0.24.04.1 [30.7 kB]
+#5 79.87 Get:593 http://archive.ubuntu.com/ubuntu noble/universe amd64 libogdi4.1 amd64 4.1.1+ds-3build1 [226 kB]
+#5 79.89 Get:594 http://archive.ubuntu.com/ubuntu noble/main amd64 libnspr4 amd64 2:4.35-1.1build1 [117 kB]
+#5 79.92 Get:595 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnss3 amd64 2:3.98-1ubuntu0.3 [1445 kB]
+#5 80.16 Get:596 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpoppler134 amd64 24.02.0-1ubuntu9.11 [1118 kB]
+#5 80.29 Get:597 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpq5 amd64 16.16-0ubuntu0.24.04.1 [155 kB]
+#5 80.31 Get:598 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqhull-r8.0 amd64 2020.2-6build1 [193 kB]
+#5 80.32 Get:599 http://archive.ubuntu.com/ubuntu noble/universe amd64 librttopo1 amd64 1.1.0-3build2 [191 kB]
+#5 80.35 Get:600 http://archive.ubuntu.com/ubuntu noble/universe amd64 libspatialite8t64 amd64 5.1.0-3build1 [1919 kB]
+#5 80.66 Get:601 http://archive.ubuntu.com/ubuntu noble/universe amd64 libxerces-c3.2t64 amd64 3.2.4+debian-1.2ubuntu2 [919 kB]
+#5 80.71 Get:602 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgdal34t64 amd64 3.8.4+dfsg-3ubuntu3 [8346 kB]
+#5 81.89 Get:603 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsocket++1 amd64 1.12.13+git20131030.5d039ba-1build1 [83.1 kB]
+#5 81.89 Get:604 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgdcm3.0t64 amd64 3.0.22-2.1ubuntu1 [2160 kB]
+#5 82.05 Get:605 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgdcm-dev amd64 3.0.22-2.1ubuntu1 [268 kB]
+#5 82.10 Get:606 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgeographiclib26 amd64 2.3-1build1 [251 kB]
+#5 82.12 Get:607 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgeographiclib-dev amd64 2.3-1build1 [416 kB]
+#5 82.17 Get:608 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgeos-dev amd64 3.12.1-3build1 [54.4 kB]
+#5 82.18 Get:609 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgif-dev amd64 5.2.2-1ubuntu1.2 [22.9 kB]
+#5 82.18 Get:610 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgirepository-2.0-0 amd64 2.80.0-6ubuntu3.10 [73.5 kB]
+#5 82.19 Get:611 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgl2ps1.4 amd64 1.4.2+dfsg1-2build1 [41.9 kB]
+#5 82.19 Get:612 http://archive.ubuntu.com/ubuntu noble/universe amd64 libglew2.2 amd64 2.2.0-4build1 [187 kB]
+#5 82.21 Get:613 http://archive.ubuntu.com/ubuntu noble/universe amd64 libglew-dev amd64 2.2.0-4build1 [280 kB]
+#5 82.25 Get:614 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libglib2.0-bin amd64 2.80.0-6ubuntu3.10 [97.9 kB]
+#5 82.26 Get:615 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libglib2.0-dev-bin amd64 2.80.0-6ubuntu3.10 [138 kB]
+#5 82.28 Get:616 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libblkid-dev amd64 2.39.3-9ubuntu6.7 [205 kB]
+#5 82.30 Get:617 http://archive.ubuntu.com/ubuntu noble/main amd64 libsepol-dev amd64 3.5-2build1 [384 kB]
+#5 82.42 Get:618 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpcre2-32-0 amd64 10.42-4ubuntu2.2 [199 kB]
+#5 82.43 Get:619 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpcre2-posix3 amd64 10.42-4ubuntu2.2 [6680 B]
+#5 82.43 Get:620 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpcre2-dev amd64 10.42-4ubuntu2.2 [737 kB]
+#5 82.46 Get:621 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libselinux1-dev amd64 3.5-2ubuntu2.1 [164 kB]
+#5 82.48 Get:622 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmount-dev amd64 2.39.3-9ubuntu6.7 [14.9 kB]
+#5 82.48 Get:623 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libglib2.0-dev amd64 2.80.0-6ubuntu3.10 [1861 kB]
+#5 82.72 Get:624 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgphoto2-port12t64 amd64 2.5.31-2.1ubuntu1.2 [59.3 kB]
+#5 82.72 Get:625 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgphoto2-6t64 amd64 2.5.31-2.1ubuntu1.2 [735 kB]
+#5 82.91 Get:626 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgphoto2-dev amd64 2.5.31-2.1ubuntu1.2 [33.2 kB]
+#5 82.96 Get:627 http://archive.ubuntu.com/ubuntu noble/main amd64 libwmflite-0.2-7 amd64 0.2.13-1.1build3 [68.6 kB]
+#5 83.08 Get:628 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgraphicsmagick-q16-3t64 amd64 1.4+really1.3.42-1.1build3 [1257 kB]
+#5 83.09 Get:629 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgraphics-magick-perl amd64 1.4+really1.3.42-1.1build3 [58.0 kB]
+#5 83.09 Get:630 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgraphicsmagick++-q16-12t64 amd64 1.4+really1.3.42-1.1build3 [117 kB]
+#5 83.09 Get:631 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liblcms2-dev amd64 2.14-2ubuntu0.1 [1809 kB]
+#5 83.27 Get:632 http://archive.ubuntu.com/ubuntu noble/main amd64 libwmf-0.2-7 amd64 0.2.13-1.1build3 [92.0 kB]
+#5 83.28 Get:633 http://archive.ubuntu.com/ubuntu noble/main amd64 libwmf-dev amd64 0.2.13-1.1build3 [236 kB]
+#5 83.31 Get:634 http://archive.ubuntu.com/ubuntu noble/main amd64 libjbig-dev amd64 2.1-6.1ubuntu2 [27.9 kB]
+#5 83.32 Get:635 http://archive.ubuntu.com/ubuntu noble/main amd64 libwebpdemux2 amd64 1.3.2-0.4build3 [12.4 kB]
+#5 83.32 Get:636 http://archive.ubuntu.com/ubuntu noble/main amd64 libwebpdecoder3 amd64 1.3.2-0.4build3 [114 kB]
+#5 83.33 Get:637 http://archive.ubuntu.com/ubuntu noble/main amd64 libsharpyuv-dev amd64 1.3.2-0.4build3 [16.0 kB]
+#5 83.33 Get:638 http://archive.ubuntu.com/ubuntu noble/main amd64 libwebp-dev amd64 1.3.2-0.4build3 [367 kB]
+#5 83.38 Get:639 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtiffxx6 amd64 4.5.1+git230720-4ubuntu2.7 [5636 B]
+#5 83.38 Get:640 http://archive.ubuntu.com/ubuntu noble/main amd64 liblerc-dev amd64 4.0.0+ds-4ubuntu2 [182 kB]
+#5 83.40 Get:641 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtiff-dev amd64 4.5.1+git230720-4ubuntu2.7 [340 kB]
+#5 83.44 Get:642 http://archive.ubuntu.com/ubuntu noble/universe amd64 libx265-dev amd64 3.5-2build1 [1351 kB]
+#5 83.59 Get:643 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhwy-dev amd64 1.0.7-8.1build1 [316 kB]
+#5 83.63 Get:644 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libjxl-dev amd64 0.7.0-10.2ubuntu6.1 [42.2 kB]
+#5 83.63 Get:645 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgraphicsmagick1-dev amd64 1.4+really1.3.42-1.1build3 [1555 kB]
+#5 83.91 Get:646 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgraphicsmagick++1-dev amd64 1.4+really1.3.42-1.1build3 [293 kB]
+#5 83.93 Get:647 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgstreamer1.0-0 amd64 1.24.2-1ubuntu0.2 [1165 kB]
+#5 84.04 Get:648 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liborc-0.4-0t64 amd64 1:0.4.38-1ubuntu0.1 [207 kB]
+#5 84.14 Get:649 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgstreamer-plugins-base1.0-0 amd64 1.24.2-1ubuntu0.8 [864 kB]
+#5 84.33 Get:650 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgts-dev amd64 0.7.6+darcs121130-5.2build1 [193 kB]
+#5 84.34 Get:651 http://archive.ubuntu.com/ubuntu noble/universe amd64 libibus-1.0-dev amd64 1.5.29-2 [187 kB]
+#5 84.46 Get:652 http://archive.ubuntu.com/ubuntu noble/main amd64 libimagequant0 amd64 2.18.0-1build1 [36.3 kB]
+#5 84.62 Get:653 http://archive.ubuntu.com/ubuntu noble/universe amd64 libimath-3-1-29t64 amd64 3.1.9-3.1ubuntu2 [72.2 kB]
+#5 84.73 Get:654 http://archive.ubuntu.com/ubuntu noble/universe amd64 libimath-dev amd64 3.1.9-3.1ubuntu2 [115 kB]
+#5 84.79 Get:655 http://archive.ubuntu.com/ubuntu noble/universe amd64 libjxr0t64 amd64 1.2~git20170615.f752187-5.1ubuntu2 [181 kB]
+#5 84.85 Get:656 http://archive.ubuntu.com/ubuntu noble/universe amd64 libkmlconvenience1t64 amd64 1.3.0-12build1 [49.8 kB]
+#5 84.86 Get:657 http://archive.ubuntu.com/ubuntu noble/universe amd64 libkmlregionator1t64 amd64 1.3.0-12build1 [21.4 kB]
+#5 84.87 Get:658 http://archive.ubuntu.com/ubuntu noble/universe amd64 libkmlxsd1t64 amd64 1.3.0-12build1 [29.7 kB]
+#5 84.87 Get:659 http://archive.ubuntu.com/ubuntu noble/universe amd64 liblbfgsb0 amd64 3.0+dfsg.4-1build1 [29.9 kB]
+#5 84.88 Get:660 http://archive.ubuntu.com/ubuntu noble/universe amd64 liblept5 amd64 1.82.0-3build4 [1099 kB]
+#5 85.22 Get:661 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libminizip-dev amd64 1:1.3.dfsg-3.1ubuntu2.3 [30.1 kB]
+#5 85.22 Get:662 http://archive.ubuntu.com/ubuntu noble/universe amd64 libnanoflann-dev all 1.5.4+ds-1 [196 kB]
+#5 85.22 Get:663 http://archive.ubuntu.com/ubuntu noble/universe amd64 libnetcdf-dev amd64 1:4.9.2-5ubuntu4 [58.0 kB]
+#5 85.22 Get:664 http://archive.ubuntu.com/ubuntu noble/universe amd64 liboctomap-dev amd64 1.9.7+dfsg-3.1build3 [1162 kB]
+#5 85.23 Get:665 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libodbccr2 amd64 2.3.12-1ubuntu0.24.04.1 [16.1 kB]
+#5 85.23 Get:666 http://archive.ubuntu.com/ubuntu noble/universe amd64 libode8t64 amd64 2:0.16.2-1.1build1 [417 kB]
+#5 85.60 Get:667 http://archive.ubuntu.com/ubuntu noble/universe amd64 libode-dev amd64 2:0.16.2-1.1build1 [538 kB]
+#5 85.64 Get:668 http://archive.ubuntu.com/ubuntu noble/main amd64 libtirpc-dev amd64 1.3.4+ds-1.1build1 [193 kB]
+#5 85.65 Get:669 http://archive.ubuntu.com/ubuntu noble/universe amd64 libogdi-dev amd64 4.1.1+ds-3build1 [22.8 kB]
+#5 85.65 Get:670 http://archive.ubuntu.com/ubuntu noble/main amd64 libogg-dev amd64 1.3.5-3build1 [161 kB]
+#5 85.65 Get:671 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopenexr-3-1-30 amd64 3.1.5-5.1build3 [1004 kB]
+#5 85.67 Get:672 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libraw23t64 amd64 0.21.2-2.1ubuntu0.24.04.2 [379 kB]
+#5 85.68 Get:673 http://archive.ubuntu.com/ubuntu noble/universe amd64 libfreeimage3 amd64 3.18.0+ds2-10build4 [297 kB]
+#5 85.70 Get:674 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzzip-0-13t64 amd64 0.13.72+dfsg.1-1.2build1 [28.1 kB]
+#5 85.70 Get:675 http://archive.ubuntu.com/ubuntu noble/universe amd64 libogre-1.9.0t64 amd64 1.9.0+dfsg1-14.1build2 [2776 kB]
+#5 86.01 Get:676 http://archive.ubuntu.com/ubuntu noble/universe amd64 libogre-1.9-dev amd64 1.9.0+dfsg1-14.1build2 [980 kB]
+#5 86.15 Get:677 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libomp5-18 amd64 1:18.1.3-1ubuntu1 [608 kB]
+#5 86.23 Get:678 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libomp-18-dev amd64 1:18.1.3-1ubuntu1 [968 kB]
+#5 86.36 Get:679 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtbbmalloc2 amd64 2021.11.0-2ubuntu2 [60.5 kB]
+#5 86.38 Get:680 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtbbbind-2-5 amd64 2021.11.0-2ubuntu2 [16.4 kB]
+#5 86.38 Get:681 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtbb12 amd64 2021.11.0-2ubuntu2 [106 kB]
+#5 86.39 Get:682 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-core406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [1202 kB]
+#5 86.56 Get:683 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-flann406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [134 kB]
+#5 86.58 Get:684 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-imgproc406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [1460 kB]
+#5 86.89 Get:685 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-features2d406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [273 kB]
+#5 86.89 Get:686 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-calib3d406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [698 kB]
+#5 86.98 Get:687 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtbb-dev amd64 2021.11.0-2ubuntu2 [253 kB]
+#5 87.01 Get:688 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-core-dev amd64 4.6.0+dfsg-13.1ubuntu1 [2017 kB]
+#5 87.40 Get:689 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-flann-dev amd64 4.6.0+dfsg-13.1ubuntu1 [207 kB]
+#5 87.42 Get:690 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-imgcodecs406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [128 kB]
+#5 87.44 Get:691 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5opengl5t64 amd64 5.15.13+dfsg-1ubuntu1 [150 kB]
+#5 87.45 Get:692 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5test5t64 amd64 5.15.13+dfsg-1ubuntu1 [148 kB]
+#5 87.47 Get:693 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-highgui406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [118 kB]
+#5 87.48 Get:694 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-imgproc-dev amd64 4.6.0+dfsg-13.1ubuntu1 [1905 kB]
+#5 87.69 Get:695 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-imgcodecs-dev amd64 4.6.0+dfsg-13.1ubuntu1 [203 kB]
+#5 87.71 Get:696 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-videoio406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [199 kB]
+#5 87.74 Get:697 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-videoio-dev amd64 4.6.0+dfsg-13.1ubuntu1 [321 kB]
+#5 87.78 Get:698 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopenexr-dev amd64 3.1.5-5.1build3 [106 kB]
+#5 87.80 Get:699 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-highgui-dev amd64 4.6.0+dfsg-13.1ubuntu1 [176 kB]
+#5 87.82 Get:700 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-ml406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [208 kB]
+#5 87.87 Get:701 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-ml-dev amd64 4.6.0+dfsg-13.1ubuntu1 [297 kB]
+#5 87.99 Get:702 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-features2d-dev amd64 4.6.0+dfsg-13.1ubuntu1 [372 kB]
+#5 87.99 Get:703 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-calib3d-dev amd64 4.6.0+dfsg-13.1ubuntu1 [1046 kB]
+#5 88.10 Get:704 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libprotobuf32t64 amd64 3.21.12-8.2ubuntu0.4 [923 kB]
+#5 88.22 Get:705 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-dnn406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [1142 kB]
+#5 88.37 Get:706 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-objdetect406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [220 kB]
+#5 88.40 Get:707 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-video406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [179 kB]
+#5 88.43 Get:708 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtesseract5 amd64 5.3.4-1build5 [1291 kB]
+#5 88.60 Get:709 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-contrib406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [3968 kB]
+#5 89.26 Get:710 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-dnn-dev amd64 4.6.0+dfsg-13.1ubuntu1 [1825 kB]
+#5 89.42 Get:711 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-objdetect-dev amd64 4.6.0+dfsg-13.1ubuntu1 [275 kB]
+#5 89.45 Get:712 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-photo406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [200 kB]
+#5 89.48 Get:713 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-photo-dev amd64 4.6.0+dfsg-13.1ubuntu1 [230 kB]
+#5 89.51 Get:714 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-shape406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [51.6 kB]
+#5 89.51 Get:715 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-video-dev amd64 4.6.0+dfsg-13.1ubuntu1 [253 kB]
+#5 89.54 Get:716 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-shape-dev amd64 4.6.0+dfsg-13.1ubuntu1 [72.1 kB]
+#5 89.55 Get:717 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-stitching406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [195 kB]
+#5 89.58 Get:718 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-stitching-dev amd64 4.6.0+dfsg-13.1ubuntu1 [264 kB]
+#5 89.61 Get:719 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-superres406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [46.1 kB]
+#5 89.62 Get:720 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-superres-dev amd64 4.6.0+dfsg-13.1ubuntu1 [61.2 kB]
+#5 89.63 Get:721 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-videostab406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [76.8 kB]
+#5 89.64 Get:722 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-videostab-dev amd64 4.6.0+dfsg-13.1ubuntu1 [109 kB]
+#5 89.65 Get:723 http://archive.ubuntu.com/ubuntu noble/universe amd64 libvtk9.1t64 amd64 9.1.0+really9.1.0+dfsg2-7.1build3 [20.3 MB]
+#5 92.33 Get:724 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-viz406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [108 kB]
+#5 92.34 Get:725 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-viz-dev amd64 4.6.0+dfsg-13.1ubuntu1 [186 kB]
+#5 92.35 Get:726 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-contrib-dev amd64 4.6.0+dfsg-13.1ubuntu1 [5552 kB]
+#5 93.03 Get:727 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-dev amd64 4.6.0+dfsg-13.1ubuntu1 [84.2 kB]
+#5 93.21 Get:728 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpcre16-3 amd64 2:8.39-15build1 [165 kB]
+#5 93.22 Get:729 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpcre3 amd64 2:8.39-15build1 [248 kB]
+#5 93.22 Get:730 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpcre32-3 amd64 2:8.39-15build1 [155 kB]
+#5 93.22 Get:731 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpcrecpp0v5 amd64 2:8.39-15build1 [16.2 kB]
+#5 93.22 Get:732 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpcre3-dev amd64 2:8.39-15build1 [584 kB]
+#5 93.30 Get:733 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocofoundation80t64 amd64 1.11.0-4.1build2 [517 kB]
+#5 93.31 Get:734 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocodata80t64 amd64 1.11.0-4.1build2 [411 kB]
+#5 93.37 Get:735 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocoactiverecord80t64 amd64 1.11.0-4.1build2 [12.6 kB]
+#5 93.38 Get:736 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpococrypto80t64 amd64 1.11.0-4.1build2 [81.9 kB]
+#5 93.39 Get:737 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocoencodings80t64 amd64 1.11.0-4.1build2 [515 kB]
+#5 93.46 Get:738 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocojson80t64 amd64 1.11.0-4.1build2 [104 kB]
+#5 93.48 Get:739 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocojwt80t64 amd64 1.11.0-4.1build2 [54.0 kB]
+#5 93.48 Get:740 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocodatamysql80t64 amd64 1.11.0-4.1build2 [57.2 kB]
+#5 93.49 Get:741 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocodatapostgresql80t64 amd64 1.11.0-4.1build2 [80.4 kB]
+#5 93.50 Get:742 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpoconet80t64 amd64 1.11.0-4.1build2 [385 kB]
+#5 93.55 Get:743 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocomongodb80t64 amd64 1.11.0-4.1build2 [69.8 kB]
+#5 93.56 Get:744 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocoxml80t64 amd64 1.11.0-4.1build2 [150 kB]
+#5 93.58 Get:745 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocoutil80t64 amd64 1.11.0-4.1build2 [128 kB]
+#5 93.59 Get:746 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpoconetssl80t64 amd64 1.11.0-4.1build2 [90.0 kB]
+#5 93.63 Get:747 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocodataodbc80t64 amd64 1.11.0-4.1build2 [223 kB]
+#5 93.65 Get:748 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocodatasqlite80t64 amd64 1.11.0-4.1build2 [93.0 kB]
+#5 93.66 Get:749 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocoredis80t64 amd64 1.11.0-4.1build2 [46.0 kB]
+#5 93.68 Get:750 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpocozip80t64 amd64 1.11.0-4.1build2 [82.0 kB]
+#5 93.69 Get:751 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpoco-dev amd64 1.11.0-4.1build2 [578 kB]
+#5 93.82 Get:752 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpoppler-dev amd64 24.02.0-1ubuntu9.11 [5202 B]
+#5 93.99 Get:753 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpoppler-private-dev amd64 24.02.0-1ubuntu9.11 [197 kB]
+#5 94.32 Get:754 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpq-dev amd64 16.16-0ubuntu0.24.04.1 [152 kB]
+#5 94.36 Get:755 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libprotobuf-lite32t64 amd64 3.21.12-8.2ubuntu0.4 [239 kB]
+#5 94.43 Get:756 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libprotoc32t64 amd64 3.21.12-8.2ubuntu0.4 [683 kB]
+#5 94.52 Get:757 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpugixml-dev amd64 1.14-0.1build1 [113 kB]
+#5 94.54 Get:758 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpulse-mainloop-glib0 amd64 1:16.1+dfsg1-2ubuntu10.1 [12.2 kB]
+#5 94.54 Get:759 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libpulse-dev amd64 1:16.1+dfsg1-2ubuntu10.1 [75.6 kB]
+#5 94.64 Get:760 http://archive.ubuntu.com/ubuntu noble/universe amd64 libshiboken2-py3-5.15t64 amd64 5.15.13-1 [202 kB]
+#5 94.73 Get:761 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpyside2-py3-5.15t64 amd64 5.15.13-1 [78.4 kB]
+#5 94.73 Get:762 http://archive.ubuntu.com/ubuntu noble/universe amd64 libpyside2-dev amd64 5.15.13-1 [172 kB]
+#5 94.73 Get:763 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqhull8.0 amd64 2020.2-6build1 [192 kB]
+#5 94.73 Get:764 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqhullcpp8.0 amd64 2020.2-6build1 [51.7 kB]
+#5 94.73 Get:765 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqhull-dev amd64 2020.2-6build1 [496 kB]
+#5 94.80 Get:766 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5charts5 amd64 5.15.13-1 [482 kB]
+#5 94.90 Get:767 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5concurrent5t64 amd64 5.15.13+dfsg-1ubuntu1 [35.7 kB]
+#5 94.90 Get:768 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5xml5t64 amd64 5.15.13+dfsg-1ubuntu1 [124 kB]
+#5 94.92 Get:769 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5designer5 amd64 5.15.13-1 [2824 kB]
+#5 95.25 Get:770 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5sql5t64 amd64 5.15.13+dfsg-1ubuntu1 [122 kB]
+#5 95.25 Get:771 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5help5 amd64 5.15.13-1 [161 kB]
+#5 95.25 Get:772 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5positioning5 amd64 5.15.13+dfsg-1 [222 kB]
+#5 95.25 Get:773 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5positioningquick5 amd64 5.15.13+dfsg-1 [43.6 kB]
+#5 95.25 Get:774 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5location5 amd64 5.15.13+dfsg-1 [745 kB]
+#5 95.35 Get:775 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5location5-plugins amd64 5.15.13+dfsg-1 [303 kB]
+#5 95.40 Get:776 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5serialport5 amd64 5.15.13-1 [34.3 kB]
+#5 95.40 Get:777 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5positioning5-plugins amd64 5.15.13+dfsg-1 [90.9 kB]
+#5 95.41 Get:778 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5printsupport5t64 amd64 5.15.13+dfsg-1ubuntu1 [208 kB]
+#5 95.46 Get:779 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5quicktemplates2-5 amd64 5.15.13+dfsg-1 [435 kB]
+#5 95.50 Get:780 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5quickcontrols2-5 amd64 5.15.13+dfsg-1 [66.4 kB]
+#5 95.54 Get:781 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libqt5quickparticles5 amd64 5.15.13+dfsg-1ubuntu0.1 [216 kB]
+#5 95.57 Get:782 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libqt5quickshapes5 amd64 5.15.13+dfsg-1ubuntu0.1 [102 kB]
+#5 95.67 Get:783 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libqt5quicktest5 amd64 5.15.13+dfsg-1ubuntu0.1 [57.0 kB]
+#5 95.68 Get:784 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libqt5quickwidgets5 amd64 5.15.13+dfsg-1ubuntu0.1 [38.4 kB]
+#5 95.68 Get:785 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5svg5 amd64 5.15.13-1 [146 kB]
+#5 95.68 Get:786 http://archive.ubuntu.com/ubuntu noble/main amd64 libraqm0 amd64 0.10.1-1build1 [15.0 kB]
+#5 95.68 Get:787 http://archive.ubuntu.com/ubuntu noble/universe amd64 librttopo-dev amd64 1.1.0-3build2 [238 kB]
+#5 95.72 Get:788 http://archive.ubuntu.com/ubuntu noble/main amd64 rubygems-integration all 1.18 [5336 B]
+#5 95.72 Get:789 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 ruby3.2 amd64 3.2.3-1ubuntu0.24.04.9 [50.9 kB]
+#5 95.72 Get:790 http://archive.ubuntu.com/ubuntu noble/main amd64 ruby-rubygems all 3.4.20-1 [238 kB]
+#5 95.72 Get:791 http://archive.ubuntu.com/ubuntu noble/main amd64 ruby amd64 1:3.2~ubuntu1 [3466 B]
+#5 95.76 Get:792 http://archive.ubuntu.com/ubuntu noble/main amd64 rake all 13.0.6-3 [61.6 kB]
+#5 95.77 Get:793 http://archive.ubuntu.com/ubuntu noble/main amd64 ruby-net-telnet all 0.2.0-1 [13.3 kB]
+#5 95.78 Get:794 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 ruby-webrick all 1.8.1-1ubuntu0.2 [53.0 kB]
+#5 95.78 Get:795 http://archive.ubuntu.com/ubuntu noble/main amd64 ruby-xmlrpc all 0.3.2-2 [24.8 kB]
+#5 95.78 Get:796 http://archive.ubuntu.com/ubuntu noble/main amd64 ruby-sdbm amd64 1.0.0-5build4 [16.2 kB]
+#5 95.82 Get:797 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libruby3.2 amd64 3.2.3-1ubuntu0.24.04.9 [5345 kB]
+#5 96.53 Get:798 http://archive.ubuntu.com/ubuntu noble/main amd64 libruby amd64 1:3.2~ubuntu1 [4694 B]
+#5 96.53 Get:799 http://archive.ubuntu.com/ubuntu noble/main amd64 libsamplerate0-dev amd64 0.2.2-4build1 [61.5 kB]
+#5 96.54 Get:800 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsndio-dev amd64 1.9.0-0.3build3 [17.7 kB]
+#5 96.54 Get:801 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libudev-dev amd64 255.4-1ubuntu8.19 [22.0 kB]
+#5 96.55 Get:802 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libxrender-dev amd64 1:0.9.10-1.1ubuntu0.1 [26.3 kB]
+#5 96.55 Get:803 http://archive.ubuntu.com/ubuntu noble/main amd64 libxfixes-dev amd64 1:6.0.0-2build1 [12.1 kB]
+#5 96.55 Get:804 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcursor-dev amd64 1:1.2.1-1build1 [31.8 kB]
+#5 96.55 Get:805 http://archive.ubuntu.com/ubuntu noble/main amd64 libxinerama1 amd64 2:1.1.4-3build1 [6396 B]
+#5 96.55 Get:806 http://archive.ubuntu.com/ubuntu noble/main amd64 libxinerama-dev amd64 2:1.1.4-3build1 [7988 B]
+#5 96.59 Get:807 http://archive.ubuntu.com/ubuntu noble/main amd64 libxkbcommon-dev amd64 1.6.0-1build1 [56.3 kB]
+#5 96.60 Get:808 http://archive.ubuntu.com/ubuntu noble/main amd64 libxrandr-dev amd64 2:1.5.2-2build1 [26.4 kB]
+#5 96.65 Get:809 http://archive.ubuntu.com/ubuntu noble/main amd64 libxss-dev amd64 1:1.2.3-1build3 [12.1 kB]
+#5 96.66 Get:810 http://archive.ubuntu.com/ubuntu noble/main amd64 libxv-dev amd64 2:1.0.11-1.1build1 [33.3 kB]
+#5 96.66 Get:811 http://archive.ubuntu.com/ubuntu noble/main amd64 libxxf86vm-dev amd64 1:1.1.4-1build4 [13.8 kB]
+#5 96.66 Get:812 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libsdl2-dev amd64 2.30.0+dfsg-1ubuntu3.1 [1141 kB]
+#5 96.82 Get:813 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 spirv-headers all 1.6.1+1.4.309.0-1~ubuntu0.24.04.2 [163 kB]
+#5 96.82 Get:814 http://archive.ubuntu.com/ubuntu noble/universe amd64 libshaderc-dev amd64 2023.8-1build1 [69.4 kB]
+#5 96.83 Get:815 http://archive.ubuntu.com/ubuntu noble/universe amd64 shiboken2 amd64 5.15.13-1 [612 kB]
+#5 96.97 Get:816 http://archive.ubuntu.com/ubuntu noble/universe amd64 libshiboken2-dev amd64 5.15.13-1 [34.7 kB]
+#5 96.97 Get:817 http://archive.ubuntu.com/ubuntu noble/main amd64 libtheora-dev amd64 1.1.1+dfsg.1-16.1build3 [189 kB]
+#5 96.97 Get:818 http://archive.ubuntu.com/ubuntu noble/universe amd64 liburdfdom-model-state4.0 amd64 4.0.0-0ubuntu1 [13.6 kB]
+#5 96.97 Get:819 http://archive.ubuntu.com/ubuntu noble/universe amd64 liburdfdom-model4.0 amd64 4.0.0-0ubuntu1 [46.3 kB]
+#5 96.97 Get:820 http://archive.ubuntu.com/ubuntu noble/universe amd64 liburdfdom-sensor4.0 amd64 4.0.0-0ubuntu1 [11.1 kB]
+#5 96.97 Get:821 http://archive.ubuntu.com/ubuntu noble/universe amd64 liburdfdom-world4.0 amd64 4.0.0-0ubuntu1 [45.3 kB]
+#5 96.97 Get:822 http://archive.ubuntu.com/ubuntu noble/universe amd64 liburiparser-dev amd64 0.9.7+dfsg-2build1 [15.0 kB]
+#5 96.97 Get:823 http://archive.ubuntu.com/ubuntu noble/main amd64 libvulkan-dev amd64 1.3.275.0-1build1 [1239 kB]
+#5 97.11 Get:824 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx11-xcb-dev amd64 2:1.8.7-1ubuntu0.1 [9954 B]
+#5 97.11 Get:825 http://archive.ubuntu.com/ubuntu noble/main amd64 libxmu-headers all 2:1.1.3-3build2 [53.0 kB]
+#5 97.12 Get:826 http://archive.ubuntu.com/ubuntu noble/main amd64 libxmu-dev amd64 2:1.1.3-3build2 [55.4 kB]
+#5 97.12 Get:827 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libxpm-dev amd64 1:3.5.17-1ubuntu0.24.04.2 [109 kB]
+#5 97.14 Get:828 http://archive.ubuntu.com/ubuntu noble/main amd64 libxaw7-dev amd64 2:1.0.14-1build2 [253 kB]
+#5 97.17 Get:829 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-render0-dev amd64 1.15-1ubuntu2 [19.6 kB]
+#5 97.17 Get:830 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-randr0-dev amd64 1.15-1ubuntu2 [21.7 kB]
+#5 97.18 Get:831 http://archive.ubuntu.com/ubuntu noble/universe amd64 libxerces-c-dev amd64 3.2.4+debian-1.2ubuntu2 [1815 kB]
+#5 97.40 Get:832 http://archive.ubuntu.com/ubuntu noble/universe amd64 xtl-dev all 0.7.5-3 [91.9 kB]
+#5 97.41 Get:833 http://archive.ubuntu.com/ubuntu noble/universe amd64 libxsimd-dev amd64 12.1.1-3build1 [123 kB]
+#5 97.43 Get:834 http://archive.ubuntu.com/ubuntu noble/universe amd64 nlohmann-json3-dev all 3.11.3-1 [190 kB]
+#5 97.45 Get:835 http://archive.ubuntu.com/ubuntu noble/universe amd64 libxtensor-dev all 0.25.0-1 [199 kB]
+#5 97.48 Get:836 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzip4t64 amd64 1.7.3-1.1ubuntu2 [53.6 kB]
+#5 97.48 Get:837 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzip-dev amd64 1.7.3-1.1ubuntu2 [156 kB]
+#5 97.50 Get:838 http://archive.ubuntu.com/ubuntu noble/universe amd64 libzzip-dev amd64 0.13.72+dfsg.1-1.2build1 [75.0 kB]
+#5 97.51 Get:839 http://archive.ubuntu.com/ubuntu noble/universe amd64 pyqt5-dev all 5.15.10+dfsg-1build6 [318 kB]
+#5 97.55 Get:840 http://archive.ubuntu.com/ubuntu noble/universe amd64 python-matplotlib-data all 3.6.3-1ubuntu5 [2936 kB]
+#5 97.88 Get:841 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-appdirs all 1.4.4-4 [10.9 kB]
+#5 97.89 Get:842 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-attr all 23.2.0-2 [48.6 kB]
+#5 97.89 Get:843 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 python3-brotli amd64 1.1.0-2ubuntu0.1 [333 kB]
+#5 97.92 Get:844 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-contourpy amd64 1.0.7-2build1 [181 kB]
+#5 97.94 Get:845 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-cycler all 0.11.0-2 [8202 B]
+#5 97.94 Get:846 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-decorator all 5.1.1-5 [10.1 kB]
+#5 97.94 Get:847 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-scipy amd64 1.11.4-6build1 [15.5 MB]
+#5 99.26 Get:848 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-tools-vendor amd64 0.0.8-1noble.20261025.230735 [32.4 kB]
+#5 100.1 Get:849 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-ufolib2 all 0.16.0+dfsg1-1 [33.5 kB]
+#5 100.1 Get:850 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-mpmath all 1.2.1-3 [421 kB]
+#5 100.2 Get:851 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-sdformat-vendor amd64 0.0.14-1noble.20261031.120928 [1275 kB]
+#5 100.3 Get:852 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-sympy all 1.12-7 [3966 kB]
+#5 100.6 Get:853 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-tz all 2024.1-2 [31.4 kB]
+#5 100.6 Get:854 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-fs all 2.4.16-3 [91.1 kB]
+#5 100.7 Get:855 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-lz4 amd64 4.0.2+dfsg-1build4 [26.2 kB]
+#5 100.8 Get:856 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-unicodedata2 amd64 15.1.0+ds-1build1 [362 kB]
+#5 101.2 Get:857 http://archive.ubuntu.com/ubuntu noble/universe amd64 unicode-data all 15.1.0-1 [8878 kB]
+#5 102.5 Get:858 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-fonttools amd64 4.46.0-1build2 [1436 kB]
+#5 102.7 Get:859 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-markupsafe amd64 2.1.5-1build2 [12.7 kB]
+#5 102.7 Get:860 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 python3-jinja2 all 3.1.2-1ubuntu1.3 [108 kB]
+#5 102.7 Get:861 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-kiwisolver amd64 1.4.4-2build1 [50.6 kB]
+#5 102.7 Get:862 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 python3-pil amd64 10.2.0-1ubuntu1.5 [456 kB]
+#5 102.9 Get:863 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-tk amd64 3.12.3-0ubuntu1 [102 kB]
+#5 102.9 Get:864 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 python3-pil.imagetk amd64 10.2.0-1ubuntu1.5 [9228 B]
+#5 102.9 Get:865 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-matplotlib amd64 3.6.3-1ubuntu5 [6079 kB]
+#5 103.6 Get:866 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-opencv amd64 4.6.0+dfsg-13.1ubuntu1 [1826 kB]
+#5 103.8 Get:867 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 python3-protobuf amd64 3.21.12-8.2ubuntu0.4 [200 kB]
+#5 103.8 Get:868 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-pyqt5.sip amd64 12.13.0-1build3 [61.3 kB]
+#5 103.8 Get:869 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-pyqt5 amd64 5.15.10+dfsg-1build6 [2753 kB]
+#5 104.3 Get:870 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-pyqt5.qtsvg amd64 5.15.10+dfsg-1build6 [30.1 kB]
+#5 104.3 Get:871 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-pyside2.qtcore amd64 5.15.13-1 [1174 kB]
+#5 104.3 Get:872 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-pyside2.qtgui amd64 5.15.13-1 [1231 kB]
+#5 104.5 Get:873 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-pyside2.qtwidgets amd64 5.15.13-1 [2018 kB]
+#5 104.8 Get:874 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-pyside2.qtsvg amd64 5.15.13-1 [56.6 kB]
+#5 104.8 Get:875 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-sip amd64 4.19.25+dfsg-5build3 [94.2 kB]
+#5 104.8 Get:876 http://archive.ubuntu.com/ubuntu noble/universe amd64 sip-dev amd64 4.19.25+dfsg-5build3 [186 kB]
+#5 104.8 Get:877 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-sip-dev amd64 4.19.25+dfsg-5build3 [21.8 kB]
+#5 104.8 Get:878 http://archive.ubuntu.com/ubuntu noble/universe amd64 python3-typeguard all 4.1.5-1 [32.7 kB]
+#5 104.8 Get:879 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qml-module-qt-labs-folderlistmodel amd64 5.15.13+dfsg-1ubuntu0.1 [35.9 kB]
+#5 104.8 Get:880 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qt-labs-platform amd64 5.15.13+dfsg-1 [81.6 kB]
+#5 104.8 Get:881 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qml-module-qt-labs-settings amd64 5.15.13+dfsg-1ubuntu0.1 [26.4 kB]
+#5 104.8 Get:882 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtcharts amd64 5.15.13-1 [137 kB]
+#5 104.9 Get:883 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtlocation amd64 5.15.13+dfsg-1 [47.0 kB]
+#5 104.9 Get:884 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtpositioning amd64 5.15.13+dfsg-1 [26.9 kB]
+#5 104.9 Get:885 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtquick-templates2 amd64 5.15.13+dfsg-1 [76.5 kB]
+#5 104.9 Get:886 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtquick-controls2 amd64 5.15.13+dfsg-1 [933 kB]
+#5 105.1 Get:887 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtquick-privatewidgets amd64 5.15.13-1 [48.1 kB]
+#5 105.1 Get:888 http://archive.ubuntu.com/ubuntu noble/universe amd64 qml-module-qtquick-dialogs amd64 5.15.13-1 [132 kB]
+#5 105.1 Get:889 http://archive.ubuntu.com/ubuntu noble/universe amd64 qt5-qmake-bin amd64 5.15.13+dfsg-1ubuntu1 [1140 kB]
+#5 105.4 Get:890 http://archive.ubuntu.com/ubuntu noble/universe amd64 qtchooser amd64 66-2build2 [25.9 kB]
+#5 105.4 Get:891 http://archive.ubuntu.com/ubuntu noble/universe amd64 qt5-qmake amd64 5.15.13+dfsg-1ubuntu1 [209 kB]
+#5 105.4 Get:892 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qt5-qmltooling-plugins amd64 5.15.13+dfsg-1ubuntu0.1 [190 kB]
+#5 105.4 Get:893 http://archive.ubuntu.com/ubuntu noble/universe amd64 qtbase5-dev-tools amd64 5.15.13+dfsg-1ubuntu1 [823 kB]
+#5 105.5 Get:894 http://archive.ubuntu.com/ubuntu noble/universe amd64 qtbase5-dev amd64 5.15.13+dfsg-1ubuntu1 [1125 kB]
+#5 105.6 Get:895 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qtdeclarative5-dev-tools amd64 5.15.13+dfsg-1ubuntu0.1 [675 kB]
+#5 105.9 Get:896 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 qtdeclarative5-dev amd64 5.15.13+dfsg-1ubuntu0.1 [488 kB]
+#5 105.9 Get:897 http://archive.ubuntu.com/ubuntu noble/universe amd64 qtquickcontrols2-5-dev amd64 5.15.13+dfsg-1 [11.3 kB]
+#5 105.9 Get:898 http://archive.ubuntu.com/ubuntu noble/universe amd64 rapidjson-dev all 1.1.0+dfsg2-7.2 [96.7 kB]
+#5 105.9 Get:899 http://archive.ubuntu.com/ubuntu noble/universe amd64 liburdfdom-headers-dev all 1.0.5-3 [14.1 kB]
+#5 105.9 Get:900 http://archive.ubuntu.com/ubuntu noble/universe amd64 libassimp-dev amd64 5.3.1+ds-2build1 [147 kB]
+#5 105.9 Get:901 http://archive.ubuntu.com/ubuntu noble/universe amd64 libfreeimage-dev amd64 3.18.0+ds2-10build4 [378 kB]
+#5 105.9 Get:902 http://archive.ubuntu.com/ubuntu noble/universe amd64 libfreexl-dev amd64 2.0.0-1build2 [43.8 kB]
+#5 105.9 Get:903 http://archive.ubuntu.com/ubuntu noble/universe amd64 libproj-dev amd64 9.4.0-1build2 [75.9 kB]
+#5 106.0 Get:904 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgeotiff-dev amd64 1.7.1-5build1 [88.7 kB]
+#5 106.0 Get:905 http://archive.ubuntu.com/ubuntu noble/universe amd64 libhdf4-alt-dev amd64 4.2.16-4build1 [387 kB]
+#5 106.0 Get:906 http://archive.ubuntu.com/ubuntu noble/main amd64 libjson-c-dev amd64 0.17-1build1 [63.6 kB]
+#5 106.0 Get:907 http://archive.ubuntu.com/ubuntu noble/universe amd64 libkml-dev amd64 1.3.0-12build1 [659 kB]
+#5 106.1 Get:908 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libopenjp2-7-dev amd64 2.5.0-2ubuntu0.6 [258 kB]
+#5 106.1 Get:909 http://archive.ubuntu.com/ubuntu noble/universe amd64 libspatialite-dev amd64 5.1.0-3build1 [2331 kB]
+#5 106.4 Get:910 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 unixodbc-dev amd64 2.3.12-1ubuntu0.24.04.1 [250 kB]
+#5 106.5 Get:911 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgdal-dev amd64 3.8.4+dfsg-3ubuntu3 [211 kB]
+#5 106.5 Get:912 http://archive.ubuntu.com/ubuntu noble/universe amd64 libccd-dev amd64 2.1-2 [10.5 kB]
+#5 106.5 Get:913 http://archive.ubuntu.com/ubuntu noble/universe amd64 libfcl-dev amd64 0.7.0-3build2 [235 kB]
+#5 106.5 Get:914 http://archive.ubuntu.com/ubuntu noble/universe amd64 liburdfdom-dev amd64 4.0.0-0ubuntu1 [8522 B]
+#5 106.5 Get:915 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libprotobuf-dev amd64 3.21.12-8.2ubuntu0.4 [1413 kB]
+#5 106.9 Get:916 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libprotoc-dev amd64 3.21.12-8.2ubuntu0.4 [1055 kB]
+#5 106.9 Get:917 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 protobuf-compiler amd64 3.21.12-8.2ubuntu0.4 [29.0 kB]
+#5 106.9 Get:918 http://archive.ubuntu.com/ubuntu noble/main amd64 libjsoncpp-dev amd64 1.9.5-6build1 [23.0 kB]
+#5 106.9 Get:919 http://archive.ubuntu.com/ubuntu noble/universe amd64 graphicsmagick-libmagick-dev-compat all 1.4+really1.3.42-1.1build3 [8600 B]
+#5 106.9 Get:920 http://archive.ubuntu.com/ubuntu noble/universe amd64 libomp-dev amd64 1:18.0-59~exp2 [5366 B]
+#5 106.9 Get:921 http://archive.ubuntu.com/ubuntu noble/universe amd64 tango-icon-theme all 0.8.90-11 [1180 kB]
+#5 111.0 Get:922 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-sdformat-urdf amd64 1.0.2-1noble.20261031.123456 [48.9 kB]
+#5 111.2 Get:923 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-hardware-interface amd64 4.50.0-1noble.20261105.130006 [361 kB]
+#5 112.3 Get:924 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-controller-interface amd64 4.50.0-1noble.20261105.135745 [95.7 kB]
+#5 112.7 Get:925 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-laser-geometry amd64 2.7.2-1noble.20261105.092219 [26.5 kB]
+#5 112.9 Get:926 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-map-msgs amd64 2.4.1-2noble.20261105.061819 [240 kB]
+#5 113.5 Get:927 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-geographic-msgs amd64 1.0.6-2noble.20261105.060458 [321 kB]
+#5 114.3 Get:928 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-msgs amd64 1.3.14-1noble.20261105.125517 [1827 kB]
+#5 118.0 Get:929 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-common amd64 1.3.14-1noble.20261105.101726 [10.3 kB]
+#5 118.1 Get:930 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-util amd64 1.3.14-1noble.20261105.140119 [171 kB]
+#5 118.3 Get:931 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-voxel-grid amd64 1.3.14-1noble.20261105.102752 [19.8 kB]
+#5 118.3 Get:932 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-costmap-2d amd64 1.3.14-1noble.20261105.140901 [1077 kB]
+#5 119.8 Get:933 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-costmap-queue amd64 1.3.14-1noble.20261106.080908 [18.4 kB]
+#5 120.0 Get:934 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-diagnostic-updater amd64 4.2.7-1noble.20261105.090716 [112 kB]
+#5 120.0 Get:935 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-diff-drive-controller amd64 4.43.1-1noble.20261105.141205 [232 kB]
+#5 120.4 Get:936 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav-2d-msgs amd64 1.3.14-1noble.20261105.060810 [81.9 kB]
+#5 120.4 Get:937 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-dwb-msgs amd64 1.3.14-1noble.20261105.062001 [235 kB]
+#5 120.8 Get:938 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav-2d-utils amd64 1.3.14-1noble.20261105.140932 [24.0 kB]
+#5 120.8 Get:939 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-behavior-tree amd64 1.3.14-1noble.20261109.020950 [1990 kB]
+#5 124.4 Get:940 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-core amd64 1.3.14-1noble.20261109.090217 [14.3 kB]
+#5 124.4 Get:941 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-dwb-core amd64 1.3.14-1noble.20261109.090517 [207 kB]
+#5 124.8 Get:942 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-dwb-critics amd64 1.3.14-1noble.20261109.091629 [58.8 kB]
+#5 125.0 Get:943 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-dwb-plugins amd64 1.3.14-1noble.20261109.091633 [47.9 kB]
+#5 125.0 Get:944 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gps-msgs amd64 3.1.1-1noble.20261105.055133 [84.3 kB]
+#5 125.0 Get:945 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-common-vendor amd64 0.0.10-1noble.20261031.120939 [685 kB]
+#5 125.8 Get:946 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-dartsim-vendor amd64 0.0.3-1noble.20260225.232143 [12.4 MB]
+#5 141.1 Get:947 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-msgs-vendor amd64 0.0.8-1noble.20261031.121010 [972 kB]
+#5 142.2 Get:948 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-fuel-tools-vendor amd64 0.0.6-1noble.20261031.123122 [226 kB]
+#5 142.5 Get:949 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-plugin-vendor amd64 0.0.5-1noble.20261025.231105 [182 kB]
+#5 142.6 Get:950 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-ogre-next-vendor amd64 0.0.5-1noble.20260225.232146 [3834 kB]
+#5 147.2 Get:951 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-rendering-vendor amd64 0.0.8-1noble.20261031.121817 [3974 kB]
+#5 152.0 Get:952 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-transport-vendor amd64 0.0.9-1noble.20261031.122401 [597 kB]
+#5 152.6 Get:953 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-gui-vendor amd64 0.0.5-1noble.20261031.124008 [659 kB]
+#5 153.2 Get:954 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-physics-vendor amd64 0.0.10-1noble.20261031.122410 [738 kB]
+#5 153.8 Get:955 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-sensors-vendor amd64 0.0.7-1noble.20261031.124010 [398 kB]
+#5 154.2 Get:956 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-gz-sim-vendor amd64 0.0.13-1noble.20261031.125555 [11.1 MB]
+#5 164.0 Get:957 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-theora-image-transport amd64 4.0.7-1noble.20261105.115751 [304 kB]
+#5 164.3 Get:958 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-zstd-image-transport amd64 4.0.7-1noble.20261105.115915 [117 kB]
+#5 164.3 Get:959 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-image-transport-plugins amd64 4.0.7-1noble.20261105.120750 [6118 B]
+#5 164.3 Get:960 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-interactive-markers amd64 2.5.5-1noble.20261105.105736 [206 kB]
+#5 164.5 Get:961 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-joint-state-broadcaster amd64 4.43.1-1noble.20261105.142814 [113 kB]
+#5 164.5 Get:962 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-joint-state-publisher amd64 2.4.3-1noble.20261105.091206 [19.7 kB]
+#5 164.5 Get:963 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-libcurl-vendor amd64 3.4.4-1noble.20260225.235243 [7562 B]
+#5 164.5 Get:964 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-marine-acoustic-msgs amd64 2.1.0-2noble.20261105.060320 [163 kB]
+#5 164.6 Get:965 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-amcl amd64 1.3.14-1noble.20261105.140844 [399 kB]
+#5 165.0 Get:966 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-behaviors amd64 1.3.14-1noble.20261109.090519 [535 kB]
+#5 165.6 Get:967 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-ros-gz-interfaces amd64 1.0.25-1noble.20261105.060808 [403 kB]
+#5 166.0 Get:968 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-vision-msgs amd64 4.1.1-3noble.20261105.061031 [190 kB]
+#5 166.1 Get:969 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-ros-gz-bridge amd64 1.0.25-1noble.20261105.093704 [1958 kB]
+#5 167.5 Get:970 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-ros-gz-image amd64 1.0.25-1noble.20261105.100212 [27.1 kB]
+#5 167.5 Get:971 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-simulation-interfaces amd64 1.5.1-1noble.20261105.055737 [824 kB]
+#5 168.0 Get:972 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-ros-gz-sim amd64 1.0.25-1noble.20261105.125630 [704 kB]
+#5 168.3 Get:973 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-xacro amd64 2.1.1-1noble.20261025.230251 [29.4 kB]
+#5 168.3 Get:974 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-minimal-tb3-sim amd64 1.0.1-1noble.20261105.143350 [43.8 kB]
+#5 168.3 Get:975 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-minimal-tb4-description amd64 1.0.1-1noble.20261105.114929 [4524 kB]
+#5 171.2 Get:976 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-minimal-tb4-sim amd64 1.0.1-1noble.20261105.143340 [9922 B]
+#5 171.2 Get:977 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-bt-navigator amd64 1.3.14-1noble.20261109.090516 [476 kB]
+#5 171.4 Get:978 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-collision-monitor amd64 1.3.14-1noble.20261105.142218 [650 kB]
+#5 171.8 Get:979 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-constrained-smoother amd64 1.3.14-1noble.20261109.090535 [60.8 kB]
+#5 171.8 Get:980 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-controller amd64 1.3.14-1noble.20261109.090518 [349 kB]
+#5 172.0 Get:981 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-dwb-controller amd64 1.3.14-1noble.20261109.092119 [5184 B]
+#5 172.0 Get:982 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-graceful-controller amd64 1.3.14-1noble.20261109.090533 [105 kB]
+#5 172.0 Get:983 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-lifecycle-manager amd64 1.3.14-1noble.20261105.140635 [91.2 kB]
+#5 172.1 Get:984 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-map-server amd64 1.3.14-1noble.20261105.140934 [225 kB]
+#5 172.2 Get:985 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-mppi-controller amd64 1.3.14-1noble.20261109.090517 [456 kB]
+#5 172.4 Get:986 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-navfn-planner amd64 1.3.14-1noble.20261109.090519 [51.5 kB]
+#5 172.4 Get:987 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-planner amd64 1.3.14-1noble.20261109.090519 [209 kB]
+#5 172.5 Get:988 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-regulated-pure-pursuit-controller amd64 1.3.14-1noble.20261109.090520 [110 kB]
+#5 172.8 Get:989 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-rotation-shim-controller amd64 1.3.14-1noble.20261109.091635 [114 kB]
+#5 172.8 Get:990 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-route amd64 1.3.14-1noble.20261109.090519 [584 kB]
+#5 173.0 Get:991 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-rviz-ogre-vendor amd64 14.1.24-1noble.20260911.033743 [3836 kB]
+#5 175.6 Get:992 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-resource-retriever amd64 3.4.4-1noble.20261031.121912 [20.3 kB]
+#5 175.6 Get:993 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-rviz-assimp-vendor amd64 14.1.24-1noble.20260911.033744 [8518 B]
+#5 176.0 Get:994 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-rviz-rendering amd64 14.1.24-1noble.20261031.122134 [792 kB]
+#5 178.0 Get:995 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-rviz-common amd64 14.1.24-1noble.20261105.104010 [634 kB]
+#5 179.9 Get:996 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-point-cloud-transport amd64 4.0.10-1noble.20261105.094227 [340 kB]
+#5 180.9 Get:997 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-rviz-default-plugins amd64 14.1.24-1noble.20261105.110836 [1571 kB]
+#5 185.6 Get:998 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-rviz-plugins amd64 1.3.14-1noble.20261109.091659 [578 kB]
+#5 187.3 Get:999 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-simple-commander amd64 1.3.14-1noble.20261105.135701 [42.5 kB]
+#5 187.3 Get:1000 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-ompl amd64 1.7.0-2noble.20260225.055751 [2388 kB]
+#5 190.4 Get:1001 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-smac-planner amd64 1.3.14-1noble.20261109.090634 [622 kB]
+#5 190.9 Get:1002 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-smoother amd64 1.3.14-1noble.20261109.090654 [276 kB]
+#5 191.1 Get:1003 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-theta-star-planner amd64 1.3.14-1noble.20261109.090656 [46.4 kB]
+#5 191.1 Get:1004 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-velocity-smoother amd64 1.3.14-1noble.20261105.142444 [161 kB]
+#5 191.2 Get:1005 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-robot-localization amd64 3.8.4-1noble.20261105.105419 [915 kB]
+#5 191.9 Get:1006 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-nav2-waypoint-follower amd64 1.3.14-1noble.20261109.090703 [371 kB]
+#5 192.5 Get:1007 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-opennav-docking-core amd64 1.3.14-1noble.20261105.150107 [8502 B]
+#5 192.5 Get:1008 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-opennav-docking amd64 1.3.14-1noble.20261109.091645 [583 kB]
+#5 193.6 Get:1009 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-opennav-docking-bt amd64 1.3.14-1noble.20261109.090714 [141 kB]
+#5 194.0 Get:1010 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-navigation2 amd64 1.3.14-1noble.20261109.092756 [5700 B]
+#5 194.0 Get:1011 http://packages.ros.org/ros2/ubuntu noble/main amd64 ros-jazzy-slam-toolbox amd64 2.8.5-1noble.20261105.115130 [1814 kB]
+#5 CANCELED
+ERROR: failed to build: failed to solve: Canceled: context canceled
+Finished UTC 2026-12-13T06:32:50+00:00
+Exit 124

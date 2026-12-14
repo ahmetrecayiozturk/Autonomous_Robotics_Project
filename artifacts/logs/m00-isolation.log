@@ -1,0 +1,7 @@
+Started UTC 2026-12-09T15:55:34+00:00
+Command scripts/project exec bash -c set\ -e\;\ test\ \"\$ROS_DOMAIN_ID\"\ =\ 74\;\ test\ \"\$GZ_PARTITION\"\ =\ istun_object_pushing_412\;\ test\ \"\$ROS_AUTOMATIC_DISCOVERY_RANGE\"\ =\ LOCALHOST\;\ printf\ \"ROS\ graph:\\n\"\;\ ros2\ node\ list\ --no-daemon\;\ printf\ \"Gazebo\ topics:\\n\"\;\ gz\ topic\ -l\;\ printf\ \"Workspace\ prefixes:\ %s\\n\"\ \"\$AMENT_PREFIX_PATH\" 
+ROS graph:
+Gazebo topics:
+Workspace prefixes: /project/ros2_ws/install/pushing_simulation:/project/ros2_ws/install/pushing_perception:/project/ros2_ws/install/pushing_navigation:/project/ros2_ws/install/pushing_mission:/project/ros2_ws/install/pushing_description:/project/ros2_ws/install/pushing_bringup:/opt/ros/jazzy
+Finished UTC 2026-12-09T15:55:37+00:00
+Exit 0

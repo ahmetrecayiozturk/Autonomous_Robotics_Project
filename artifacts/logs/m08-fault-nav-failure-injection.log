@@ -1,0 +1,6 @@
+Started UTC 2026-12-12T21:11:44+00:00
+Command scripts/project exec python3 tests/fault_runtime.py nav-failure 
+Deactivated only the isolated trial controller server.
+{"phase": "SAFE_STOP", "color": "green", "segment": 1, "sim_time_s": 23.778000000000002, "wall_time_s": 1797109931.4999855, "wall_monotonic_s": 31530.018767274, "start_sim_s": 5.184, "start_wall_monotonic_s": 31511.422219279, "recoveries": 3, "completed": [], "cause": "Nav2 rejected goal"}
+Finished UTC 2026-12-12T21:12:11+00:00
+Exit 0

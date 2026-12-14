@@ -1,0 +1,11 @@
+Started UTC 2026-12-12T20:59:24+00:00
+Command bash -c $'\nset -e\npattern="gz[.]transport|GazeboProbe|/pose/info|/set_pose|/model_states"\nif rg -n "$pattern" ros2_ws/src/pushing_mission ros2_ws/src/pushing_perception; then\n    exit 1\nfi\nprintf "%s\\n" "No simulator pose consumers or setters in operational mission and perception code."\nrg -n "GazeboProbe|/pose/info" tests/gazebo_probe.py tests/competition_runtime.py tests/perception_runtime.py\n' 
+No simulator pose consumers or setters in operational mission and perception code.
+tests/perception_runtime.py:20:from gazebo_probe import GazeboProbe
+tests/perception_runtime.py:45:        self.gz = GazeboProbe()
+tests/competition_runtime.py:20:from gazebo_probe import GazeboProbe
+tests/competition_runtime.py:44:        self.truth = GazeboProbe()
+tests/gazebo_probe.py:24:class GazeboProbe:
+tests/gazebo_probe.py:29:        self.node.subscribe(Pose_V, f'{WORLD}/pose/info', self._poses)
+Finished UTC 2026-12-12T20:59:24+00:00
+Exit 0

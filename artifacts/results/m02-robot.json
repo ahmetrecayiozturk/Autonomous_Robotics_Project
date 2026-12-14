@@ -1,0 +1,18 @@
+{
+  "forward_m": 0.22019994017549038,
+  "turn_rad": 0.8672072512289483,
+  "linear_command_limit_m_s": 0.8,
+  "angular_command_limit_rad_s": 1.5,
+  "cube_displacement_m": 0.3087943346161553,
+  "maximum_tilt_rad": 1.6792755826688794e-07,
+  "peak_odometry_linear_m_s": 0.7475999999796031,
+  "peak_odometry_angular_rad_s": 1.4999999995710067,
+  "sensor_hz": {
+    "/odom": 49.99999999999996,
+    "/scan": 12.195121951219468,
+    "/camera/image_raw": 15.151515151515145,
+    "/camera/camera_info": 15.15151515151515,
+    "/joint_states": 499.99999999999955
+  },
+  "blue_cube_pixels": 24484.5
+}

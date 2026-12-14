@@ -1,0 +1,140 @@
+Started UTC 2026-12-12T20:47:57+00:00
+Command timeout 580 scripts/project trial m08-official-headless-04 
+waiting for service to become available...
+requester: making request: std_srvs.srv.Trigger_Request()
+
+response:
+std_srvs.srv.Trigger_Response(success=True, message='READY')
+
+Official spawn and all cube positions verified before start.
+Independent delivery green: 107.58 sim s
+Independent delivery red: 275.77 sim s
+Independent delivery red: 279.61 sim s
+Independent delivery blue: 436.83 sim s
+{
+  "status": "PASS",
+  "terminal": "COMPLETE",
+  "failure": null,
+  "expected": [
+    "blue",
+    "green",
+    "red"
+  ],
+  "delivered": {
+    "green": {
+      "sim_time_s": 107.58,
+      "wall_time_s": 107.61788332200013
+    },
+    "red": {
+      "sim_time_s": 279.606,
+      "wall_time_s": 279.6935199869986
+    },
+    "blue": {
+      "sim_time_s": 436.832,
+      "wall_time_s": 436.9636509640004
+    }
+  },
+  "final_poses": {
+    "green": {
+      "center_m": [
+        2.3413682585944886,
+        -0.08028105355477747,
+        0.08999996079974332
+      ],
+      "orientation_xyzw": [
+        -8.66122904439085e-08,
+        1.5686758793637276e-09,
+        -0.027053369735859638,
+        0.9996339906115275
+      ],
+      "fully_inside": true
+    },
+    "red": {
+      "center_m": [
+        2.3457597956683007,
+        1.190632460838573,
+        0.0899999608001317
+      ],
+      "orientation_xyzw": [
+        -4.203027218352081e-09,
+        8.633666915697964e-08,
+        0.07216343887732879,
+        0.9973928203518363
+      ],
+      "fully_inside": true
+    },
+    "blue": {
+      "center_m": [
+        2.2651624691073606,
+        -1.135651828502176,
+        0.08999996079976526
+      ],
+      "orientation_xyzw": [
+        7.939482395785516e-09,
+        8.629917279663954e-08,
+        -0.13668462493380615,
+        0.9906146139173888
+      ],
+      "fully_inside": true
+    }
+  },
+  "recoveries": 2,
+  "last_delivery_sim_s": 436.832,
+  "last_delivery_wall_s": 436.9636509640004,
+  "mission_duration_sim_s": 445.47400000000005,
+  "mission_duration_wall_s": 445.6116971150004,
+  "peak_linear_m_s": 0.4199999999749348,
+  "peak_angular_rad_s": 1.0499999996760325,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1638178938488153e-07,
+  "peak_guard_linear_m_s": 0.42,
+  "peak_guard_angular_rad_s": 1.05,
+  "minimum_robot_wall_clearance_m": 0.0445706844329834,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": [
+    {
+      "color": "green",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.29174649513837064,
+      "inside_opening": true,
+      "sim_time_s": 53.358000000000004
+    },
+    {
+      "color": "green",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.2898736827153818,
+      "inside_opening": true,
+      "sim_time_s": 72.77
+    },
+    {
+      "color": "red",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.2969151282591007,
+      "inside_opening": true,
+      "sim_time_s": 193.09
+    },
+    {
+      "color": "red",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.3028595076508922,
+      "inside_opening": true,
+      "sim_time_s": 214.892
+    },
+    {
+      "color": "blue",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.2869428269044605,
+      "inside_opening": true,
+      "sim_time_s": 358.772
+    },
+    {
+      "color": "blue",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.2868384102784108,
+      "inside_opening": true,
+      "sim_time_s": 379.47
+    }
+  ]
+}
+Finished UTC 2026-12-12T20:55:39+00:00
+Exit 0

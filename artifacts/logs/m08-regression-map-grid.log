@@ -1,0 +1,10 @@
+Started UTC 2026-12-12T21:08:03+00:00
+Command scripts/project exec python3 tests/mapping_runtime.py --map artifacts/results/m08-regression-map.yaml 
+Final SLAM estimate against independent Gazebo pose: 0.003 m
+red cube displacement during mapping: 0.0000 m
+green cube displacement during mapping: 0.0000 m
+blue cube displacement during mapping: 0.0000 m
+Active SLAM Toolbox published 202 x 136 cells at 0.030 m resolution, simulated timestamp 115 s
+Saved PGM matches all 27472 pixels exported from the live grid
+Finished UTC 2026-12-12T21:08:05+00:00
+Exit 0

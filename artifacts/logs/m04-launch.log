@@ -1,0 +1,5 @@
+Started UTC 2026-12-09T16:19:22+00:00
+Command scripts/project start navigation gui:=true rviz:=true 
+Launch PID 79, log artifacts/logs/m04-navigation.log
+Finished UTC 2026-12-09T16:19:22+00:00
+Exit 0

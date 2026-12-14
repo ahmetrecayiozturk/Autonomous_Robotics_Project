@@ -1,0 +1,9 @@
+No X11 display available
+Traceback (most recent call last):
+  File "/home/kehan/Projects/roboticProject/scripts/capture-trial", line 40, in <module>
+    capture('pre-push', '.*competition\\.rviz.* - RViz')
+  File "/home/kehan/Projects/roboticProject/scripts/capture-trial", line 25, in capture
+    subprocess.run(['scripts/capture-window', title, output], check=True, timeout=35)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['scripts/capture-window', '.*competition\\.rviz.* - RViz', 'artifacts/screenshots/m06-red-sixth-pre-push.png']' returned non-zero exit status 1.

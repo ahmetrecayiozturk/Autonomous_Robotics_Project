@@ -1,0 +1,147 @@
+Started UTC 2026-12-12T21:05:42+00:00
+Command scripts/regressions 
+Launch PID 79, log artifacts/logs/m08-regression-arena-simulation.log
+Started UTC 2026-12-12T21:05:43+00:00
+Command scripts/project validate m01 
+Gazebo models: cube_blue, cube_green, cube_red, floor, start_mark, target_blue, target_green, target_red, wall_a_north, wall_a_south, wall_b_north, wall_b_south, wall_east, wall_north, wall_south, wall_west
+Model cube_red: (-1.6000, 1.2000, 0.0900) m
+Model cube_green: (-1.6000, 0.0000, 0.0900) m
+Model cube_blue: (-1.6000, -1.2000, 0.0900) m
+Physics iterations 1 -> 154, step 2000000 ns, real-time factor 1.001
+Finished UTC 2026-12-12T21:05:45+00:00
+Exit 0
+Launch PID 80, log artifacts/logs/m08-regression-robot-simulation.log
+Started UTC 2026-12-12T21:05:47+00:00
+Command scripts/project validate m02 --prefix m08-regression 
+Official robot/cube start confirmed; robot z=0.00096 m
+/odom: 50.00 Hz, 125 distinct samples
+/scan: 12.20 Hz, 30 distinct samples
+/camera/image_raw: 15.15 Hz, 37 distinct samples
+/camera/camera_info: 15.15 Hz, 37 distinct samples
+/joint_states: 500.00 Hz, 1249 distinct samples
+Forward LiDAR range 1.975 m; blue cube area 24484 px²
+Forward displacement 0.220 m, odometry 0.220 m
+Turn displacement 0.867 rad, limited output 1.500 rad/s
+Linear command clipped to 0.800 m/s; watchdog returned to zero
+Blue cube moved 0.309 m; max tilt 0.000 rad; peak odometry 0.748 m/s, 1.500 rad/s
+Finished UTC 2026-12-12T21:06:02+00:00
+Exit 0
+Launch PID 79, log artifacts/logs/m08-regression-mapping-simulation.log
+Started UTC 2026-12-12T21:06:04+00:00
+Command scripts/project explore --trajectory artifacts/results/m08-regression-survey.csv 
+Waypoint 01/18 reached at (-2.400, 1.338) m
+Waypoint 02/18 reached at (-2.400, 0.394) m
+Waypoint 03/18 reached at (-0.944, 0.332) m
+Waypoint 04/18 reached at (-0.887, 0.104) m
+Waypoint 05/18 reached at (0.216, 0.042) m
+Waypoint 06/18 reached at (0.278, 1.325) m
+Waypoint 07/18 reached at (0.280, -0.337) m
+Waypoint 08/18 reached at (2.355, -0.399) m
+Waypoint 09/18 reached at (2.418, -1.337) m
+Waypoint 10/18 reached at (2.420, 1.326) m
+Waypoint 11/18 reached at (1.513, 1.388) m
+Waypoint 12/18 reached at (1.451, -0.338) m
+Waypoint 13/18 reached at (0.343, -0.399) m
+Waypoint 14/18 reached at (0.283, -0.021) m
+Waypoint 15/18 reached at (-0.815, 0.039) m
+Waypoint 16/18 reached at (-0.873, 0.267) m
+Waypoint 17/18 reached at (-2.335, 0.328) m
+Waypoint 18/18 reached at (-2.399, -1.335) m
+Survey finished and the live occupancy grid has updated.
+Finished UTC 2026-12-12T21:08:00+00:00
+Exit 0
+Started UTC 2026-12-12T21:08:00+00:00
+Command scripts/project save-map artifacts/results/m08-regression-map 
+[INFO] [1797109681.076313814] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797109681.076388494] [map_saver]: Creating
+[INFO] [1797109681.076422087] [map_saver]: Configuring
+[INFO] [1797109681.079365817] [map_saver]: Saving map from '/map' topic to 'artifacts/results/m08-regression-map' file
+[INFO] [1797109683.081316117] [map_io]: Received a 202 X 136 map @ 0.03 m/pix
+[INFO] [1797109683.095591372] [map_io]: Writing map occupancy data to artifacts/results/m08-regression-map.pgm
+[INFO] [1797109683.096734492] [map_io]: Writing map metadata to artifacts/results/m08-regression-map.yaml
+[INFO] [1797109683.096886877] [map_io]: Map saved
+[INFO] [1797109683.096895844] [map_saver]: Map saved successfully
+[INFO] [1797109683.097752578] [map_saver]: Destroying
+Finished UTC 2026-12-12T21:08:03+00:00
+Exit 0
+Started UTC 2026-12-12T21:08:03+00:00
+Command scripts/project exec python3 tests/mapping_runtime.py --map artifacts/results/m08-regression-map.yaml 
+Final SLAM estimate against independent Gazebo pose: 0.003 m
+red cube displacement during mapping: 0.0000 m
+green cube displacement during mapping: 0.0000 m
+blue cube displacement during mapping: 0.0000 m
+Active SLAM Toolbox published 202 x 136 cells at 0.030 m resolution, simulated timestamp 115 s
+Saved PGM matches all 27472 pixels exported from the live grid
+Finished UTC 2026-12-12T21:08:05+00:00
+Exit 0
+Started UTC 2026-12-12T21:08:05+00:00
+Command scripts/project exec python3 tests/check_map.py artifacts/results/m08-regression-map.yaml --result artifacts/results/m08-regression-map.json 
+west: occupied return near 100.0% of known wall samples
+east: occupied return near 100.0% of known wall samples
+south: occupied return near 100.0% of known wall samples
+north: occupied return near 100.0% of known wall samples
+a_south: occupied return near 100.0% of known wall samples
+a_north: occupied return near 100.0% of known wall samples
+b_south: occupied return near 100.0% of known wall samples
+b_north: occupied return near 100.0% of known wall samples
+Free interior coverage 100.00% of 8004 samples
+Opening 1: 100.0% free in center lane
+Opening 2: 100.0% free in center lane
+Free fractions over all initial cube locations: {'red': 1.0, 'green': 1.0, 'blue': 1.0}
+Finished UTC 2026-12-12T21:08:06+00:00
+Exit 0
+Launch PID 79, log artifacts/logs/m08-regression-navigation-simulation.log
+Started UTC 2026-12-12T21:08:07+00:00
+Command scripts/project validate m04 --prefix m08-regression 
+AMCL initialized at the official start. Position error 0.000 m. /cmd_vel publishers: behavior_server, controller_server
+Goal 01 accepted: west staging at (-2.35, -0.39, 0.00)
+Goal 01: status 4, code 0, 6.21 sim s, truth error 0.102 m / 0.099 rad, recoveries 0
+Goal 02 accepted: across both openings at (2.32, -0.34, 0.00)
+Goal 02: status 4, code 0, 12.41 sim s, truth error 0.079 m / 0.118 rad, recoveries 0
+Goal 03 accepted: red target area at (2.35, 1.18, 1.57)
+Goal 03: status 4, code 0, 5.85 sim s, truth error 0.094 m / 0.123 rad, recoveries 0
+Goal 04 accepted: back across both openings at (-1.13, -0.43, 3.14)
+Goal 04: status 4, code 0, 13.34 sim s, truth error 0.079 m / 0.085 rad, recoveries 0
+Goal 05 accepted: west staging return at (-2.35, -0.39, -1.57)
+Goal 05: status 4, code 0, 5.40 sim s, truth error 0.073 m / 0.074 rad, recoveries 0
+Goal 06 accepted: official start at (-2.40, -1.40, 0.00)
+Goal 06: status 4, code 0, 5.14 sim s, truth error 0.078 m / 0.076 rad, recoveries 0
+Minimum physical wall clearance 0.243 m. Maximum TF position error 0.038 m. Maximum chassis tilt 0.000 rad.
+Opening x=-0.35: crossed outbound at y=-0.135 m, return at y=-0.122 m
+Opening x=0.90: crossed outbound at y=-0.254 m, return at y=-0.254 m
+Published 52 paths, recorded 605 physical samples, peak speed 0.420 m/s and yaw rate 1.050 rad/s.
+Finished UTC 2026-12-12T21:09:00+00:00
+Exit 0
+Launch PID 79, log artifacts/logs/m08-regression-vision-simulation.log
+Started UTC 2026-12-12T21:09:02+00:00
+Command scripts/project exec python3 tests/perception_runtime.py --prefix m08-regression 
+official_start: expected ['blue'], observed [], samples 0
+between_blue_and_green: expected ['blue', 'green'], observed ['blue', 'green'], samples 12
+green_front: expected ['green'], observed ['green'], samples 5
+red_oblique: expected ['red'], observed ['red'], samples 7
+red_front: expected ['red'], observed ['red'], samples 8
+red_near: expected ['red'], observed ['red'], samples 6
+retreat_north: expected [], observed ['blue', 'green'], samples 10
+west_staging: expected ['green'], observed ['green'], samples 6
+green_floor_mark: expected [], observed [], samples 0
+red_floor_mark: expected [], observed [], samples 0
+blue_floor_mark: expected [], observed [], samples 0
+red: {'count': 21, 'median_map_error_m': 0.024190837935677844, 'p95_map_error_m': 0.030894951935788437, 'max_map_error_m': 0.032303015369357396, 'median_base_error_m': 0.006963858973240654, 'range_m': [0.5934285581598021, 1.072258274151508]}
+green: {'count': 22, 'median_map_error_m': 0.032322481542225695, 'p95_map_error_m': 0.036294209463615175, 'max_map_error_m': 0.03837393242620388, 'median_base_error_m': 0.012523947770781406, 'range_m': [0.8982976587941616, 1.4299626279487319]}
+blue: {'count': 11, 'median_map_error_m': 0.03059696501837992, 'p95_map_error_m': 0.11524798358999275, 'max_map_error_m': 0.115326146180461, 'median_base_error_m': 0.032800078297559015, 'range_m': [1.1867796142834575, 2.508696821688708]}
+Traceback (most recent call last):
+  File "/project/tests/perception_runtime.py", line 154, in <module>
+    main()
+  File "/project/tests/perception_runtime.py", line 147, in main
+    node.sample()
+  File "/project/tests/perception_runtime.py", line 137, in sample
+    assert not errors, errors
+           ^^^^^^^^^^
+AssertionError: [('official_start', ['blue']), ('blue', 'p95 error exceeds 0.10 m')]
+Finished UTC 2026-12-12T21:10:28+00:00
+Exit 1
+Finished UTC 2026-12-12T21:10:28+00:00
+Exit 1

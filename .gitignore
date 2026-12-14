@@ -1,0 +1,19 @@
+/ros2_ws/build/
+/ros2_ws/install/
+/ros2_ws/log/
+/.runtime/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep exported archives, local recordings and runtime environments out of publication.
+*.zip
+*.mp4
+*.mkv
+*.mov
+*.webm
+.venv/
+venv/
+.env
+.env.*
+/submission/SHA256SUMS_M12.txt

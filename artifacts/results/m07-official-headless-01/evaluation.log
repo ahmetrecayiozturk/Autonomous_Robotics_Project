@@ -1,0 +1,124 @@
+Official spawn and all cube positions verified before start.
+Independent delivery green: 128.97 sim s
+Independent delivery red: 326.34 sim s
+{
+  "status": "FAIL",
+  "terminal": "TIMEOUT",
+  "failure": "Competition deadline reached",
+  "expected": [
+    "blue",
+    "green",
+    "red"
+  ],
+  "delivered": {
+    "green": {
+      "sim_time_s": 128.972,
+      "wall_time_s": 128.98146705499994
+    },
+    "red": {
+      "sim_time_s": 326.34000000000003,
+      "wall_time_s": 326.36367699899984
+    }
+  },
+  "final_poses": {
+    "green": {
+      "center_m": [
+        2.3309681285315147,
+        -0.09566755100415558,
+        0.08999996079954593
+      ],
+      "orientation_xyzw": [
+        -8.4755576980645e-08,
+        1.2392246282408027e-09,
+        -0.021693422938985657,
+        0.9997646700104896
+      ],
+      "fully_inside": true
+    },
+    "red": {
+      "center_m": [
+        2.234891937720633,
+        1.1451858074315708,
+        0.08999996079890524
+      ],
+      "orientation_xyzw": [
+        -5.046856998287909e-09,
+        8.627487783930829e-08,
+        0.08572541534367728,
+        0.99631880096892
+      ],
+      "fully_inside": true
+    },
+    "blue": {
+      "center_m": [
+        1.8841617665994108,
+        -0.28132575633379014,
+        0.08999996080290301
+      ],
+      "orientation_xyzw": [
+        4.415142884873233e-09,
+        8.03669589419374e-08,
+        -0.07288942401284021,
+        0.9973400282085693
+      ],
+      "fully_inside": false
+    }
+  },
+  "recoveries": 3,
+  "last_delivery_sim_s": 326.34000000000003,
+  "last_delivery_wall_s": 326.36367699899984,
+  "mission_duration_sim_s": 479.97800000000007,
+  "mission_duration_wall_s": 480.001702735,
+  "peak_linear_m_s": 0.41999999997464066,
+  "peak_angular_rad_s": 1.0499999996841372,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1638178938488153e-07,
+  "peak_guard_linear_m_s": 0.42,
+  "peak_guard_angular_rad_s": 1.05,
+  "minimum_robot_wall_clearance_m": 0.07314980030059814,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": [
+    {
+      "color": "green",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.27824107535554077,
+      "inside_opening": true,
+      "sim_time_s": 64.268
+    },
+    {
+      "color": "green",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.28297066377951335,
+      "inside_opening": true,
+      "sim_time_s": 88.46799999999999
+    },
+    {
+      "color": "red",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.3064694984480462,
+      "inside_opening": true,
+      "sim_time_s": 219.374
+    },
+    {
+      "color": "red",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.30203250112800856,
+      "inside_opening": true,
+      "sim_time_s": 245.976
+    },
+    {
+      "color": "blue",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.2655971706076783,
+      "inside_opening": true,
+      "sim_time_s": 414.37800000000004
+    },
+    {
+      "color": "blue",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.2696305843024922,
+      "inside_opening": true,
+      "sim_time_s": 439.014
+    }
+  ]
+}

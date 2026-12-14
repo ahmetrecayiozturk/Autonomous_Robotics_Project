@@ -1,0 +1,9 @@
+Started UTC 2026-12-09T15:58:12+00:00
+Command scripts/project exec python3 tests/arena_runtime.py 
+Gazebo models: cube_blue, cube_green, cube_red, floor, start_mark, target_blue, target_green, target_red, wall_a_north, wall_a_south, wall_b_north, wall_b_south, wall_east, wall_north, wall_south, wall_west
+Model cube_red: (-1.6000, 1.2000, 0.0900) m
+Model cube_green: (-1.6000, 0.0000, 0.0900) m
+Model cube_blue: (-1.6000, -1.2000, 0.0900) m
+Physics iterations 17160 -> 17330, step 2000000 ns, real-time factor 1.002
+Finished UTC 2026-12-09T15:58:13+00:00
+Exit 0

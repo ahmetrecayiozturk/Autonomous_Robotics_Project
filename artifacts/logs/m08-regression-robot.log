@@ -1,0 +1,15 @@
+Started UTC 2026-12-12T21:05:47+00:00
+Command scripts/project validate m02 --prefix m08-regression 
+Official robot/cube start confirmed; robot z=0.00096 m
+/odom: 50.00 Hz, 125 distinct samples
+/scan: 12.20 Hz, 30 distinct samples
+/camera/image_raw: 15.15 Hz, 37 distinct samples
+/camera/camera_info: 15.15 Hz, 37 distinct samples
+/joint_states: 500.00 Hz, 1249 distinct samples
+Forward LiDAR range 1.975 m; blue cube area 24484 px²
+Forward displacement 0.220 m, odometry 0.220 m
+Turn displacement 0.867 rad, limited output 1.500 rad/s
+Linear command clipped to 0.800 m/s; watchdog returned to zero
+Blue cube moved 0.309 m; max tilt 0.000 rad; peak odometry 0.748 m/s, 1.500 rad/s
+Finished UTC 2026-12-12T21:06:02+00:00
+Exit 0

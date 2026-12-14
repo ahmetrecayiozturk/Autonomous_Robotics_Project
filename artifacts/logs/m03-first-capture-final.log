@@ -1,0 +1,5 @@
+Started UTC 2026-12-09T16:07:28+00:00
+Command scripts/capture-window .\*competition\\.rviz.\*\ -\ RViz artifacts/screenshots/m03-rviz-final.png 
+Captured /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/rviz/competition.rviz* - RViz at 1250x850 to artifacts/screenshots/m03-rviz-final.png
+Finished UTC 2026-12-09T16:07:28+00:00
+Exit 0

@@ -1,0 +1,15 @@
+Started UTC 2026-12-09T16:17:04+00:00
+Command scripts/project validate m04 
+Traceback (most recent call last):
+  File "/project/tests/navigation_runtime.py", line 264, in <module>
+    main()
+  File "/project/tests/navigation_runtime.py", line 253, in main
+    initial_error = test.initialize()
+                    ^^^^^^^^^^^^^^^^^
+  File "/project/tests/navigation_runtime.py", line 120, in initialize
+    self.wait(lambda: '/amcl_pose' in self.messages and '/odom' in self.messages and self.sim_time > 0,
+  File "/project/tests/ros_probe.py", line 55, in wait
+    raise TimeoutError(f'No {description} within {timeout} wall seconds')
+TimeoutError: No AMCL pose and odometry within 25 wall seconds
+Finished UTC 2026-12-09T16:17:31+00:00
+Exit 1

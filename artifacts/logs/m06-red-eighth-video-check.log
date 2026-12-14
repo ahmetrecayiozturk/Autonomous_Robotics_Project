@@ -1,0 +1,5 @@
+Started UTC 2026-12-12T13:03:36+00:00
+Command scripts/project exec python3 -c $'\nimport cv2\nvideo = cv2.VideoCapture("artifacts/videos/m06-red-eighth.mp4")\ncount = int(video.get(cv2.CAP_PROP_FRAME_COUNT))\nfps = video.get(cv2.CAP_PROP_FPS)\nassert video.isOpened() and count > 2300 and 9.9 < fps < 10.1\nfor frame in (1, count // 2, count - 2):\n    assert video.set(cv2.CAP_PROP_POS_FRAMES, frame)\n    ok, image = video.read()\n    assert ok and image.shape == (864, 1536, 3)\n    if frame == count // 2:\n        assert cv2.imwrite(".runtime/recording/red-eighth-verification.png", image)\nprint(f"{count} frames | {fps:.4f} fps | {count / fps:.2f} seconds | 1536 x 864")\n' 
+2377 frames | 10.0003 fps | 237.69 seconds | 1536 x 864
+Finished UTC 2026-12-12T13:03:37+00:00
+Exit 0

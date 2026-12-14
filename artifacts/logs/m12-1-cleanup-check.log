@@ -1,0 +1,4 @@
+Lifecycle stop check after comp03
+All 21 captured comp03 container PIDs exited.
+After the validated run, all 23 project container PIDs exited.
+After the final acceptance run all 23 project container PIDs exited.

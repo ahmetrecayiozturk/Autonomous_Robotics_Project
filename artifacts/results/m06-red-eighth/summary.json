@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "terminal": "COMPLETE",
+  "failure": null,
+  "expected": [
+    "red"
+  ],
+  "delivered": {
+    "red": {
+      "sim_time_s": 228.12,
+      "wall_time_s": 229.26280967300022
+    }
+  },
+  "final_poses": {
+    "green": {
+      "center_m": [
+        -1.6,
+        7.013984103031851e-19,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        -4.999574250739114e-18,
+        1.3367250396340377e-18,
+        1.2083087106688907e-18,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "red": {
+      "center_m": [
+        2.366950888697017,
+        1.2117936343494333,
+        0.08999996080127141
+      ],
+      "orientation_xyzw": [
+        -8.13503201179793e-08,
+        -3.0017498147828374e-09,
+        0.053813717663094784,
+        0.9985509920836643
+      ],
+      "fully_inside": true
+    },
+    "blue": {
+      "center_m": [
+        -1.6,
+        -1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        8.004925794881307e-18,
+        -9.735462976755836e-19,
+        -6.567189655299062e-19,
+        1.0
+      ],
+      "fully_inside": false
+    }
+  },
+  "recoveries": 3,
+  "last_delivery_sim_s": 228.12,
+  "last_delivery_wall_s": 229.26280967300022,
+  "mission_duration_sim_s": 228.56600000000003,
+  "mission_duration_wall_s": 229.7169885635376,
+  "peak_linear_m_s": 0.4199999999789039,
+  "peak_angular_rad_s": 1.049999999691705,
+  "velocity_compliance": true,
+  "max_tilt_rad": 6.101636138613554e-05,
+  "peak_guard_linear_m_s": 0.42,
+  "peak_guard_angular_rad_s": 1.05,
+  "minimum_robot_wall_clearance_m": 0.0567296203141632,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": [
+    {
+      "color": "red",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.30215309120796113,
+      "inside_opening": true,
+      "sim_time_s": 131.65800000000002
+    },
+    {
+      "color": "red",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.3203357444741014,
+      "inside_opening": true,
+      "sim_time_s": 152.174
+    }
+  ]
+}

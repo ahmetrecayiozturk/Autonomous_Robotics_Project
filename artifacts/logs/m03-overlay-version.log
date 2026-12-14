@@ -1,0 +1,12 @@
+Started UTC 2026-12-09T16:11:54+00:00
+Command scripts/project exec bash -c ros2\ pkg\ prefix\ slam_toolbox\;\ cat\ .runtime/slam/install/.verified-revision\;\ grep\ -F\ \"\<version\>\"\ .runtime/slam/install/share/slam_toolbox/package.xml\;\ ldd\ .runtime/slam/install/lib/slam_toolbox/async_slam_toolbox_node\ \|\ grep\ -E\ \"toolbox\|karto\" 
+/project/.runtime/slam/install
+f84dad92a6579aeff4fe0c2590bbc74d3348e5af
+  <version>2.8.5</version>
+	libasync_slam_toolbox.so => /project/.runtime/slam/install/lib/libasync_slam_toolbox.so (0x00007f38c7dbf000)
+	libtoolbox_common.so => /project/.runtime/slam/install/lib/libtoolbox_common.so (0x00007f38c7a00000)
+	libkartoSlamToolbox.so => /project/.runtime/slam/install/lib/libkartoSlamToolbox.so (0x00007f38c7600000)
+	libslam_toolbox__rosidl_typesupport_cpp.so => /project/.runtime/slam/install/lib/libslam_toolbox__rosidl_typesupport_cpp.so (0x00007f38c7872000)
+	libslam_toolbox__rosidl_generator_c.so => /project/.runtime/slam/install/lib/libslam_toolbox__rosidl_generator_c.so (0x00007f38c6a36000)
+Finished UTC 2026-12-09T16:11:55+00:00
+Exit 0

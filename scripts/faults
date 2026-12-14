@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export PUSHING_BACKEND=docker
+unset DISPLAY XAUTHORITY
+cd "$(dirname "$(realpath "$0")")/.."
+trap 'scripts/project stop' EXIT
+for fault in "$@"; do
+    run="m08-fault-$fault"
+    [[ $fault == timeout || $fault == stale-vision || $fault == nav-failure ]]
+    [[ ! -e "artifacts/results/$run" ]]
+    scripts/project stop
+    arguments=(order:=green)
+    if [[ $fault == timeout ]]; then arguments+=(time_limit:=4.0); fi
+    PUSHING_LAUNCH_LOG="artifacts/logs/$run-simulation.log" scripts/project start competition "${arguments[@]}"
+    scripts/evidence "$run" scripts/project trial "$run" green &
+    trial=$!
+    if [[ $fault != timeout ]]; then
+        scripts/evidence "$run-injection" scripts/project exec python3 tests/fault_runtime.py "$fault"
+    fi
+    code=0
+    wait "$trial" || code=$?
+    [[ $code -eq 1 ]]
+    scripts/evidence "$run-check" python3 - "$run" "$fault" <<'PY'
+import csv
+import json
+from pathlib import Path
+import sys
+
+run, fault = sys.argv[1:]
+folder = Path('artifacts/results') / run
+with (folder / 'summary.json').open() as f:
+    result = json.load(f)
+assert result['status'] == 'FAIL' and result['velocity_compliance'], result
+assert result['terminal'] == ('TIMEOUT' if fault == 'timeout' else 'SAFE_STOP'), result
+assert result['recoveries'] <= 3 and not result['unintentional_contacts'], result
+with (folder / 'trajectory.csv').open() as f:
+    rows = list(csv.DictReader(f))
+still = rows[-5:]
+for axis in 'xy':
+    values = [float(row[f'robot_{axis}_m']) for row in still]
+    assert max(values) - min(values) < .005, still
+report = dict(result)
+report['expected_fault_gate'] = 'PASS'
+(folder / 'fault_check.json').write_text(json.dumps(report, indent=2) + '\n')
+print(f"{fault}: safe terminal {result['terminal']}; robot stationary on final five samples")
+PY
+done

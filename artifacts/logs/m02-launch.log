@@ -1,0 +1,5 @@
+Started UTC 2026-12-09T16:03:09+00:00
+Command scripts/project start simulation gui:=true 
+Launch PID 76, log artifacts/logs/m02-simulation.log
+Finished UTC 2026-12-09T16:03:10+00:00
+Exit 0

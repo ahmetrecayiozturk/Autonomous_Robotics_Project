@@ -1,0 +1,65 @@
+Official spawn and all cube positions verified before start.
+{
+  "status": "FAIL",
+  "terminal": "SAFE_STOP",
+  "failure": "No clear pre-push line from [-1.5838173620136322, -0.29244423409238296] to [2.33, -0.32]",
+  "expected": [
+    "blue"
+  ],
+  "delivered": {},
+  "final_poses": {
+    "green": {
+      "center_m": [
+        -1.6,
+        7.013984103031851e-19,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        -4.999574250739114e-18,
+        1.3367250396340377e-18,
+        1.2083087106688907e-18,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "red": {
+      "center_m": [
+        -1.6,
+        1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        6.111968264953066e-18,
+        -2.309194310181312e-19,
+        -4.715294443460233e-19,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "blue": {
+      "center_m": [
+        -1.6028891334774384,
+        -0.2974202324154831,
+        0.08999996079995927
+      ],
+      "orientation_xyzw": [
+        -8.498606244437047e-08,
+        -9.655236203113276e-10,
+        0.01644275065796394,
+        0.9998648088370711
+      ],
+      "fully_inside": false
+    }
+  },
+  "recoveries": 1,
+  "last_delivery_sim_s": null,
+  "last_delivery_wall_s": null,
+  "mission_duration_sim_s": 96.97000000000001,
+  "mission_duration_wall_s": 97.01343059539795,
+  "peak_linear_m_s": 0.4199999999673021,
+  "peak_angular_rad_s": 1.1499999996421966,
+  "velocity_compliance": true,
+  "max_tilt_rad": 5.198479756557338e-05,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": []
+}

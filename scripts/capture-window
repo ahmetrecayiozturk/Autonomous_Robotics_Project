@@ -1,0 +1,38 @@
+#!/usr/bin/python3
+"""Capture a visible project X11 window without capturing the desktop."""
+import argparse
+import re
+import subprocess
+import time
+
+import gi
+
+gi.require_version('Gdk', '3.0')
+gi.require_version('GdkX11', '3.0')
+from gi.repository import Gdk, GdkX11
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('title', help='Regular expression for the exact project window title')
+parser.add_argument('output')
+args = parser.parse_args()
+display = Gdk.Display.get_default()
+if display is None:
+    raise SystemExit('No X11 display available')
+deadline = time.monotonic() + 30
+while time.monotonic() < deadline:
+    tree = subprocess.check_output(['xwininfo', '-root', '-tree'], text=True)
+    for xid, title in re.findall(r'^\s*(0x[0-9a-f]+) "([^"]+)"', tree, re.MULTILINE):
+        if not re.fullmatch(args.title, title):
+            continue
+        window = GdkX11.X11Window.foreign_new_for_display(display, int(xid, 16))
+        if window is None or window.get_width() < 350 or window.get_height() < 250:
+            continue
+        window.raise_()
+        display.sync()
+        image = Gdk.pixbuf_get_from_window(window, 0, 0, window.get_width(), window.get_height())
+        if image:
+            image.savev(args.output, 'png', [], [])
+            print(f'Captured {title} at {image.get_width()}x{image.get_height()} to {args.output}')
+            raise SystemExit(0)
+    time.sleep(0.25)
+raise SystemExit(f'No visible window matching {args.title!r}')

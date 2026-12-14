@@ -1,0 +1,90 @@
+Official spawn and all cube positions verified before start.
+Independent delivery green: 127.38 sim s
+Independent delivery green: 131.28 sim s
+{
+  "status": "PASS",
+  "terminal": "COMPLETE",
+  "failure": null,
+  "expected": [
+    "green"
+  ],
+  "delivered": {
+    "green": {
+      "sim_time_s": 131.27800000000002,
+      "wall_time_s": 131.311157999
+    }
+  },
+  "final_poses": {
+    "green": {
+      "center_m": [
+        2.35277069889178,
+        -0.010172541994731716,
+        0.08999996080105546
+      ],
+      "orientation_xyzw": [
+        -8.175399820701885e-08,
+        6.335863114612788e-09,
+        -0.10483794975290196,
+        0.9944893183396196
+      ],
+      "fully_inside": true
+    },
+    "red": {
+      "center_m": [
+        -1.6,
+        1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        6.111968264953066e-18,
+        -2.309194310181312e-19,
+        -4.715294443460233e-19,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "blue": {
+      "center_m": [
+        -1.6,
+        -1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        8.004925794881307e-18,
+        -9.735462976755836e-19,
+        -6.567189655299062e-19,
+        1.0
+      ],
+      "fully_inside": false
+    }
+  },
+  "recoveries": 0,
+  "last_delivery_sim_s": 131.27800000000002,
+  "last_delivery_wall_s": 131.311157999,
+  "mission_duration_sim_s": 131.59600000000003,
+  "mission_duration_wall_s": 131.6306164264679,
+  "peak_linear_m_s": 0.41999999997051063,
+  "peak_angular_rad_s": 1.0499999996851732,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1638178938488153e-07,
+  "peak_guard_linear_m_s": 0.42,
+  "peak_guard_angular_rad_s": 1.05,
+  "minimum_robot_wall_clearance_m": 0.10399830768235786,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": [
+    {
+      "color": "green",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.2820951027179851,
+      "inside_opening": true,
+      "sim_time_s": 63.867999999999995
+    },
+    {
+      "color": "green",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.2834815583419206,
+      "inside_opening": true,
+      "sim_time_s": 86.97
+    }
+  ]
+}

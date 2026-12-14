@@ -1,0 +1,131 @@
+Official spawn and all cube positions verified before start.
+Independent delivery green: 109.73 sim s
+Independent delivery red: 286.65 sim s
+Independent delivery red: 290.19 sim s
+Independent delivery blue: 430.70 sim s
+Independent delivery blue: 442.72 sim s
+{
+  "status": "PASS",
+  "terminal": "COMPLETE",
+  "failure": null,
+  "expected": [
+    "blue",
+    "green",
+    "red"
+  ],
+  "delivered": {
+    "green": {
+      "sim_time_s": 109.72999999999999,
+      "wall_time_s": 110.24738391899882
+    },
+    "red": {
+      "sim_time_s": 290.188,
+      "wall_time_s": 291.62628010499975
+    },
+    "blue": {
+      "sim_time_s": 442.724,
+      "wall_time_s": 444.9132123749987
+    }
+  },
+  "final_poses": {
+    "green": {
+      "center_m": [
+        2.34863992213938,
+        -0.11033311653637486,
+        0.08999996079975928
+      ],
+      "orientation_xyzw": [
+        -8.539042880604427e-08,
+        6.324750873086672e-10,
+        -0.011212361804824145,
+        0.9999371394956538
+      ],
+      "fully_inside": true
+    },
+    "red": {
+      "center_m": [
+        2.3714424618581815,
+        1.1802922145724086,
+        0.08999996080001695
+      ],
+      "orientation_xyzw": [
+        -1.4220519104596897e-08,
+        8.395246851450637e-08,
+        -0.17634765962904952,
+        0.984327944814811
+      ],
+      "fully_inside": true
+    },
+    "blue": {
+      "center_m": [
+        2.3885567717938345,
+        -1.1467775013612755,
+        0.08999996080061076
+      ],
+      "orientation_xyzw": [
+        1.0618694300592835e-08,
+        8.728519555908738e-08,
+        -0.17765202079682135,
+        0.984093369303339
+      ],
+      "fully_inside": true
+    }
+  },
+  "recoveries": 5,
+  "last_delivery_sim_s": 442.724,
+  "last_delivery_wall_s": 444.9132123749987,
+  "mission_duration_sim_s": 443.074,
+  "mission_duration_wall_s": 445.27075351500025,
+  "peak_linear_m_s": 0.41999999997601734,
+  "peak_angular_rad_s": 1.0499999996464262,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1638178938488153e-07,
+  "peak_guard_linear_m_s": 0.42,
+  "peak_guard_angular_rad_s": 1.05,
+  "minimum_robot_wall_clearance_m": 0.049747467041015625,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": [
+    {
+      "color": "green",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.28721800992456814,
+      "inside_opening": true,
+      "sim_time_s": 55.088
+    },
+    {
+      "color": "green",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.286718354051406,
+      "inside_opening": true,
+      "sim_time_s": 74.616
+    },
+    {
+      "color": "red",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.2635863233220144,
+      "inside_opening": true,
+      "sim_time_s": 198.766
+    },
+    {
+      "color": "red",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.2688531718204776,
+      "inside_opening": true,
+      "sim_time_s": 216.672
+    },
+    {
+      "color": "blue",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.2839050653408166,
+      "inside_opening": true,
+      "sim_time_s": 356.968
+    },
+    {
+      "color": "blue",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.2837134924275497,
+      "inside_opening": true,
+      "sim_time_s": 375.358
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Started UTC 2026-12-12T21:10:44+00:00
+Command scripts/project exec python3 tests/fault_runtime.py stale-vision 
+Paused the isolated vision process 142; republishing original stamped observation.
+{"phase": "SAFE_STOP", "color": "green", "segment": 1, "sim_time_s": 53.858000000000004, "wall_time_s": 1797109901.563141, "wall_monotonic_s": 31500.081923145, "start_sim_s": 4.728000000000001, "start_wall_monotonic_s": 31450.948598293, "recoveries": 3, "completed": [], "cause": "Timed out waiting for fresh green observation"}
+Finished UTC 2026-12-12T21:11:42+00:00
+Exit 0

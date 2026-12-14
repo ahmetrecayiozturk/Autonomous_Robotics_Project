@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.8)
+project(pushing_mission)
+find_package(ament_cmake REQUIRED)
+find_package(ament_cmake_python REQUIRED)
+ament_python_install_package(pushing_mission_core)
+install(PROGRAMS scripts/command_mux scripts/cube_mission DESTINATION lib/${PROJECT_NAME})
+ament_package()

@@ -1,0 +1,103 @@
+{
+  "status": "FAIL",
+  "terminal": "SAFE_STOP",
+  "failure": "Visual bearing incompatible with planned push line",
+  "expected": [
+    "blue",
+    "green",
+    "red"
+  ],
+  "delivered": {
+    "green": {
+      "sim_time_s": 117.09800000000001,
+      "wall_time_s": 117.10096232299975
+    }
+  },
+  "final_poses": {
+    "green": {
+      "center_m": [
+        2.3480222499085763,
+        -0.08954997683325627,
+        0.08999996079485974
+      ],
+      "orientation_xyzw": [
+        -8.535790592202942e-08,
+        1.4175758265731491e-09,
+        -0.02309861373097176,
+        0.9997331914284431
+      ],
+      "fully_inside": true
+    },
+    "red": {
+      "center_m": [
+        2.0947294899025315,
+        0.8119024129623109,
+        0.08999996079725907
+      ],
+      "orientation_xyzw": [
+        -8.694465503386261e-08,
+        5.006478068206859e-08,
+        -0.3979328247438974,
+        0.9174145556897015
+      ],
+      "fully_inside": false
+    },
+    "blue": {
+      "center_m": [
+        -1.6,
+        -1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        8.004925794881307e-18,
+        -9.735462976755836e-19,
+        -6.567189655299062e-19,
+        1.0
+      ],
+      "fully_inside": false
+    }
+  },
+  "recoveries": 3,
+  "last_delivery_sim_s": 117.09800000000001,
+  "last_delivery_wall_s": 117.10096232299975,
+  "mission_duration_sim_s": 289.64000000000004,
+  "mission_duration_wall_s": 289.6501531009999,
+  "peak_linear_m_s": 0.4199999999753401,
+  "peak_angular_rad_s": 1.049999999679585,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1638178938488153e-07,
+  "peak_guard_linear_m_s": 0.42,
+  "peak_guard_angular_rad_s": 1.05,
+  "minimum_robot_wall_clearance_m": 0.03894829750061035,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": [
+    {
+      "color": "green",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.29722998856797467,
+      "inside_opening": true,
+      "sim_time_s": 58.498000000000005
+    },
+    {
+      "color": "green",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.29449314827499734,
+      "inside_opening": true,
+      "sim_time_s": 78.798
+    },
+    {
+      "color": "red",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.2757538915049722,
+      "inside_opening": true,
+      "sim_time_s": 196.802
+    },
+    {
+      "color": "red",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.2740846903266868,
+      "inside_opening": true,
+      "sim_time_s": 218.002
+    }
+  ]
+}

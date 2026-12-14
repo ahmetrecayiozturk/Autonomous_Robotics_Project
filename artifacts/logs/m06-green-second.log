@@ -1,0 +1,97 @@
+Started UTC 2026-12-09T16:51:28+00:00
+Command bash scripts/run-trial.sh m06-green-second green 
+waiting for service to become available...
+requester: making request: std_srvs.srv.Trigger_Request()
+
+response:
+std_srvs.srv.Trigger_Response(success=True, message='READY')
+
+Official spawn and all cube positions verified before start.
+Independent delivery green: 140.98 sim s
+Independent delivery green: 156.39 sim s
+{
+  "status": "PASS",
+  "terminal": "COMPLETE",
+  "failure": null,
+  "expected": [
+    "green"
+  ],
+  "delivered": {
+    "green": {
+      "sim_time_s": 156.386,
+      "wall_time_s": 156.45991726600005
+    }
+  },
+  "final_poses": {
+    "green": {
+      "center_m": [
+        2.375749300439144,
+        -0.04671891215801697,
+        0.08999996080276748
+      ],
+      "orientation_xyzw": [
+        -1.5741917943399455e-08,
+        9.038804422347492e-08,
+        0.2516329717135307,
+        0.9678227356012097
+      ],
+      "fully_inside": true
+    },
+    "red": {
+      "center_m": [
+        -1.6,
+        1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        6.111968264953066e-18,
+        -2.309194310181312e-19,
+        -4.715294443460233e-19,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "blue": {
+      "center_m": [
+        -1.6,
+        -1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        8.004925794881307e-18,
+        -9.735462976755836e-19,
+        -6.567189655299062e-19,
+        1.0
+      ],
+      "fully_inside": false
+    }
+  },
+  "recoveries": 2,
+  "last_delivery_sim_s": 156.386,
+  "last_delivery_wall_s": 156.45991726600005,
+  "mission_duration_sim_s": 157.058,
+  "mission_duration_wall_s": 157.13484597206116,
+  "peak_linear_m_s": 0.41999999996715776,
+  "peak_angular_rad_s": 1.0499999997168885,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1638178938488153e-07,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": [
+    {
+      "color": "green",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.29707169796365884,
+      "inside_opening": true,
+      "sim_time_s": 62.175999999999995
+    },
+    {
+      "color": "green",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.2997976995948713,
+      "inside_opening": true,
+      "sim_time_s": 93.378
+    }
+  ]
+}
+Finished UTC 2026-12-09T16:54:14+00:00
+Exit 0

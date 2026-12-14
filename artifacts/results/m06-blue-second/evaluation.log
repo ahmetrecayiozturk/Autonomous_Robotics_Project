@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/project/tests/competition_runtime.py", line 227, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/project/tests/competition_runtime.py", line 219, in main
+    return 0 if node.run() else 1
+                ^^^^^^^^^^
+  File "/project/tests/competition_runtime.py", line 157, in run
+    self.wait(lambda: self.latest.get('phase') == 'READY', 'mission readiness', timeout=65)
+  File "/project/tests/ros_probe.py", line 55, in wait
+    raise TimeoutError(f'No {description} within {timeout} wall seconds')
+TimeoutError: No mission readiness within 65 wall seconds

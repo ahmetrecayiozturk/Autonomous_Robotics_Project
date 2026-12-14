@@ -1,0 +1,149 @@
+{
+  "initial_amcl_error_m": 1.021405182655144e-14,
+  "maximum_tf_error_m": 0.03827214388516778,
+  "minimum_wall_clearance_m": 0.24260055448319776,
+  "maximum_tilt_rad": 1.0536712127723512e-07,
+  "peak_odom_linear_m_s": 0.41999999997406334,
+  "peak_odom_angular_rad_s": 1.049999999668039,
+  "peak_cmd_vel_linear_m_s": 0.42,
+  "peak_cmd_vel_angular_rad_s": 1.05,
+  "goals": [
+    {
+      "goal": "west staging",
+      "target_world": [
+        -2.35,
+        -0.39,
+        0.0
+      ],
+      "final_world": [
+        -2.377530086804203,
+        -0.4880972370482972,
+        0.09893326124295243
+      ],
+      "sim_time_s": 6.206,
+      "status": "SUCCEEDED",
+      "position_error_m": 0.10188706294695497,
+      "yaw_error_rad": 0.09893326124295243,
+      "recoveries": 0
+    },
+    {
+      "goal": "across both openings",
+      "target_world": [
+        2.32,
+        -0.34,
+        0.0
+      ],
+      "final_world": [
+        2.2442885608229557,
+        -0.3174534334458711,
+        -0.11806696343454837
+      ],
+      "sim_time_s": 12.408000000000001,
+      "status": "SUCCEEDED",
+      "position_error_m": 0.07899727644443838,
+      "yaw_error_rad": 0.11806696343454837,
+      "recoveries": 0
+    },
+    {
+      "goal": "red target area",
+      "target_world": [
+        2.35,
+        1.18,
+        1.5707963267948966
+      ],
+      "final_world": [
+        2.338623681176438,
+        1.0868631731754863,
+        1.4482700266703312
+      ],
+      "sim_time_s": 5.851999999999997,
+      "status": "SUCCEEDED",
+      "position_error_m": 0.09382904209739527,
+      "yaw_error_rad": 0.12252630012456533,
+      "recoveries": 0
+    },
+    {
+      "goal": "back across both openings",
+      "target_world": [
+        -1.13,
+        -0.43,
+        3.141592653589793
+      ],
+      "final_world": [
+        -1.0639024251847293,
+        -0.3860886032794572,
+        -3.0564311648221567
+      ],
+      "sim_time_s": 13.344000000000001,
+      "status": "SUCCEEDED",
+      "position_error_m": 0.07935426994440302,
+      "yaw_error_rad": 0.08516148876763666,
+      "recoveries": 0
+    },
+    {
+      "goal": "west staging return",
+      "target_world": [
+        -2.35,
+        -0.39,
+        -1.5707963267948966
+      ],
+      "final_world": [
+        -2.2772844679221214,
+        -0.37987587237898385,
+        -1.644754239142974
+      ],
+      "sim_time_s": 5.399999999999999,
+      "status": "SUCCEEDED",
+      "position_error_m": 0.07341693650279636,
+      "yaw_error_rad": 0.07395791234807736,
+      "recoveries": 0
+    },
+    {
+      "goal": "official start",
+      "target_world": [
+        -2.4,
+        -1.4,
+        0.0
+      ],
+      "final_world": [
+        -2.386430758534374,
+        -1.3231256202818966,
+        -0.07603141527015128
+      ],
+      "sim_time_s": 5.138000000000005,
+      "status": "SUCCEEDED",
+      "position_error_m": 0.07806276046230749,
+      "yaw_error_rad": 0.07603141527015128,
+      "recoveries": 0
+    }
+  ],
+  "passage_crossings": {
+    "-0.35": [
+      {
+        "direction": "+X",
+        "world_y_m": -0.1346550846005863
+      },
+      {
+        "direction": "-X",
+        "world_y_m": -0.1217005401055787
+      }
+    ],
+    "0.9": [
+      {
+        "direction": "+X",
+        "world_y_m": -0.2543161980442551
+      },
+      {
+        "direction": "-X",
+        "world_y_m": -0.2537267932332188
+      }
+    ]
+  },
+  "cube_displacements_m": {
+    "red": 0.0,
+    "green": 7.013984103031851e-19,
+    "blue": 0.0
+  },
+  "paths": 52,
+  "trajectory_samples": 605
+}

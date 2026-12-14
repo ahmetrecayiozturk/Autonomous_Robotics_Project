@@ -1,0 +1,6 @@
+Started UTC 2026-12-09T16:19:45+00:00
+Command bash -c set\ -e\;\ timeout\ 45\ bash\ -c\ \'until\ awk\ -F\,\ \'\"\'\"\'\$2==2\ \&\&\ \$3\>-.85\ \{found=1\}\ END\ \{exit\ \!found\}\'\"\'\"\'\ artifacts/results/m04-trajectory.csv\ 2\>/dev/null\;\ do\ sleep\ .2\;\ done\'\;\ scripts/capture-window\ \".\*competition\\.rviz.\*\ -\ RViz\"\ artifacts/screenshots/m04-rviz-traverse.png\;\ scripts/capture-window\ \"Gazebo\ Sim\"\ artifacts/screenshots/m04-gazebo-traverse.png 
+Captured /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/rviz/competition.rviz* - RViz at 1250x850 to artifacts/screenshots/m04-rviz-traverse.png
+Captured Gazebo Sim at 1200x1000 to artifacts/screenshots/m04-gazebo-traverse.png
+Finished UTC 2026-12-09T16:20:10+00:00
+Exit 0

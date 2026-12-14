@@ -1,0 +1,58 @@
+#!/usr/bin/python3
+"""Capture actual stage windows whenever the independent trace reaches them."""
+
+import argparse
+import csv
+from pathlib import Path
+import subprocess
+import time
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('trial', type=Path)
+parser.add_argument('prefix')
+parser.add_argument('--color', choices=('red', 'green', 'blue'), required=True)
+args = parser.parse_args()
+
+captured = set()
+trace = args.trial / 'trajectory.csv'
+end = time.monotonic() + 505
+
+
+def capture(label, title):
+    if label in captured:
+        return
+    output = f'artifacts/screenshots/{args.prefix}-{label}.png'
+    subprocess.run(['scripts/capture-window', title, output], check=True, timeout=35)
+    captured.add(label)
+
+
+while time.monotonic() < end:
+    if trace.exists():
+        try:
+            with trace.open(newline='') as stream:
+                rows = list(csv.DictReader(stream))
+            row = rows[-1] if rows else None
+            if row and row['active_color'] == args.color:
+                x, y = float(row[f'{args.color}_x_m']), float(row[f'{args.color}_y_m'])
+                dx = float(row['robot_x_m']) - x
+                dy = float(row['robot_y_m']) - y
+                if row['phase'] == 'NAVIGATE_TO_PRE_PUSH':
+                    capture('pre-push', '.*competition\\.rviz.* - RViz')
+                if row['phase'] == 'ALIGN' and dx**2 + dy**2 < .70**2:
+                    capture('camera-estimate', '.*competition\\.rviz.* - RViz')
+                if row['phase'] == 'PUSH' and dx**2 + dy**2 < .40**2:
+                    capture('contact', 'Gazebo Sim')
+                for label, gx in [('opening-1', -.35), ('opening-2', .90)]:
+                    if abs(x - gx) < .105:
+                        capture(label, 'Gazebo Sim')
+                if row['phase'] in ('NEXT_CUBE', 'COMPLETE'):
+                    capture('delivered', 'Gazebo Sim')
+        except (TypeError, ValueError):
+            # The evaluator may be adding a row while the trace is read.
+            pass
+    if (args.trial / 'summary.json').exists():
+        break
+    time.sleep(.28)
+if not captured:
+    raise SystemExit('No project windows captured for this trial')
+print(f'Captured {sorted(captured)}')

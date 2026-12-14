@@ -1,0 +1,11 @@
+Started UTC 2026-12-12T20:58:17+00:00
+Command scripts/project exec bash -c python3\ -m\ py_compile\ ros2_ws/src/pushing_mission/scripts/cube_mission\ \&\&\ python3\ tests/test_course_route.py 
+test_eastern_maneuvers_allow_uncertainty_in_cube_positions (__main__.CourseRouteTest.test_eastern_maneuvers_allow_uncertainty_in_cube_positions) ... ok
+test_individual_route_keeps_middle_cube_clear (__main__.CourseRouteTest.test_individual_route_keeps_middle_cube_clear) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.206s
+
+OK
+Finished UTC 2026-12-12T20:58:18+00:00
+Exit 0

@@ -1,0 +1,28 @@
+Started UTC 2026-12-09T16:17:55+00:00
+Command scripts/project validate m04 
+AMCL initialized at the official start. Position error 0.000 m. /cmd_vel publishers: behavior_server, controller_server
+Goal 01 accepted: west staging at (-2.35, -0.39, 0.00)
+Goal 01: status 4, code 0, 6.13 sim s, truth error 0.096 m / 0.079 rad, recoveries 0
+Goal 02 accepted: across both openings at (2.32, -0.34, 0.00)
+Goal 02: status 4, code 0, 12.43 sim s, truth error 0.081 m / 0.120 rad, recoveries 0
+Goal 03 accepted: red target area at (2.35, 1.18, 1.57)
+Goal 03: status 4, code 0, 5.89 sim s, truth error 0.087 m / 0.129 rad, recoveries 0
+Goal 04 accepted: back across both openings at (-2.35, -0.39, -1.57)
+Goal 04: status 4, code 0, 16.73 sim s, truth error 0.075 m / 0.092 rad, recoveries 0
+Goal 05 accepted: official start at (-2.40, -1.40, 0.00)
+Goal 05: status 4, code 0, 6.20 sim s, truth error 0.095 m / 0.024 rad, recoveries 0
+Minimum physical wall clearance 0.247 m. Maximum TF position error 0.038 m. Maximum chassis tilt 0.000 rad.
+Opening x=-0.35: crossed outbound at y=-0.119 m, return at y=-0.114 m
+Opening x=0.90: crossed outbound at y=-0.244 m, return at y=-0.236 m
+Traceback (most recent call last):
+  File "/project/tests/navigation_runtime.py", line 266, in <module>
+    main()
+  File "/project/tests/navigation_runtime.py", line 258, in main
+    summary = test.verify_route(initial_error)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/project/tests/navigation_runtime.py", line 222, in verify_route
+    assert displacement < .01, (color, displacement)
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: ('green', 0.15205570766442097)
+Finished UTC 2026-12-09T16:18:47+00:00
+Exit 1

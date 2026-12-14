@@ -1,0 +1,153 @@
+{
+  "accepted": 5,
+  "latest_mission_sha256": "5d4d703866dd7b0caeb1cde6c4f4d4414787ff1fc522b9c365f577103a546fbc",
+  "latest_vision_sha256": "01470223a281df36ed5402d8b50c5d50e75b3e4f4c2309c968d57df4a70a6c2b",
+  "mean_sim_s": 441.7988,
+  "mean_wall_s": 442.78997739100015,
+  "minimum_wall_clearance_m": 0.03307223320007324,
+  "max_tilt_rad": 8.81723680579775e-05,
+  "peak_linear_m_s": 0.4199999999838333,
+  "peak_angular_rad_s": 1.049999999668335,
+  "runs": {
+    "m08-official-headless-07": {
+      "delivered": {
+        "red": {
+          "sim_time_s": 290.956,
+          "wall_time_s": 291.0523865829964
+        },
+        "green": {
+          "sim_time_s": 410.42,
+          "wall_time_s": 410.542745024999
+        },
+        "blue": {
+          "sim_time_s": 437.79,
+          "wall_time_s": 437.93069096199906
+        }
+      },
+      "mission_duration_sim_s": 438.47600000000006,
+      "mission_duration_wall_s": 438.6183675739958,
+      "last_delivery_sim_s": 437.79,
+      "last_delivery_wall_s": 437.93069096199906,
+      "recoveries": 0,
+      "minimum_robot_wall_clearance_m": 0.04756498336791992,
+      "peak_linear_m_s": 0.4199999999784154,
+      "peak_angular_rad_s": 1.0499999996559004,
+      "max_tilt_rad": 7.372541618634104e-05,
+      "unintentional_contacts": [],
+      "velocity_compliance": true,
+      "final_rest_verified": true
+    },
+    "m08-official-gui-05": {
+      "delivered": {
+        "green": {
+          "sim_time_s": 111.024,
+          "wall_time_s": 112.17154613199818
+        },
+        "red": {
+          "sim_time_s": 288.176,
+          "wall_time_s": 290.6874481749983
+        },
+        "blue": {
+          "sim_time_s": 437.208,
+          "wall_time_s": 441.753205781999
+        }
+      },
+      "mission_duration_sim_s": 437.71400000000006,
+      "mission_duration_wall_s": 442.2630539489983,
+      "last_delivery_sim_s": 437.208,
+      "last_delivery_wall_s": 441.753205781999,
+      "recoveries": 0,
+      "minimum_robot_wall_clearance_m": 0.04589200019836426,
+      "peak_linear_m_s": 0.41999999997503484,
+      "peak_angular_rad_s": 1.0499999996653742,
+      "max_tilt_rad": 8.81723680579775e-05,
+      "unintentional_contacts": [],
+      "velocity_compliance": true,
+      "final_rest_verified": true
+    },
+    "m08-official-headless-08": {
+      "delivered": {
+        "green": {
+          "sim_time_s": 270.978,
+          "wall_time_s": 271.05927881800017
+        },
+        "red": {
+          "sim_time_s": 299.552,
+          "wall_time_s": 299.64048261100106
+        },
+        "blue": {
+          "sim_time_s": 454.23600000000005,
+          "wall_time_s": 454.35808906199964
+        }
+      },
+      "mission_duration_sim_s": 454.70400000000006,
+      "mission_duration_wall_s": 454.82826761600154,
+      "last_delivery_sim_s": 454.23600000000005,
+      "last_delivery_wall_s": 454.35808906199964,
+      "recoveries": 3,
+      "minimum_robot_wall_clearance_m": 0.03307223320007324,
+      "peak_linear_m_s": 0.4199999999744186,
+      "peak_angular_rad_s": 1.0499999996653742,
+      "max_tilt_rad": 1.1638178938488153e-07,
+      "unintentional_contacts": [],
+      "velocity_compliance": true,
+      "final_rest_verified": true
+    },
+    "m08-official-headless-09": {
+      "delivered": {
+        "green": {
+          "sim_time_s": 114.072,
+          "wall_time_s": 114.10478913900442
+        },
+        "red": {
+          "sim_time_s": 294.612,
+          "wall_time_s": 294.70170221000444
+        },
+        "blue": {
+          "sim_time_s": 441.726,
+          "wall_time_s": 441.8376694059989
+        }
+      },
+      "mission_duration_sim_s": 442.23,
+      "mission_duration_wall_s": 442.3427270060056,
+      "last_delivery_sim_s": 441.726,
+      "last_delivery_wall_s": 441.8376694059989,
+      "recoveries": 1,
+      "minimum_robot_wall_clearance_m": 0.03557729721069336,
+      "peak_linear_m_s": 0.4199999999838333,
+      "peak_angular_rad_s": 1.049999999668335,
+      "max_tilt_rad": 1.1638178938488153e-07,
+      "unintentional_contacts": [],
+      "velocity_compliance": true,
+      "final_rest_verified": true
+    },
+    "m08-official-headless-10": {
+      "delivered": {
+        "green": {
+          "sim_time_s": 263.7,
+          "wall_time_s": 263.712542967005
+        },
+        "red": {
+          "sim_time_s": 290.45799999999997,
+          "wall_time_s": 290.470548713005
+        },
+        "blue": {
+          "sim_time_s": 435.14799999999997,
+          "wall_time_s": 435.17420434700034
+        }
+      },
+      "mission_duration_sim_s": 435.87,
+      "mission_duration_wall_s": 435.8974708099995,
+      "last_delivery_sim_s": 435.14799999999997,
+      "last_delivery_wall_s": 435.17420434700034,
+      "recoveries": 0,
+      "minimum_robot_wall_clearance_m": 0.04971480369567871,
+      "peak_linear_m_s": 0.41999999997557325,
+      "peak_angular_rad_s": 1.049999999659749,
+      "max_tilt_rad": 1.1638178938488153e-07,
+      "unintentional_contacts": [],
+      "velocity_compliance": true,
+      "final_rest_verified": true
+    }
+  }
+}

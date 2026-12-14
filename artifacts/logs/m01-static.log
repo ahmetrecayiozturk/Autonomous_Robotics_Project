@@ -1,0 +1,13 @@
+Started UTC 2026-12-09T15:57:30+00:00
+Command bash -c set\ -e\;\ python3\ tests/test_arena.py\;\ scripts/project\ exec\ gz\ sdf\ -k\ ros2_ws/src/pushing_simulation/worlds/competition.sdf 
+test_boundary_faces_and_ground_height (__main__.ArenaTest.test_boundary_faces_and_ground_height) ... ok
+test_cubes_targets_and_start (__main__.ArenaTest.test_cubes_targets_and_start) ... ok
+test_inner_wall_endpoints (__main__.ArenaTest.test_inner_wall_endpoints) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+Valid.
+Finished UTC 2026-12-09T15:57:31+00:00
+Exit 0

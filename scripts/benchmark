@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$(realpath "$0")")/.."
+if [[ $# -lt 1 ]]; then
+    echo 'Usage: scripts/benchmark NEW_RUN_NAME [NEW_RUN_NAME ...]' >&2
+    exit 2
+fi
+
+running=false
+cleanup() {
+    if [[ $running == true ]]; then scripts/project stop; fi
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+for run in "$@"; do
+    [[ $run =~ ^[a-zA-Z0-9_-]+$ ]] && [[ ! -e artifacts/results/$run ]]
+    printf 'Starting %s at %s\n' "$run" "$(date -u --iso-8601=seconds)"
+    running=true
+    env -u DISPLAY -u XAUTHORITY PUSHING_LAUNCH_LOG="artifacts/logs/$run-simulation.log" \
+        scripts/project start competition
+    scripts/evidence "$run" timeout 580 scripts/project trial "$run"
+    scripts/project stop
+    running=false
+done

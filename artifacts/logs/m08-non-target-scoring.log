@@ -1,0 +1,12 @@
+Started UTC 2026-12-12T21:06:24+00:00
+Command scripts/project exec python3 tests/test_scoring.py 
+test_matching_target_and_entire_cube (__main__.ScoringTest.test_matching_target_and_entire_cube) ... ok
+test_orientation_changes_edge_outcome (__main__.ScoringTest.test_orientation_changes_edge_outcome) ... ok
+test_replay_measured_movement_as_non_target (__main__.ScoringTest.test_replay_measured_movement_as_non_target) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.009s
+
+OK
+Finished UTC 2026-12-12T21:06:25+00:00
+Exit 0

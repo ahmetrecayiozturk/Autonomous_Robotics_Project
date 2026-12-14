@@ -1,0 +1,5 @@
+Started UTC 2026-12-09T15:57:35+00:00
+Command scripts/project start arena gui:=true 
+Launch PID 896, log artifacts/logs/m01-gazebo.log
+Finished UTC 2026-12-09T15:57:36+00:00
+Exit 0

@@ -1,0 +1,6 @@
+Invoking command in '/project/.runtime/slam/build/slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /project/.runtime/slam/src -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF -DCMAKE_INSTALL_PREFIX=/project/.runtime/slam/install
+Invoked command in '/project/.runtime/slam/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /project/.runtime/slam/src -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF -DCMAKE_INSTALL_PREFIX=/project/.runtime/slam/install
+Invoking command in '/project/.runtime/slam/build/slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /project/.runtime/slam/build/slam_toolbox -- -j12 -l12
+Invoked command in '/project/.runtime/slam/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /project/.runtime/slam/build/slam_toolbox -- -j12 -l12
+Invoking command in '/project/.runtime/slam/build/slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /project/.runtime/slam/build/slam_toolbox
+Invoked command in '/project/.runtime/slam/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /project/.runtime/slam/build/slam_toolbox

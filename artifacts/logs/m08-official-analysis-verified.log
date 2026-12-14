@@ -1,0 +1,4 @@
+Started UTC 2026-12-13T06:23:25+00:00
+Command /home/kehan/anaconda3/bin/python3 tests/benchmark_report.py artifacts/results/m07-official-headless-01 artifacts/results/m07-official-headless-02 artifacts/results/m07-official-headless-03 artifacts/results/m07-official-headless-04 artifacts/results/m08-official-gui-01 artifacts/results/m08-official-headless-01 artifacts/results/m08-official-headless-02 artifacts/results/m08-official-headless-03 artifacts/results/m08-official-headless-04 artifacts/results/m08-official-gui-02 artifacts/results/m08-official-gui-03 artifacts/results/m08-official-gui-04 artifacts/results/m08-official-headless-05 artifacts/results/m08-official-headless-06 artifacts/results/m08-official-headless-07 artifacts/results/m08-official-gui-05 artifacts/results/m08-official-headless-08 artifacts/results/m08-official-headless-09 artifacts/results/m08-official-headless-10 
+Finished UTC 2026-12-13T06:23:26+00:00
+Exit 0

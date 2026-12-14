@@ -1,0 +1,6 @@
+Started UTC 2026-12-09T16:55:54+00:00
+Command bash -c scripts/capture-window\ \"Gazebo\ Sim\"\ artifacts/screenshots/m06-red-push.png\ \&\&\ scripts/capture-window\ \".\*competition\\.rviz.\*\ -\ RViz\"\ artifacts/screenshots/m06-red-rviz.png 
+Captured Gazebo Sim at 1200x1000 to artifacts/screenshots/m06-red-push.png
+Captured ros2_ws/src/pushing_navigation/rviz/competition.rviz* - RViz at 1250x850 to artifacts/screenshots/m06-red-rviz.png
+Finished UTC 2026-12-09T16:55:54+00:00
+Exit 0

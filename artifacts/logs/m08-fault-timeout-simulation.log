@@ -1,0 +1,409 @@
+Started UTC 2026-12-12T21:10:29.519645+00:00
+Command ros2 launch pushing_bringup competition.launch.py order:=green time_limit:=4.0
+[INFO] [launch]: All log files can be found below /tmp/pushing-home/ros_logs/2026-12-12-21-10-29-728237-cc13d5f1f9e1-79
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [111]
+[INFO] [robot_state_publisher-2]: process started with pid [112]
+[INFO] [parameter_bridge-3]: process started with pid [113]
+[INFO] [velocity_guard-4]: process started with pid [114]
+[INFO] [create-5]: process started with pid [115]
+[INFO] [map_server-6]: process started with pid [116]
+[INFO] [amcl-7]: process started with pid [117]
+[INFO] [planner_server-8]: process started with pid [118]
+[INFO] [controller_server-9]: process started with pid [119]
+[INFO] [behavior_server-10]: process started with pid [120]
+[INFO] [bt_navigator-11]: process started with pid [121]
+[INFO] [cube_vision-12]: process started with pid [122]
+[INFO] [lifecycle_manager-13]: process started with pid [123]
+[INFO] [command_mux-14]: process started with pid [140]
+[INFO] [cube_mission-15]: process started with pid [146]
+[robot_state_publisher-2] [INFO] [1797109829.913865858] [robot_state_publisher]: Robot initialized
+[create-5] [INFO] [1797109829.932096420] [spawn_pusher]: Waiting messages on topic [robot_description].
+[planner_server-8] [INFO] [1797109829.947925870] [planner_server]: 
+[planner_server-8] 	planner_server lifecycle node launched. 
+[bt_navigator-11] [INFO] [1797109829.948339885] [bt_navigator]: 
+[bt_navigator-11] 	bt_navigator lifecycle node launched. 
+[bt_navigator-11] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-8] 	Waiting on external lifecycle transitions to activate
+[planner_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-8] [INFO] [1797109829.950796852] [planner_server]: Creating
+[map_server-6] [INFO] [1797109829.950269345] [map_server]: 
+[map_server-6] 	map_server lifecycle node launched. 
+[map_server-6] 	Waiting on external lifecycle transitions to activate
+[map_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-6] [INFO] [1797109829.950509675] [map_server]: Creating
+[bt_navigator-11] [INFO] [1797109829.950703407] [bt_navigator]: Creating
+[amcl-7] [INFO] [1797109829.961516971] [amcl]: 
+[amcl-7] 	amcl lifecycle node launched. 
+[amcl-7] 	Waiting on external lifecycle transitions to activate
+[amcl-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-7] [INFO] [1797109829.962092689] [amcl]: Creating
+[behavior_server-10] [INFO] [1797109829.967442229] [behavior_server]: 
+[behavior_server-10] 	behavior_server lifecycle node launched. 
+[behavior_server-10] 	Waiting on external lifecycle transitions to activate
+[behavior_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-8] [INFO] [1797109829.971136561] [global_costmap.global_costmap]: 
+[planner_server-8] 	global_costmap lifecycle node launched. 
+[planner_server-8] 	Waiting on external lifecycle transitions to activate
+[planner_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1797109829.971664720] [controller_server]: 
+[controller_server-9] 	controller_server lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-8] [INFO] [1797109829.971863031] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-9] [INFO] [1797109829.977338897] [controller_server]: Creating controller server
+[controller_server-9] [INFO] [1797109829.983559547] [local_costmap.local_costmap]: 
+[controller_server-9] 	local_costmap lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1797109829.984039094] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-13] [INFO] [1797109829.984070623] [lifecycle_manager_navigation]: Creating
+[lifecycle_manager-13] [INFO] [1797109829.988812416] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-13] [INFO] [1797109830.253466750] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-13] [INFO] [1797109830.253503769] [lifecycle_manager_navigation]: [34m[1mConfiguring map_server[0m[0m
+[map_server-6] [INFO] [1797109830.253728600] [map_server]: Configuring
+[map_server-6] [INFO] [1797109830.253778874] [map_io]: Loading yaml file: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/maps/competition.yaml
+[map_server-6] [INFO] [1797109830.253993165] [map_io]: resolution: 0.03
+[map_server-6] [INFO] [1797109830.253999026] [map_io]: origin[0]: -0.618
+[map_server-6] [INFO] [1797109830.254003374] [map_io]: origin[1]: -0.62
+[map_server-6] [INFO] [1797109830.254006500] [map_io]: origin[2]: 0
+[map_server-6] [INFO] [1797109830.254009796] [map_io]: free_thresh: 0.196
+[map_server-6] [INFO] [1797109830.254012862] [map_io]: occupied_thresh: 0.65
+[map_server-6] [INFO] [1797109830.254016789] [map_io]: mode: trinary
+[map_server-6] [INFO] [1797109830.254020576] [map_io]: negate: 0
+[map_server-6] [INFO] [1797109830.254216252] [map_io]: Loading image_file: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/maps/competition.pgm
+[map_server-6] [INFO] [1797109830.254852202] [map_io]: Read map /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/maps/competition.pgm: 202 X 136 map @ 0.03 m/cell
+[lifecycle_manager-13] [INFO] [1797109830.261414221] [lifecycle_manager_navigation]: [34m[1mConfiguring amcl[0m[0m
+[amcl-7] [INFO] [1797109830.261622230] [amcl]: Configuring
+[amcl-7] [INFO] [1797109830.261681561] [amcl]: initTransforms
+[amcl-7] [INFO] [1797109830.266765053] [amcl]: initPubSub
+[amcl-7] [INFO] [1797109830.272958853] [amcl]: Subscribed to map topic.
+[lifecycle_manager-13] [INFO] [1797109830.275341231] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-8] [INFO] [1797109830.275510828] [planner_server]: Configuring
+[planner_server-8] [INFO] [1797109830.275536436] [global_costmap.global_costmap]: Configuring
+[planner_server-8] [INFO] [1797109830.280755362] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-8] [INFO] [1797109830.284983443] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[gz-1] [1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.15.0[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mSetting seed value: [0m[1;32m412[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/project/ros2_ws/install/pushing_simulation/share/pushing_simulation/worlds/competition.sdf[0m[1;32m].[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/competition/create_multiple[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/competition/create_multiple/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/competition/remove[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/competition/remove/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/competition/set_pose[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/competition/set_pose/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/competition/set_pose_vector[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/competition/set_pose_vector/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/competition/light_config[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/competition/light_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/competition/set_physics[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/competition/set_physics/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/competition/set_spherical_coordinates[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/competition/set_spherical_coordinates/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/competition/enable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/competition/enable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/competition/disable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/competition/disable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/competition/visual_config[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/competition/visual_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/competition/wheel_slip[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/competition/wheel_slip/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/competition[0m[1;32m/control], [[0m[1;32m/world/competition[0m[1;32m/control/state] and [[0m[1;32m/world/competition[0m[1;32m/playback/control][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[planner_server-8] [INFO] [1797109830.286526640] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-8] [INFO] [1797109830.286546778] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-8] [INFO] [1797109830.286955944] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-8] [INFO] [1797109830.286966864] [global_costmap.global_costmap]: Using costmap filter "cube_keepout"
+[planner_server-8] [INFO] [1797109830.289166721] [global_costmap.global_costmap]: Initialized costmap filter "cube_keepout"
+[planner_server-8] [INFO] [1797109830.301652414] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-8] [INFO] [1797109830.301681248] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-8] [INFO] [1797109830.301931806] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-13] [INFO] [1797109830.308052910] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-9] [INFO] [1797109830.308242094] [controller_server]: Configuring controller interface
+[controller_server-9] [INFO] [1797109830.308258655] [controller_server]: getting progress checker plugins..
+[controller_server-9] [INFO] [1797109830.308355807] [controller_server]: getting goal checker plugins..
+[controller_server-9] [INFO] [1797109830.308402304] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-9] [INFO] [1797109830.308429855] [local_costmap.local_costmap]: Configuring
+[controller_server-9] [INFO] [1797109830.313155828] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-9] [INFO] [1797109830.316205826] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-9] [INFO] [1797109830.318513393] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-9] [INFO] [1797109830.318534883] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-9] [INFO] [1797109830.318811932] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-9] [INFO] [1797109830.318822371] [local_costmap.local_costmap]: Using costmap filter "cube_keepout"
+[controller_server-9] [INFO] [1797109830.321180604] [local_costmap.local_costmap]: Initialized costmap filter "cube_keepout"
+[controller_server-9] [INFO] [1797109830.335164681] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-9] [INFO] [1797109830.335367009] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-9] [INFO] [1797109830.335716183] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-9] [INFO] [1797109830.336173298] [controller_server]: Created goal checker : position_goal_checker of type nav2_controller::PositionGoalChecker
+[controller_server-9] [INFO] [1797109830.336276912] [controller_server]: Controller Server has goal_checker position_goal_checker  goal checkers available.
+[controller_server-9] [INFO] [1797109830.336822833] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-9] [INFO] [1797109830.339860187] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-13] [INFO] [1797109830.344902422] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-10] [INFO] [1797109830.345110882] [behavior_server]: Configuring
+[behavior_server-10] [INFO] [1797109830.348503229] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-10] [INFO] [1797109830.349304288] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-10] [INFO] [1797109830.349986355] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-10] [INFO] [1797109830.356149888] [behavior_server]: Configuring spin
+[behavior_server-10] [INFO] [1797109830.360050677] [behavior_server]: Configuring backup
+[behavior_server-10] [INFO] [1797109830.362681580] [behavior_server]: Configuring wait
+[lifecycle_manager-13] [INFO] [1797109830.365438448] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1797109830.365623004] [bt_navigator]: Configuring
+[bt_navigator-11] [INFO] [1797109830.370704021] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[lifecycle_manager-13] [INFO] [1797109830.423871236] [lifecycle_manager_navigation]: [34m[1mActivating map_server[0m[0m
+[map_server-6] [INFO] [1797109830.423976603] [map_server]: Activating
+[map_server-6] [INFO] [1797109830.424104322] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797109830.424236099] [amcl]: Received a 202 X 136 map @ 0.030 m/pix
+[planner_server-8] [INFO] [1797109830.424248782] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 136 at 0.030000 m/pix
+[create-5] [INFO] [1797109830.431619073] [spawn_pusher]: Entity creation successful.
+[lifecycle_manager-13] [INFO] [1797109830.527774907] [lifecycle_manager_navigation]: Server map_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797109830.527805956] [lifecycle_manager_navigation]: [34m[1mActivating amcl[0m[0m
+[amcl-7] [INFO] [1797109830.528020026] [amcl]: Activating
+[amcl-7] [INFO] [1797109830.528055142] [amcl]: initialPoseReceived
+[amcl-7] [INFO] [1797109830.528128509] [amcl]: Setting pose (0.000000): 0.000 0.000 0.000
+[amcl-7] [INFO] [1797109830.528350915] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [create-5]: process has finished cleanly [pid 115]
+[lifecycle_manager-13] [INFO] [1797109830.631100067] [lifecycle_manager_navigation]: Server amcl connected with bond.
+[lifecycle_manager-13] [INFO] [1797109830.631199553] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-8] [INFO] [1797109830.631476201] [planner_server]: Activating
+[planner_server-8] [INFO] [1797109830.631507870] [global_costmap.global_costmap]: Activating
+[planner_server-8] [INFO] [1797109830.631516716] [global_costmap.global_costmap]: Checking transform
+[planner_server-8] [INFO] [1797109830.631550309] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[parameter_bridge-3] [INFO] [1797109830.954639424] [simulation_bridge]: Creating GZ->ROS Bridge: [/world/competition/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797109830.955825764] [simulation_bridge]: Creating ROS->GZ Bridge: [/pushing/drive/cmd_vel (geometry_msgs/msg/Twist) -> /model/pusher/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797109830.958249089] [simulation_bridge]: Creating GZ->ROS Bridge: [/model/pusher/odometry (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797109830.960111143] [simulation_bridge]: Creating GZ->ROS Bridge: [/model/pusher/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797109830.962039571] [simulation_bridge]: Creating GZ->ROS Bridge: [/model/pusher/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797109830.963634736] [simulation_bridge]: Creating GZ->ROS Bridge: [/pusher/lidar (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797109830.964295032] [simulation_bridge]: Creating GZ->ROS Bridge: [/pusher/camera/image (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797109830.964860329] [simulation_bridge]: Creating GZ->ROS Bridge: [/pusher/camera/info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[planner_server-8] [INFO] [1797109831.131664909] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-8] [INFO] [1797109831.631607705] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[gz-1] [1;32m[Msg] [0m[1;32mWorld [[0m[1;32mcompetition[0m[1;32m] initialized with [[0m[1;32mcompetition_physics[0m[1;32m] physics profile.[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="pusher"]/link[@name="base_footprint"]/sensor[@name="camera"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="pusher"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Turquoise[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Orange[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Black[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Black[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Black[0m[1;33m[0m
+[planner_server-8] [INFO] [1797109832.131601947] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[gz-1] libEGL warning: pci id for fd 54: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 56: 10de:28a0, driver (null)
+[gz-1] pci id for fd 57: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 54: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 56: 10de:28a0, driver (null)
+[gz-1] pci id for fd 57: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 54: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] [1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[parameter_bridge-3] [INFO] [1797109832.598051088] [simulation_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[planner_server-8] [INFO] [1797109832.631600695] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797109832.663770240] [amcl]: createLaserObject
+[planner_server-8] [INFO] [1797109833.131697336] [global_costmap.global_costmap]: start
+[planner_server-8] [INFO] [1797109833.131746137] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/pushing/global_cube_filter" topic for filter info...
+[planner_server-8] [INFO] [1797109833.333059766] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-8] [INFO] [1797109833.334336866] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797109833.439432727] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797109833.439467261] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-9] [INFO] [1797109833.439705387] [controller_server]: Activating
+[controller_server-9] [INFO] [1797109833.439738469] [local_costmap.local_costmap]: Activating
+[controller_server-9] [INFO] [1797109833.439746854] [local_costmap.local_costmap]: Checking transform
+[controller_server-9] [INFO] [1797109833.439871427] [local_costmap.local_costmap]: start
+[controller_server-9] [INFO] [1797109833.440739812] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/pushing/local_cube_filter" topic for filter info...
+[controller_server-9] [INFO] [1797109833.541552218] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-9] [INFO] [1797109833.541597533] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797109833.645998804] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797109833.646028680] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-10] [INFO] [1797109833.646215920] [behavior_server]: Activating
+[behavior_server-10] [INFO] [1797109833.646240546] [behavior_server]: Activating spin
+[behavior_server-10] [INFO] [1797109833.646248050] [behavior_server]: Activating backup
+[behavior_server-10] [INFO] [1797109833.646253541] [behavior_server]: Activating wait
+[behavior_server-10] [INFO] [1797109833.646262337] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797109833.749277915] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797109833.749330323] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1797109833.749686700] [bt_navigator]: Activating
+[bt_navigator-11] [INFO] [1797109833.758423638] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797109833.861785024] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-13] [INFO] [1797109833.861818146] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-13] [INFO] [1797109833.861825379] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[planner_server-8] [INFO] [1797109834.075596888] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /pushing/global_cube_filter topic.
+[planner_server-8] [INFO] [1797109834.075639087] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/pushing/global_cube_mask" topic for filter mask...
+[planner_server-8] [INFO] [1797109834.087072341] [global_costmap.global_costmap]: KeepoutFilter: Received filter mask from /pushing/global_cube_mask topic.
+[controller_server-9] [WARN] [1797109834.606709871] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-8] [WARN] [1797109834.953734867] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [INFO] [1797109834.954373502] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /pushing/local_cube_filter topic.
+[controller_server-9] [INFO] [1797109834.954407485] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/pushing/local_cube_mask" topic for filter mask...
+[controller_server-9] [INFO] [1797109834.965395295] [local_costmap.local_costmap]: KeepoutFilter: Received filter mask from /pushing/local_cube_mask topic.
+[cube_mission-15] [INFO] [1797109834.976535450] [cube_mission]: {"phase":"READY","color":"","segment":0,"sim_time_s":2.3880000000000003,"wall_time_s":1797109834.9543314,"wall_monotonic_s":31433.473113675,"start_sim_s":null,"start_wall_monotonic_s":null,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797109837.545446264] [cube_mission]: {"phase":"START","color":"","segment":0,"sim_time_s":4.882000000000001,"wall_time_s":1797109837.5449295,"wall_monotonic_s":31436.063711579,"start_sim_s":4.882000000000001,"start_wall_monotonic_s":31436.063703193,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797109837.545911224] [cube_mission]: {"phase":"SEARCH","color":"","segment":0,"sim_time_s":4.882000000000001,"wall_time_s":1797109837.5454936,"wall_monotonic_s":31436.064275404,"start_sim_s":4.882000000000001,"start_wall_monotonic_s":31436.063703193,"recoveries":0,"completed":[]}
+[planner_server-8] [WARN] [1797109837.546849951] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797109837.547590216] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797109837.776365796] [cube_mission]: {"phase":"SEARCH","color":"","segment":0,"sim_time_s":5.114,"wall_time_s":1797109837.775826,"wall_monotonic_s":31436.294607737,"start_sim_s":4.882000000000001,"start_wall_monotonic_s":31436.063703193,"recoveries":0,"completed":[],"reason":"survey","goal_world":[-2.43,-0.34,0.0]}
+[bt_navigator-11] [INFO] [1797109837.777055326] [bt_navigator]: Begin navigating from current location (0.00, 0.00) to (-0.03, 1.06)
+[controller_server-9] [INFO] [1797109837.797891834] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [WARN] [1797109837.797946536] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-9] [INFO] [1797109838.848055928] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797109839.898065637] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797109840.898057341] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797109841.548051495] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-9] [INFO] [1797109841.548080389] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-11] [INFO] [1797109841.548241470] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-11] [INFO] [1797109841.548369520] [bt_navigator]: Goal canceled
+[cube_mission-15] [INFO] [1797109841.549569856] [cube_mission]: {"phase":"TIMEOUT","color":"","segment":0,"sim_time_s":8.884,"wall_time_s":1797109841.5489962,"wall_monotonic_s":31440.067778063,"start_sim_s":4.882000000000001,"start_wall_monotonic_s":31436.063703193,"recoveries":0,"completed":[],"cause":"Competition deadline reached"}
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[lifecycle_manager-13] [INFO] [1797109843.518348032] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-11] [INFO] [1797109843.518350176] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-11] [INFO] [1797109843.518399458] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-11] [INFO] [1797109843.518441818] [bt_navigator]: Deactivating
+[bt_navigator-11] [INFO] [1797109843.518457036] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[controller_server-9] [INFO] [1797109843.518356478] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-9] [INFO] [1797109843.518399719] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-9] [INFO] [1797109843.518441808] [controller_server]: Deactivating
+[controller_server-9] [INFO] [1797109843.518456736] [controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-9] [INFO] [1797109843.518474940] [local_costmap.local_costmap]: Deactivating
+[robot_state_publisher-2] [INFO] [1797109843.518371676] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-6] [INFO] [1797109843.518391373] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-6] [INFO] [1797109843.518466684] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-6] [INFO] [1797109843.518506399] [map_server]: Deactivating
+[map_server-6] [INFO] [1797109843.518518752] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797109843.518396443] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-7] [INFO] [1797109843.518525033] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-7] [INFO] [1797109843.518569527] [amcl]: Deactivating
+[amcl-7] [INFO] [1797109843.518586709] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[behavior_server-10] [INFO] [1797109843.518510326] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-10] [INFO] [1797109843.518572963] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-10] [INFO] [1797109843.518615974] [behavior_server]: Deactivating
+[behavior_server-10] [INFO] [1797109843.518640419] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [cube_mission-15]: sending signal 'SIGINT' to process[cube_mission-15]
+[INFO] [command_mux-14]: sending signal 'SIGINT' to process[command_mux-14]
+[INFO] [lifecycle_manager-13]: sending signal 'SIGINT' to process[lifecycle_manager-13]
+[INFO] [cube_vision-12]: sending signal 'SIGINT' to process[cube_vision-12]
+[INFO] [bt_navigator-11]: sending signal 'SIGINT' to process[bt_navigator-11]
+[INFO] [behavior_server-10]: sending signal 'SIGINT' to process[behavior_server-10]
+[INFO] [controller_server-9]: sending signal 'SIGINT' to process[controller_server-9]
+[INFO] [planner_server-8]: sending signal 'SIGINT' to process[planner_server-8]
+[INFO] [amcl-7]: sending signal 'SIGINT' to process[amcl-7]
+[INFO] [map_server-6]: sending signal 'SIGINT' to process[map_server-6]
+[INFO] [velocity_guard-4]: sending signal 'SIGINT' to process[velocity_guard-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1797109843.518597900] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-13] [INFO] [1797109843.518878805] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-13] [INFO] [1797109843.518929570] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[planner_server-8] [INFO] [1797109843.518937836] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-8] [INFO] [1797109843.518995904] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-8] [INFO] [1797109843.519040989] [planner_server]: Deactivating
+[planner_server-8] [INFO] [1797109843.519071446] [global_costmap.global_costmap]: Deactivating
+[controller_server-9] [INFO] [1797109843.524297865] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[cube_mission-15] Traceback (most recent call last):
+[cube_mission-15]   File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/cube_mission", line 626, in <module>
+[cube_mission-15]     main()
+[cube_mission-15]   File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/cube_mission", line 621, in main
+[cube_mission-15]     node.destroy_node()
+[cube_mission-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1958, in destroy_node
+[cube_mission-15]     self.destroy_subscription(self._subscriptions[0])
+[cube_mission-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1854, in destroy_subscription
+[cube_mission-15]     subscription.destroy()
+[cube_mission-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/subscription.py", line 101, in destroy
+[cube_mission-15]     self.handle.destroy_when_not_in_use()
+[cube_mission-15] KeyboardInterrupt
+[bt_navigator-11] [INFO] [1797109843.528710772] [bt_navigator]: Cleaning up
+[map_server-6] [INFO] [1797109843.528736029] [map_server]: Cleaning up
+[map_server-6] [INFO] [1797109843.528767959] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797109843.528817031] [amcl]: Cleaning up
+[behavior_server-10] [INFO] [1797109843.529847840] [behavior_server]: Cleaning up
+[cube_vision-12] Traceback (most recent call last):
+[cube_vision-12]   File "/project/ros2_ws/install/pushing_perception/lib/pushing_perception/cube_vision", line 153, in <module>
+[cube_vision-12]     main()
+[cube_vision-12]   File "/project/ros2_ws/install/pushing_perception/lib/pushing_perception/cube_vision", line 148, in main
+[cube_vision-12]     node.destroy_node()
+[cube_vision-12]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1968, in destroy_node
+[cube_vision-12]     self.__node.destroy_when_not_in_use()
+[cube_vision-12] KeyboardInterrupt
+[ERROR] [map_server-6]: process has died [pid 116, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_map_server/map_server --ros-args -r __node:=map_server --params-file /tmp/pushing-nav-zviioi_q.yaml --params-file /tmp/launch_params_4aogcqoq -r cmd_vel:=/pushing/nav_cmd'].
+[command_mux-14] Traceback (most recent call last):
+[command_mux-14]   File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux", line 62, in <module>
+[command_mux-14]     main()
+[command_mux-14]   File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux", line 57, in main
+[command_mux-14]     node.destroy_node()
+[command_mux-14]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1968, in destroy_node
+[command_mux-14]     self.__node.destroy_when_not_in_use()
+[ERROR] [robot_state_publisher-2]: process has died [pid 112, exit code -2, cmd '/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args --params-file /tmp/launch_params_p7ad3u7i --params-file /tmp/launch_params_qc1v3og1'].
+[behavior_server-10] [INFO] [1797109843.531208896] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[planner_server-8] [INFO] [1797109843.531895271] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-8] [INFO] [1797109843.531932971] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[command_mux-14] KeyboardInterrupt
+[behavior_server-10] [INFO] [1797109843.533760250] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-6] [INFO] [1797109843.534317843] [map_server]: Destroying
+[amcl-7] [INFO] [1797109843.534657920] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[controller_server-9] [INFO] [1797109843.534501136] [controller_server]: Cleaning up
+[controller_server-9] [INFO] [1797109843.534896907] [controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-9] [INFO] [1797109843.534967279] [local_costmap.local_costmap]: Cleaning up
+[amcl-7] [INFO] [1797109843.537614121] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-7] [INFO] [1797109843.539850656] [amcl]: Destroying
+[planner_server-8] [INFO] [1797109843.542101437] [planner_server]: Cleaning up
+[parameter_bridge-3] [INFO] [1797109843.542262389] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-10] [INFO] [1797109843.545744304] [behavior_server]: Destroying
+[ERROR] [velocity_guard-4]: process has died [pid 114, exit code -2, cmd '/project/ros2_ws/install/pushing_simulation/lib/pushing_simulation/velocity_guard --ros-args --params-file /tmp/launch_params_y9vkae6d'].
+[planner_server-8] [INFO] [1797109843.552609359] [global_costmap.global_costmap]: Cleaning up
+[bt_navigator-11] [INFO] [1797109843.554205355] [bt_navigator]: Completed Cleaning up
+[bt_navigator-11] [INFO] [1797109843.554296716] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[planner_server-8] [INFO] [1797109843.554904012] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-8] [INFO] [1797109843.555128502] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[bt_navigator-11] [INFO] [1797109843.555326853] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-9] [INFO] [1797109843.557431011] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[bt_navigator-11] [INFO] [1797109843.557420531] [bt_navigator]: Destroying
+[controller_server-9] [INFO] [1797109843.558262597] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-9] [INFO] [1797109843.559143745] [local_costmap.local_costmap]: Destroying
+[planner_server-8] [INFO] [1797109843.560872660] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-8] [INFO] [1797109843.561781080] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-8] [INFO] [1797109843.563126678] [global_costmap.global_costmap]: Destroying
+[controller_server-9] [INFO] [1797109843.563647232] [controller_server]: Destroying
+[planner_server-8] [INFO] [1797109843.567129788] [planner_server]: Destroying
+[ERROR] [command_mux-14]: process has died [pid 140, exit code -2, cmd '/project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux --ros-args --params-file /tmp/launch_params_z5xtwo_v'].
+[lifecycle_manager-13] [INFO] [1797109843.591462898] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-13] [INFO] [1797109843.592091905] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[ERROR] [cube_vision-12]: process has died [pid 122, exit code -2, cmd '/project/ros2_ws/install/pushing_perception/lib/pushing_perception/cube_vision --ros-args --params-file /tmp/launch_params_0juiuyq3'].
+[ERROR] [cube_mission-15]: process has died [pid 146, exit code -2, cmd '/project/ros2_ws/install/pushing_mission/lib/pushing_mission/cube_mission --ros-args --params-file /tmp/launch_params_lnlf2hca'].
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 113]
+[gz-1] [1;32m[Msg] [0m[1;32mDiffDrive subscribing to twist messages on [[0m[1;32m/model/pusher/cmd_vel[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing scene information on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mscene/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing graph information on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mscene/graph[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing full state on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mstate[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing full state (async) on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mstate_async[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing scene information on [[0m[1;32m/world/competition/scene/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing entity deletions on [[0m[1;32m/world/competition/scene/deletion[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing state changes on [[0m[1;32m/world/competition/state[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing pose messages on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mpose/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing dynamic pose messages on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mdynamic_pose/info[0m[1;32m][0m[1;32m[0m
+[INFO] [amcl-7]: process has finished cleanly [pid 117]
+[INFO] [behavior_server-10]: process has finished cleanly [pid 120]
+[INFO] [bt_navigator-11]: process has finished cleanly [pid 121]
+[INFO] [controller_server-9]: process has finished cleanly [pid 119]
+[INFO] [planner_server-8]: process has finished cleanly [pid 118]
+[INFO] [lifecycle_manager-13]: process has finished cleanly [pid 123]
+[INFO] [gz-1]: process has finished cleanly [pid 111]

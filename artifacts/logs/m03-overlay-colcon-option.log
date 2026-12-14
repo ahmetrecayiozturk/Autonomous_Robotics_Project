@@ -1,0 +1,41 @@
+Started UTC 2026-12-09T16:09:36+00:00
+Command scripts/project setup 
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 329B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/local/phase1-v1v2-base:a1f243a
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/local/phase1-v1v2-base:a1f243a@sha256:a1f243a45e300895b937ca493ec575c7e79e0076a86bb281dd0bd008452d0109
+#4 resolve docker.io/local/phase1-v1v2-base:a1f243a@sha256:a1f243a45e300895b937ca493ec575c7e79e0076a86bb281dd0bd008452d0109 done
+#4 DONE 0.0s
+
+#5 [2/2] RUN cp -a /root/.ros/rosdep /opt/pushing-rosdep && chmod -R a+rX /opt/pushing-rosdep
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:afc7f119c53612affbee44178605688776a4bb1f84135dd99e1530fa6a76a2be done
+#6 exporting config sha256:8297aa60e625117c448fb8b8dbb5f1c039b2faee75242f950955da209af1e248 done
+#6 exporting attestation manifest sha256:678dcdc3d3961a9e6305789769d09425726b7a877e59564fa767f259190a2288 done
+#6 exporting manifest list sha256:96dab55637ad4c3deafa5e57744ea7c6d1ec7f766dc86819b59cb32f028696ae done
+#6 naming to docker.io/library/istun-object-pushing:jazzy done
+#6 unpacking to docker.io/library/istun-object-pushing:jazzy done
+#6 DONE 0.0s
+All system dependencies have been satisfied
+Fetched SLAM Toolbox source f84dad92a6579aeff4fe0c2590bbc74d3348e5af
+Building project SLAM Toolbox overlay f84dad92a6579aeff4fe0c2590bbc74d3348e5af
+All system dependencies have been satisfied
+usage: colcon [-h] [--log-base LOG_BASE] [--log-level LOG_LEVEL]
+              {build,extension-points,extensions,graph,info,list,metadata,mixin,test,test-result,version-check}
+              ...
+colcon: error: unrecognized arguments: --allow-overriding slam_toolbox
+Finished UTC 2026-12-09T16:09:40+00:00
+Exit 2

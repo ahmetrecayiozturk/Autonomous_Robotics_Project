@@ -1,0 +1,32 @@
+{
+  "width_cells": 202,
+  "height_cells": 136,
+  "meters_per_cell": 0.03,
+  "map_origin": [
+    -0.618,
+    -0.624,
+    0
+  ],
+  "wall_coverage": {
+    "west": 1.0,
+    "east": 1.0,
+    "south": 1.0,
+    "north": 1.0,
+    "a_south": 1.0,
+    "a_north": 1.0,
+    "b_south": 1.0,
+    "b_north": 1.0
+  },
+  "wall_tolerance_m": 0.12,
+  "free_interior_fraction": 1.0,
+  "free_interior_samples": 8004,
+  "gap_free_fractions": [
+    1.0,
+    1.0
+  ],
+  "cube_area_free_fractions": {
+    "red": 1.0,
+    "green": 1.0,
+    "blue": 1.0
+  }
+}

@@ -1,0 +1,140 @@
+Started UTC 2026-12-13T13:11:13+00:00
+Command scripts/project trial m12-1-official-gui-20261213-161100 
+waiting for service to become available...
+requester: making request: std_srvs.srv.Trigger_Request()
+
+response:
+std_srvs.srv.Trigger_Response(success=True, message='READY')
+
+Official spawn and all cube positions verified before start.
+Independent delivery green: 108.23 sim s
+Independent delivery red: 289.06 sim s
+Independent delivery blue: 431.15 sim s
+{
+  "status": "PASS",
+  "terminal": "COMPLETE",
+  "failure": null,
+  "expected": [
+    "blue",
+    "green",
+    "red"
+  ],
+  "delivered": {
+    "green": {
+      "sim_time_s": 108.226,
+      "wall_time_s": 109.19174204299998
+    },
+    "red": {
+      "sim_time_s": 289.06,
+      "wall_time_s": 290.6984995009989
+    },
+    "blue": {
+      "sim_time_s": 431.15000000000003,
+      "wall_time_s": 433.2642028670016
+    }
+  },
+  "final_poses": {
+    "green": {
+      "center_m": [
+        2.348700750677904,
+        -0.10281028141768284,
+        0.0899999608001043
+      ],
+      "orientation_xyzw": [
+        -8.670787772590932e-08,
+        1.004840902419266e-09,
+        -0.01672378251889388,
+        0.9998601477698035
+      ],
+      "fully_inside": true
+    },
+    "red": {
+      "center_m": [
+        2.3213243377434276,
+        1.2149915409932386,
+        0.08999996080002512
+      ],
+      "orientation_xyzw": [
+        8.653471589218544e-10,
+        8.66466525549206e-08,
+        -0.014265553490453761,
+        0.9998982418144375
+      ],
+      "fully_inside": true
+    },
+    "blue": {
+      "center_m": [
+        2.30658942327391,
+        -1.1899950097053464,
+        0.08999996080330742
+      ],
+      "orientation_xyzw": [
+        5.619488945297851e-09,
+        8.647186659199196e-08,
+        -0.08474209786445305,
+        0.9964029189286451
+      ],
+      "fully_inside": true
+    }
+  },
+  "recoveries": 1,
+  "last_delivery_sim_s": 431.15000000000003,
+  "last_delivery_wall_s": 433.2642028670016,
+  "mission_duration_sim_s": 431.54600000000005,
+  "mission_duration_wall_s": 433.66298544000165,
+  "peak_linear_m_s": 0.4199999999752569,
+  "peak_angular_rad_s": 1.0499999996606375,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1638178938488153e-07,
+  "peak_guard_linear_m_s": 0.42,
+  "peak_guard_angular_rad_s": 1.05,
+  "minimum_robot_wall_clearance_m": 0.03460431098937988,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": [
+    {
+      "color": "green",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.29194201091083927,
+      "inside_opening": true,
+      "sim_time_s": 55.391999999999996
+    },
+    {
+      "color": "green",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.29516929423076166,
+      "inside_opening": true,
+      "sim_time_s": 73.404
+    },
+    {
+      "color": "red",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.3007032108816027,
+      "inside_opening": true,
+      "sim_time_s": 195.27599999999998
+    },
+    {
+      "color": "red",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.30362097019085194,
+      "inside_opening": true,
+      "sim_time_s": 214.88799999999998
+    },
+    {
+      "color": "blue",
+      "wall_x_m": -0.35,
+      "cube_y_m": -0.2733174189803071,
+      "inside_opening": true,
+      "sim_time_s": 356.016
+    },
+    {
+      "color": "blue",
+      "wall_x_m": 0.9,
+      "cube_y_m": -0.2718270944886042,
+      "inside_opening": true,
+      "sim_time_s": 375.202
+    }
+  ]
+}
+scripts/project: line 168: unexpected EOF while looking for matching `''
+Finished UTC 2026-12-13T13:18:34+00:00
+Exit 2

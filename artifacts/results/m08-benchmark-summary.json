@@ -1,0 +1,98 @@
+{
+  "runs": 19,
+  "passed": 13,
+  "success_fraction": 0.6842105263157895,
+  "average_sim_s_success": 440.77692307692314,
+  "average_wall_s_success": 441.6353122987696,
+  "worst_wall_s_success": 455.3277291730001,
+  "controller_revisions": [
+    {
+      "mission_sha256": "851c3413ba58faf6963ba0bded0d078fdccad403856fbd6740d598cf7a04d7d0",
+      "arena_planner_sha256": "f43f711e59c56aa3235903a635d170930235068cf58be26ebf36066f82752313",
+      "vision_sha256": "f4020c350086f9417880898c2d97626a529bf9114931143f976c94d8410be72c",
+      "runs": 1,
+      "passed": 0,
+      "success_fraction": 0.0,
+      "average_sim_s_success": null,
+      "average_wall_s_success": null,
+      "worst_wall_s_success": null
+    },
+    {
+      "mission_sha256": "851c3413ba58faf6963ba0bded0d078fdccad403856fbd6740d598cf7a04d7d0",
+      "arena_planner_sha256": "4570eb1f883268fb38986be02eb7d0c4f94a70e82ef2cb61e38f76955286ceb9",
+      "vision_sha256": "f4020c350086f9417880898c2d97626a529bf9114931143f976c94d8410be72c",
+      "runs": 1,
+      "passed": 0,
+      "success_fraction": 0.0,
+      "average_sim_s_success": null,
+      "average_wall_s_success": null,
+      "worst_wall_s_success": null
+    },
+    {
+      "mission_sha256": "73c73b3c51dba561f41eb0b63379a32370079374a8d0cd03b1e68b2ab5f05769",
+      "arena_planner_sha256": "4570eb1f883268fb38986be02eb7d0c4f94a70e82ef2cb61e38f76955286ceb9",
+      "vision_sha256": "f4020c350086f9417880898c2d97626a529bf9114931143f976c94d8410be72c",
+      "runs": 1,
+      "passed": 0,
+      "success_fraction": 0.0,
+      "average_sim_s_success": null,
+      "average_wall_s_success": null,
+      "worst_wall_s_success": null
+    },
+    {
+      "mission_sha256": "02d884ef3694e2b2d2553c7d85b64daa599ae44928df72c7ede7f3804d5def16",
+      "arena_planner_sha256": "d1a0e93c8899b9e9209c1f0c87c93c51d663eac10065a9b63820dd5851b2a539",
+      "vision_sha256": "f4020c350086f9417880898c2d97626a529bf9114931143f976c94d8410be72c",
+      "runs": 5,
+      "passed": 4,
+      "success_fraction": 0.8,
+      "average_sim_s_success": 439.92100000000005,
+      "average_wall_s_success": 440.2961612345,
+      "worst_wall_s_success": 455.3277291730001
+    },
+    {
+      "mission_sha256": "f8237a8ab83ee4ff6f5e6d349a8ff35853df4f872663fb6b46c392fbb54717df",
+      "arena_planner_sha256": "d1a0e93c8899b9e9209c1f0c87c93c51d663eac10065a9b63820dd5851b2a539",
+      "vision_sha256": "f4020c350086f9417880898c2d97626a529bf9114931143f976c94d8410be72c",
+      "runs": 2,
+      "passed": 1,
+      "success_fraction": 0.5,
+      "average_sim_s_success": 445.47400000000005,
+      "average_wall_s_success": 445.6116971150004,
+      "worst_wall_s_success": 445.6116971150004
+    },
+    {
+      "mission_sha256": "e5044a8e04ccdac30d17ddf5d2a886688e18e71a2bd362bde19142382bcc7adc",
+      "arena_planner_sha256": "d1a0e93c8899b9e9209c1f0c87c93c51d663eac10065a9b63820dd5851b2a539",
+      "vision_sha256": "f4020c350086f9417880898c2d97626a529bf9114931143f976c94d8410be72c",
+      "runs": 1,
+      "passed": 1,
+      "success_fraction": 1.0,
+      "average_sim_s_success": 427.026,
+      "average_wall_s_success": 429.27082208700085,
+      "worst_wall_s_success": 429.27082208700085
+    },
+    {
+      "mission_sha256": "e5044a8e04ccdac30d17ddf5d2a886688e18e71a2bd362bde19142382bcc7adc",
+      "arena_planner_sha256": "d1a0e93c8899b9e9209c1f0c87c93c51d663eac10065a9b63820dd5851b2a539",
+      "vision_sha256": "01470223a281df36ed5402d8b50c5d50e75b3e4f4c2309c968d57df4a70a6c2b",
+      "runs": 3,
+      "passed": 2,
+      "success_fraction": 0.6666666666666666,
+      "average_sim_s_success": 444.461,
+      "average_wall_s_success": 445.62100439450114,
+      "worst_wall_s_success": 445.97125527400203
+    },
+    {
+      "mission_sha256": "5d4d703866dd7b0caeb1cde6c4f4d4414787ff1fc522b9c365f577103a546fbc",
+      "arena_planner_sha256": "e753b3a66a13d9f84723c24ac7c4ee8bfb8cad1f9a8d0f161a352ec259986596",
+      "vision_sha256": "01470223a281df36ed5402d8b50c5d50e75b3e4f4c2309c968d57df4a70a6c2b",
+      "runs": 5,
+      "passed": 5,
+      "success_fraction": 1.0,
+      "average_sim_s_success": 441.7988,
+      "average_wall_s_success": 442.78997739100015,
+      "worst_wall_s_success": 454.82826761600154
+    }
+  ]
+}

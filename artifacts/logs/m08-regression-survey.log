@@ -1,0 +1,23 @@
+Started UTC 2026-12-12T21:06:04+00:00
+Command scripts/project explore --trajectory artifacts/results/m08-regression-survey.csv 
+Waypoint 01/18 reached at (-2.400, 1.338) m
+Waypoint 02/18 reached at (-2.400, 0.394) m
+Waypoint 03/18 reached at (-0.944, 0.332) m
+Waypoint 04/18 reached at (-0.887, 0.104) m
+Waypoint 05/18 reached at (0.216, 0.042) m
+Waypoint 06/18 reached at (0.278, 1.325) m
+Waypoint 07/18 reached at (0.280, -0.337) m
+Waypoint 08/18 reached at (2.355, -0.399) m
+Waypoint 09/18 reached at (2.418, -1.337) m
+Waypoint 10/18 reached at (2.420, 1.326) m
+Waypoint 11/18 reached at (1.513, 1.388) m
+Waypoint 12/18 reached at (1.451, -0.338) m
+Waypoint 13/18 reached at (0.343, -0.399) m
+Waypoint 14/18 reached at (0.283, -0.021) m
+Waypoint 15/18 reached at (-0.815, 0.039) m
+Waypoint 16/18 reached at (-0.873, 0.267) m
+Waypoint 17/18 reached at (-2.335, 0.328) m
+Waypoint 18/18 reached at (-2.399, -1.335) m
+Survey finished and the live occupancy grid has updated.
+Finished UTC 2026-12-12T21:08:00+00:00
+Exit 0

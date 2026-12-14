@@ -1,0 +1,18 @@
+Started UTC 2026-12-09T16:42:55+00:00
+Command env PYTHONUNBUFFERED=1 python3 tests/perception_runtime.py 
+official_start: expected ['blue'], observed ['blue'], samples 1
+between_blue_and_green: expected ['blue', 'green'], observed ['blue', 'green'], samples 14
+green_front: expected ['green'], observed ['green'], samples 8
+red_oblique: expected ['red'], observed ['red'], samples 6
+red_front: expected ['red'], observed ['red'], samples 8
+red_near: expected ['red'], observed ['red'], samples 6
+retreat_north: expected [], observed ['blue', 'green'], samples 8
+west_staging: expected ['green'], observed ['green'], samples 7
+green_floor_mark: expected [], observed [], samples 0
+red_floor_mark: expected [], observed [], samples 0
+blue_floor_mark: expected [], observed [], samples 0
+red: {'count': 20, 'median_map_error_m': 0.029543039864823283, 'p95_map_error_m': 0.030766617609709446, 'max_map_error_m': 0.030772290252493555, 'median_base_error_m': 0.004845333595265121, 'range_m': [0.5812886982471838, 1.0735893609735858]}
+green: {'count': 26, 'median_map_error_m': 0.037233165315978395, 'p95_map_error_m': 0.042146187390501605, 'max_map_error_m': 0.04214696619951469, 'median_base_error_m': 0.00961948590261664, 'range_m': [0.8924898282817423, 1.4296436741936742]}
+blue: {'count': 12, 'median_map_error_m': 0.04470938204258176, 'p95_map_error_m': 0.08550893020443957, 'max_map_error_m': 0.090289577915765, 'median_base_error_m': 0.03837834371042472, 'range_m': [0.8246211251235418, 2.509555567376364]}
+Finished UTC 2026-12-09T16:44:22+00:00
+Exit 0

@@ -1,0 +1,181 @@
+<?xml version="1.0"?>
+<robot name="pusher" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:property name="wheel_radius" value="0.05"/>
+  <xacro:property name="wheel_separation" value="0.30"/>
+  <material name="teal"><color rgba="0.06 0.48 0.52 1"/></material>
+  <material name="tire"><color rgba="0.07 0.08 0.10 1"/></material>
+  <material name="bumper"><color rgba="0.93 0.57 0.10 1"/></material>
+  <material name="sensor"><color rgba="0.12 0.16 0.22 1"/></material>
+
+  <xacro:macro name="box_inertia" params="mass length width height xyz">
+    <inertial>
+      <origin xyz="${xyz}"/>
+      <mass value="${mass}"/>
+      <inertia ixx="${mass * (width**2 + height**2) / 12}" ixy="0" ixz="0"
+               iyy="${mass * (length**2 + height**2) / 12}" iyz="0"
+               izz="${mass * (length**2 + width**2) / 12}"/>
+    </inertial>
+  </xacro:macro>
+
+  <link name="base_footprint"/>
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/><child link="base_link"/>
+    <origin xyz="0 0 0.05"/>
+  </joint>
+  <link name="base_link">
+    <xacro:box_inertia mass="3.2" length="0.40" width="0.30" height="0.20" xyz="-0.043 0 0.060"/>
+    <visual>
+      <origin xyz="0 0 0.091"/>
+      <geometry><box size="0.40 0.30 0.20"/></geometry>
+      <material name="teal"/>
+    </visual>
+    <collision name="chassis_collision">
+      <origin xyz="0 0 0.091"/>
+      <geometry><box size="0.40 0.30 0.20"/></geometry>
+    </collision>
+  </link>
+  <gazebo reference="base_link"><material>Gazebo/Turquoise</material></gazebo>
+
+  <xacro:macro name="wheel" params="name parent xyz radius width mass friction">
+    <link name="${name}_link">
+      <inertial>
+        <mass value="${mass}"/>
+        <inertia ixx="${mass * (3 * radius**2 + width**2) / 12}" ixy="0" ixz="0"
+                 iyy="${mass * radius**2 / 2}" iyz="0"
+                 izz="${mass * (3 * radius**2 + width**2) / 12}"/>
+      </inertial>
+      <visual>
+        <origin rpy="${pi/2} 0 0"/>
+        <geometry><cylinder radius="${radius}" length="${width}"/></geometry>
+        <material name="tire"/>
+      </visual>
+      <collision name="${name}_contact">
+        <origin rpy="${pi/2} 0 0"/>
+        <geometry><cylinder radius="${radius}" length="${width}"/></geometry>
+      </collision>
+    </link>
+    <joint name="${name}_joint" type="continuous">
+      <parent link="${parent}"/><child link="${name}_link"/>
+      <origin xyz="${xyz}"/><axis xyz="0 1 0"/>
+      <dynamics damping="0.004" friction="0"/>
+    </joint>
+    <gazebo reference="${name}_link"><mu1>${friction}</mu1><mu2>${friction}</mu2><material>Gazebo/Black</material></gazebo>
+  </xacro:macro>
+  <xacro:wheel name="left_wheel" parent="base_link" xyz="0 ${wheel_separation/2} 0"
+               radius="${wheel_radius}" width="0.032" mass="0.17" friction="1.15"/>
+  <xacro:wheel name="right_wheel" parent="base_link" xyz="0 ${-wheel_separation/2} 0"
+               radius="${wheel_radius}" width="0.032" mass="0.17" friction="1.15"/>
+
+  <joint name="caster_swivel_joint" type="continuous">
+    <parent link="base_link"/><child link="caster_fork"/>
+    <origin xyz="-0.151 0 0.005"/><axis xyz="0 0 1"/>
+    <dynamics damping="0.003" friction="0"/>
+  </joint>
+  <link name="caster_fork">
+    <xacro:box_inertia mass="0.065" length="0.035" width="0.032" height="0.028" xyz="-0.010 0 -0.012"/>
+    <visual>
+      <origin xyz="-0.010 0 -0.012"/>
+      <geometry><box size="0.035 0.032 0.028"/></geometry>
+      <material name="sensor"/>
+    </visual>
+  </link>
+  <xacro:wheel name="caster_wheel" parent="caster_fork" xyz="-0.022 0 -0.030"
+               radius="0.025" width="0.020" mass="0.055" friction="0.32"/>
+
+  <joint name="pusher_joint" type="fixed">
+    <parent link="base_link"/><child link="pusher_link"/>
+    <origin xyz="0.235 0 0.040"/>
+  </joint>
+  <link name="pusher_link">
+    <xacro:box_inertia mass="0.16" length="0.070" width="0.24" height="0.075" xyz="0 0 0"/>
+    <visual>
+      <geometry><box size="0.070 0.24 0.075"/></geometry>
+      <material name="bumper"/>
+    </visual>
+    <collision name="pusher_contact">
+      <geometry><box size="0.070 0.24 0.075"/></geometry>
+    </collision>
+  </link>
+  <gazebo reference="pusher_link"><material>Gazebo/Orange</material><mu1>0.30</mu1><mu2>0.30</mu2></gazebo>
+
+  <joint name="lidar_joint" type="fixed">
+    <parent link="base_link"/><child link="lidar_link"/>
+    <origin xyz="0.025 0 0.200"/>
+  </joint>
+  <link name="lidar_link">
+    <visual>
+      <origin xyz="0 0 -0.012"/>
+      <geometry><cylinder radius="0.036" length="0.020"/></geometry>
+      <material name="sensor"/>
+    </visual>
+  </link>
+  <gazebo reference="lidar_link">
+    <sensor name="lidar" type="gpu_lidar">
+      <always_on>true</always_on>
+      <update_rate>12</update_rate>
+      <topic>/pusher/lidar</topic>
+      <gz_frame_id>lidar_link</gz_frame_id>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>720</samples><resolution>1</resolution>
+            <min_angle>-${pi}</min_angle><max_angle>${pi}</max_angle>
+          </horizontal>
+        </scan>
+        <range><min>0.10</min><max>9.0</max><resolution>0.005</resolution></range>
+        <noise><type>gaussian</type><mean>0</mean><stddev>0.002</stddev></noise>
+      </lidar>
+    </sensor>
+  </gazebo>
+
+  <joint name="camera_joint" type="fixed">
+    <parent link="base_link"/><child link="camera_link"/>
+    <origin xyz="0.215 0 0.158" rpy="0 0.14 0"/>
+  </joint>
+  <link name="camera_link">
+    <visual>
+      <origin xyz="-0.011 0 0"/>
+      <geometry><box size="0.020 0.056 0.034"/></geometry>
+      <material name="sensor"/>
+    </visual>
+  </link>
+  <joint name="camera_optical_joint" type="fixed">
+    <parent link="camera_link"/><child link="camera_optical_frame"/>
+    <origin rpy="-${pi/2} 0 -${pi/2}"/>
+  </joint>
+  <link name="camera_optical_frame"/>
+  <gazebo reference="camera_link">
+    <sensor name="camera" type="camera">
+      <always_on>true</always_on>
+      <update_rate>15</update_rate>
+      <topic>/pusher/camera/image</topic>
+      <gz_frame_id>camera_optical_frame</gz_frame_id>
+      <camera>
+        <horizontal_fov>1.32</horizontal_fov>
+        <image><width>640</width><height>480</height><format>R8G8B8</format></image>
+        <clip><near>0.04</near><far>8.0</far></clip>
+        <camera_info_topic>/pusher/camera/info</camera_info_topic>
+      </camera>
+    </sensor>
+  </gazebo>
+
+  <gazebo>
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+      <left_joint>left_wheel_joint</left_joint><right_joint>right_wheel_joint</right_joint>
+      <wheel_separation>${wheel_separation}</wheel_separation><wheel_radius>${wheel_radius}</wheel_radius>
+      <topic>/model/pusher/cmd_vel</topic>
+      <odom_topic>/model/pusher/odometry</odom_topic><tf_topic>/model/pusher/tf</tf_topic>
+      <frame_id>odom</frame_id><child_frame_id>base_footprint</child_frame_id>
+      <odom_publish_frequency>50</odom_publish_frequency>
+      <min_linear_velocity>-0.8</min_linear_velocity><max_linear_velocity>0.8</max_linear_velocity>
+      <min_angular_velocity>-1.5</min_angular_velocity><max_angular_velocity>1.5</max_angular_velocity>
+      <min_linear_acceleration>-1.2</min_linear_acceleration><max_linear_acceleration>1.2</max_linear_acceleration>
+      <min_angular_acceleration>-3.0</min_angular_acceleration><max_angular_acceleration>3.0</max_angular_acceleration>
+    </plugin>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+      <topic>/model/pusher/joint_states</topic>
+      <joint_name>left_wheel_joint</joint_name><joint_name>right_wheel_joint</joint_name>
+      <joint_name>caster_swivel_joint</joint_name><joint_name>caster_wheel_joint</joint_name>
+    </plugin>
+  </gazebo>
+</robot>

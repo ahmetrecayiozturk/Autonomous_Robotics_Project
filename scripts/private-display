@@ -1,0 +1,77 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$(realpath "$0")")/.."
+directory="$PWD/.runtime/recording"
+display=:74
+xvfb="$directory/xserver/usr/bin/Xvfb"
+record_pid="$directory/xvfb.pid"
+auth="$directory/xauth"
+owns_display() {
+    [[ -s $record_pid ]] && [[ $(readlink "/proc/$(cat "$record_pid")/exe" 2>/dev/null) == "$xvfb" ]]
+}
+case ${1:-start} in
+    start)
+        mkdir -p "$directory"
+        if ! owns_display; then
+            if [[ -S /tmp/.X11-unix/X74 ]]; then
+                old_pid=$(cat "$record_pid" 2>/dev/null || true)
+                lock_pid=$(tr -d '[:space:]' </tmp/.X74-lock 2>/dev/null || true)
+                if [[ $old_pid =~ ^[1-9][0-9]*$ && $old_pid == "$lock_pid" && ! -d /proc/$old_pid \
+                      && -O /tmp/.X74-lock && -O /tmp/.X11-unix/X74 ]]; then
+                    rm /tmp/.X74-lock /tmp/.X11-unix/X74
+                else
+                    echo 'X display :74 belongs to another process.' >&2
+                    exit 1
+                fi
+            fi
+            if [[ ! -x $xvfb ]]; then
+                if command -v Xvfb >/dev/null; then
+                    mkdir -p "$(dirname "$xvfb")"
+                    cp "$(command -v Xvfb)" "$xvfb"
+                else
+                    (cd "$directory" && apt-get download xvfb
+                     dpkg-deb -x "$(find . -maxdepth 1 -name 'xvfb_*.deb' -print -quit)" xserver)
+                fi
+            fi
+            if [[ ! -s $auth ]]; then
+                : >"$auth"
+                chmod 600 "$auth"
+                xauth -f "$auth" add "$display" MIT-MAGIC-COOKIE-1 "$(mcookie)"
+                wildcard="$directory/xauth-wildcard"
+                : >"$wildcard"
+                xauth -f "$auth" nlist "$display" | sed 's/^..../ffff/' | xauth -f "$wildcard" nmerge -
+                cat "$wildcard" >>"$auth"
+            fi
+            unit=istun-pushing-xvfb
+            systemd-run --user --collect --unit="$unit" \
+                --property="StandardOutput=append:$directory/xvfb.log" \
+                --property="StandardError=append:$directory/xvfb.log" \
+                "$xvfb" "$display" -screen 0 1920x1080x24 -nolisten tcp -auth "$auth"
+            deadline=$((SECONDS + 6))
+            while [[ $SECONDS -lt $deadline ]]; do
+                pid=$(systemctl --user show "$unit" -p MainPID --value)
+                if [[ $pid =~ ^[1-9][0-9]*$ ]]; then
+                    printf '%s\n' "$pid" >"$record_pid"
+                    break
+                fi
+                sleep .1
+            done
+        fi
+        deadline=$((SECONDS + 8))
+        until DISPLAY="$display" XAUTHORITY="$auth" xwininfo -root >/dev/null 2>&1; do
+            [[ $SECONDS -lt $deadline ]] || { cat "$directory/xvfb.log" >&2; exit 1; }
+            sleep .1
+        done
+        printf 'DISPLAY=%q XAUTHORITY=%q\n' "$display" "$auth"
+        ;;
+    exec)
+        shift
+        owns_display || { echo 'Start the project private display first.' >&2; exit 1; }
+        DISPLAY="$display" XAUTHORITY="$auth" exec "$@"
+        ;;
+    stop)
+        if owns_display; then kill -TERM "$(cat "$record_pid")"; fi
+        rm -f "$record_pid"
+        ;;
+    *) echo 'Usage: scripts/private-display {start|exec COMMAND|stop}' >&2; exit 2 ;;
+esac

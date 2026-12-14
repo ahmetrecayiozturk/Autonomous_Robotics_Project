@@ -1,0 +1,7 @@
+Started UTC 2026-12-12T13:16:26+00:00
+Command python3 - 
+green: 27 post-retreat observations, median 0.0108 m, p95 0.0240 m at [0.5025885151867913, 0.5787259678304879] m
+red: 37 post-retreat observations, median 0.0180 m, p95 0.0389 m at [0.49364385591674237, 0.5426273495286952] m
+blue: 33 post-retreat observations, median 0.0202 m, p95 0.0285 m at [0.5066658809023509, 0.5923836438996463] m
+Finished UTC 2026-12-12T13:16:26+00:00
+Exit 0

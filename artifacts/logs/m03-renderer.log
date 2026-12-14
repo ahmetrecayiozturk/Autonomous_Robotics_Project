@@ -1,0 +1,7 @@
+Started UTC 2026-12-09T16:07:23+00:00
+Command scripts/project exec bash -c grep\ -E\ \"GL_VENDOR\ =\|GL_RENDERER\ =\|GL_VERSION\ =\"\ \"\$HOME/.gz/rendering/ogre2.log\" 
+16:05:25: GL_VERSION = 4.5.0 NVIDIA 580.196.07
+16:05:25: GL_VENDOR = NVIDIA Corporation
+16:05:25: GL_RENDERER = NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+Finished UTC 2026-12-09T16:07:23+00:00
+Exit 0

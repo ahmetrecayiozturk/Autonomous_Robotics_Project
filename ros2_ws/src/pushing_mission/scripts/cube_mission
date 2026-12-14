@@ -1,0 +1,655 @@
+#!/usr/bin/env python3
+"""Run Nav2 approaches and bounded camera-guided physical push increments."""
+
+from dataclasses import dataclass
+import json
+import math
+import time
+
+from action_msgs.msg import GoalStatus
+from geometry_msgs.msg import Twist
+from lifecycle_msgs.srv import GetState
+from nav2_msgs.action import NavigateToPose
+from nav2_msgs.msg import CostmapFilterInfo
+from nav_msgs.msg import OccupancyGrid, Odometry
+import numpy as np
+import rclpy
+from rclpy.action import ActionClient
+from rclpy.node import Node
+from rclpy.qos import DurabilityPolicy, QoSProfile, qos_profile_sensor_data
+from rclpy.time import Time
+from sensor_msgs.msg import Image, LaserScan
+from std_msgs.msg import String
+from std_srvs.srv import Trigger
+from tf2_ros import Buffer, TransformException, TransformListener
+from visualization_msgs.msg import Marker
+
+from pushing_mission_core.arena import (
+    MAP_OFFSET, TARGETS, approach_staging, bearing, course_route, pre_push, robot_clear, unit, wrap,
+)
+from pushing_perception.msg import CubeObservation
+
+OBSERVATION_AGE = .65
+
+
+@dataclass
+class Observation:
+    center: np.ndarray
+    relative: np.ndarray
+    stamp: float
+    yaw: float
+
+
+class ManeuverFailure(RuntimeError):
+    pass
+
+
+class MissionTimeout(ManeuverFailure):
+    pass
+
+
+class DirectMotionUnavailable(ManeuverFailure):
+    """Direct motion lost fresh data. Stop before handing control back to Nav2."""
+
+
+class NavigationUncertain(ManeuverFailure):
+    """Nav2 may still own a goal. Do not retry or switch to direct motion."""
+
+
+def yaw_of(q):
+    return math.atan2(2 * (q.w * q.z + q.x * q.y), 1 - 2 * (q.y * q.y + q.z * q.z))
+
+
+class CubeMission(Node):
+    def __init__(self):
+        super().__init__('cube_mission')
+        self.approach_tree = self.declare_parameter('approach_tree', '').value
+        self.order = self.declare_parameter('order', 'green,red,blue').value.split(',')
+        if not self.order or len(set(self.order)) != len(self.order) or not set(self.order) <= TARGETS.keys():
+            raise ValueError(f'Invalid cube order {self.order}')
+        self.full_course = len(self.order) == len(TARGETS)
+        self.limit = self.declare_parameter('time_limit', 480.).value
+        if not 0 < self.limit <= 480:
+            raise ValueError('time_limit must be in (0, 480]')
+        self.tf = Buffer()
+        self.listener = TransformListener(self.tf, self)
+        self.navigator = ActionClient(self, NavigateToPose, '/navigate_to_pose')
+        self.lifecycle = self.create_client(GetState, '/bt_navigator/get_state')
+        self.pending_goal = None
+        self.owner = 'stop'
+        self.phase = 'WAITING'
+        self.active_color = ''
+        self.segment = 0
+        self.recoveries = 0
+        self.completed = []
+        self.start_requested = False
+        self.start_sim = None
+        self.start_wall = None
+        self.observations = {}
+        self.cubes = {}
+        self.survey_complete = False
+        self.last_camera = None
+        self.last_lidar = None
+        self.last_odom = None
+        self.mask_spec = None
+        self.status = self.create_publisher(String, '/pushing/mission_status', QoSProfile(
+            depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL))
+        self.events = self.create_publisher(String, '/pushing/mission_events', 40)
+        self.mode = self.create_publisher(String, '/pushing/drive_owner', 10)
+        self.drive = self.create_publisher(Twist, '/pushing/push_cmd', 10)
+        self.marker = self.create_publisher(Marker, '/pushing/pre_push_marker', 10)
+        mask_qos = QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL)
+        self.filter_info = {}
+        self.filter_mask = {}
+        for costmap in ('global', 'local'):
+            self.filter_info[costmap] = self.create_publisher(
+                CostmapFilterInfo, f'/pushing/{costmap}_cube_filter', mask_qos)
+            self.filter_mask[costmap] = self.create_publisher(
+                OccupancyGrid, f'/pushing/{costmap}_cube_mask', mask_qos)
+        self.create_subscription(CubeObservation, '/pushing/cube_observation', self.observe, 20)
+        self.create_subscription(OccupancyGrid, '/map', self.map_message, mask_qos)
+        for topic, kind, name in (('/camera/image_raw', Image, 'last_camera'),
+                                  ('/scan', LaserScan, 'last_lidar'),
+                                  ('/odom', Odometry, 'last_odom')):
+            self.create_subscription(kind, topic, lambda msg, attr=name: self.remember_stamp(attr, msg),
+                                     qos_profile_sensor_data)
+        self.create_service(Trigger, '/pushing/start', self.request_start)
+        self.create_timer(.10, self.heartbeat)
+
+    @property
+    def now(self):
+        return self.get_clock().now().nanoseconds * 1e-9
+
+    def heartbeat(self):
+        self.mode.publish(String(data=self.owner))
+
+    def remember_stamp(self, attr, msg):
+        setattr(self, attr, Time.from_msg(msg.header.stamp).nanoseconds * 1e-9)
+
+    def request_start(self, _request, response):
+        response.success = self.phase == 'READY' and not self.start_requested
+        if response.success:
+            self.start_requested = True
+        response.message = self.phase
+        return response
+
+    def event(self, phase, **details):
+        self.phase = phase
+        record = {'phase': phase, 'color': self.active_color, 'segment': self.segment,
+                  'sim_time_s': self.now, 'wall_time_s': time.time(), 'wall_monotonic_s': time.monotonic(),
+                  'start_sim_s': self.start_sim, 'start_wall_monotonic_s': self.start_wall,
+                  'recoveries': self.recoveries, 'completed': self.completed.copy(), **details}
+        message = String(data=json.dumps(record, separators=(',', ':')))
+        self.status.publish(message)
+        self.events.publish(message)
+        self.get_logger().info(message.data)
+
+    def observe(self, msg):
+        stamp = Time.from_msg(msg.header.stamp).nanoseconds * 1e-9
+        if (msg.color not in TARGETS or msg.header.frame_id != 'map' or msg.confidence < .55
+                or not -.05 <= self.now - stamp <= OBSERVATION_AGE):
+            return
+        center = np.array([msg.position.x, msg.position.y]) - MAP_OFFSET
+        relative = np.array([msg.base_position.x, msg.base_position.y])
+        if not np.isfinite([*center, *relative, msg.yaw]).all() or (abs(center) > [2.98, 1.98]).any():
+            return
+        obs = Observation(center, relative, stamp, msg.yaw)
+        self.observations[msg.color] = obs
+        # An oblique or distant silhouette can be adequate for a debug overlay.
+        # Seed navigation keepouts only from centered, well-conditioned views.
+        if (not self.survey_complete and self.phase in ('WAITING', 'READY', 'SEARCH') and .48 <= relative[0] <= 1.37
+                and abs(bearing(relative)) <= .52 and msg.confidence >= .65):
+            previous = self.cubes.get(msg.color)
+            if previous is None or np.linalg.norm(previous - center) < .10:
+                self.cubes[msg.color] = center
+
+    def fresh(self, color, after=-1.):
+        obs = self.observations.get(color)
+        if obs and obs.stamp > after and -.05 <= self.now - obs.stamp <= OBSERVATION_AGE:
+            return obs
+        return None
+
+    def pose(self, frame='map'):
+        try:
+            transform = self.tf.lookup_transform(frame, 'base_footprint', Time()).transform
+        except TransformException:
+            return None
+        xy = np.array([transform.translation.x, transform.translation.y])
+        return (xy - MAP_OFFSET if frame == 'map' else xy), yaw_of(transform.rotation)
+
+    def sensors_ready(self):
+        return all(stamp is not None and -.08 <= self.now - stamp < .60
+                   for stamp in (self.last_camera, self.last_lidar, self.last_odom))
+
+    def map_message(self, grid):
+        self.mask_spec = grid.info
+        self.publish_masks()
+
+    def publish_masks(self):
+        if self.mask_spec is None:
+            return
+        meta = self.mask_spec
+        x = meta.origin.position.x + (np.arange(meta.width) + .5) * meta.resolution
+        y = meta.origin.position.y + (np.arange(meta.height) + .5) * meta.resolution
+        for key, radius in (('global', .402), ('local', .132)):
+            mask = OccupancyGrid()
+            mask.header.frame_id = 'map'
+            mask.header.stamp = self.get_clock().now().to_msg()
+            mask.info = meta
+            data = np.zeros((meta.height, meta.width), dtype=np.int8)
+            for cube in self.cubes.values():
+                cx, cy = cube + MAP_OFFSET
+                data[(x[None, :] - cx)**2 + (y[:, None] - cy)**2 <= radius**2] = 100
+            mask.data = data.reshape(-1).tolist()
+            if self.filter_info[key].get_subscription_count():
+                info = CostmapFilterInfo(header=mask.header, type=0, multiplier=1.,
+                                         filter_mask_topic=f'/pushing/{key}_cube_mask')
+                if not getattr(self, f'{key}_announced', False):
+                    self.filter_info[key].publish(info)
+                    setattr(self, f'{key}_announced', True)
+            self.filter_mask[key].publish(mask)
+
+    def wait(self, predicate, seconds, label, check_budget=True):
+        deadline = time.monotonic() + seconds
+        while rclpy.ok() and time.monotonic() < deadline:
+            if check_budget:
+                self.check_budget()
+            result = predicate()
+            if result is not None and result is not False:
+                return result
+            rclpy.spin_once(self, timeout_sec=.025)
+        raise ManeuverFailure(f'Timed out waiting for {label}')
+
+    def check_budget(self):
+        if self.start_sim is not None:
+            if self.now - self.start_sim >= self.limit or time.monotonic() - self.start_wall >= self.limit:
+                raise MissionTimeout('Competition deadline reached')
+
+    def settle(self, seconds):
+        start = self.now
+        self.wait(lambda: self.now - start >= seconds, 3., 'simulation settling')
+
+    def command(self, linear=0., angular=0.):
+        msg = Twist()
+        msg.linear.x, msg.angular.z = float(linear), float(angular)
+        self.drive.publish(msg)
+
+    def drive_owner(self, owner):
+        self.owner = owner
+        self.heartbeat()
+
+    def ready(self):
+        self.wait(self.lifecycle.service_is_ready, 40., 'Nav2 lifecycle service')
+        deadline = time.monotonic() + 45.
+        while time.monotonic() < deadline:
+            request = self.lifecycle.call_async(GetState.Request())
+            self.wait(request.done, 4., 'Nav2 lifecycle state')
+            if request.result().current_state.label == 'active':
+                break
+            # The renderer and bridge may still be starting. Poll lifecycle
+            # readiness against wall time until the simulator clock advances.
+            time.sleep(.10)
+        else:
+            raise ManeuverFailure('Nav2 did not become active')
+        self.wait(lambda: bool(self.pose() and self.sensors_ready() and self.fresh('blue')
+                              and self.navigator.server_is_ready() and self.mask_spec), 35., 'localization and sensors')
+        self.publish_masks()
+        self.event('READY')
+
+    def goal_marker(self, xy, heading):
+        marker = Marker()
+        marker.header.frame_id = 'map'
+        marker.header.stamp = self.get_clock().now().to_msg()
+        marker.ns, marker.id = 'pre-push pose', 1
+        marker.type, marker.action = Marker.ARROW, Marker.ADD
+        marker.pose.position.x, marker.pose.position.y = map(float, xy + MAP_OFFSET)
+        marker.pose.position.z = .06
+        marker.pose.orientation.z, marker.pose.orientation.w = math.sin(heading / 2), math.cos(heading / 2)
+        marker.scale.x, marker.scale.y, marker.scale.z = .35, .055, .065
+        marker.color.r, marker.color.g, marker.color.b, marker.color.a = 1., .35, .06, 1.
+        self.marker.publish(marker)
+
+    def navigate(self, xy, heading, reason, *, position_only=False):
+        if self.pending_goal:
+            raise ManeuverFailure('Previous Nav2 action still active')
+        self.drive_owner('stop')
+        self.publish_masks()
+        self.settle(.23)
+        self.event('NAVIGATE_TO_PRE_PUSH' if reason == 'approach' else 'SEARCH',
+                   reason=reason, goal_world=[float(xy[0]), float(xy[1]), float(heading)])
+        if reason == 'approach':
+            self.goal_marker(xy, heading)
+        goal = NavigateToPose.Goal()
+        if reason == 'approach' or position_only:
+            goal.behavior_tree = self.approach_tree
+        goal.pose.header.frame_id = 'map'
+        goal.pose.header.stamp = self.get_clock().now().to_msg()
+        goal.pose.pose.position.x, goal.pose.pose.position.y = map(float, xy + MAP_OFFSET)
+        goal.pose.pose.orientation.z, goal.pose.pose.orientation.w = math.sin(heading / 2), math.cos(heading / 2)
+        self.drive_owner('nav')
+        try:
+            future = self.navigator.send_goal_async(goal)
+            try:
+                self.wait(future.done, 6., 'Nav2 goal acceptance')
+            except MissionTimeout:
+                raise
+            except ManeuverFailure as error:
+                raise NavigationUncertain(str(error)) from error
+            self.pending_goal = future.result()
+            if not self.pending_goal.accepted:
+                self.pending_goal = None
+                raise ManeuverFailure('Nav2 rejected goal')
+            result = self.pending_goal.get_result_async()
+            self.wait(result.done, 32., 'Nav2 result')
+            self.pending_goal = None
+            outcome = result.result()
+            if outcome.status != GoalStatus.STATUS_SUCCEEDED:
+                raise ManeuverFailure(f'Nav2 failed: {outcome.status}, {outcome.result.error_msg}')
+        finally:
+            self.drive_owner('stop')
+            self.cancel()
+        self.settle(.23)
+
+    def cancel(self):
+        if self.pending_goal:
+            handle = self.pending_goal
+            future = handle.cancel_goal_async()
+            try:
+                self.wait(future.done, 4., 'cancel acknowledgement', check_budget=False)
+                result = handle.get_result_async()
+                self.wait(result.done, 5., 'cancelled goal result', check_budget=False)
+            except ManeuverFailure as error:
+                raise NavigationUncertain(str(error)) from error
+            self.pending_goal = None
+
+    def opponents(self):
+        return [position for color, position in self.cubes.items() if color != self.active_color]
+
+    def safe_command(self, speed, turn):
+        pose = self.pose()
+        if not pose or not self.sensors_ready():
+            self.command()
+            ages = {name: None if stamp is None else round(self.now - stamp, 3)
+                    for name, stamp in (('camera', self.last_camera), ('lidar', self.last_lidar),
+                                        ('odom', self.last_odom))}
+            self.get_logger().warning(f'Direct motion paused for fresh data: ages_s={ages}, tf_available={bool(pose)}')
+            try:
+                self.wait(lambda: self.pose() and self.sensors_ready(), 1., 'fresh direct-motion inputs')
+            except MissionTimeout:
+                raise
+            except ManeuverFailure as error:
+                raise DirectMotionUnavailable(str(error)) from error
+            self.get_logger().info('Direct-motion inputs are fresh again')
+            # The caller recomputes its command from the new observations.
+            return
+        xy, yaw = pose
+        for lead in (.12, .30):
+            projected = xy + speed * lead * unit(yaw + turn * lead / 2)
+            if not robot_clear(projected, yaw + turn * lead, self.opponents()):
+                raise ManeuverFailure('Direct motion would reduce wall or other cube clearance')
+        self.command(speed, turn)
+
+    def acquire(self, after=-1., timeout=2.8):
+        observation = self.wait(lambda: self.fresh(self.active_color, after), timeout,
+                                f'fresh {self.active_color} observation')
+        self.cubes[self.active_color] = observation.center
+        return observation
+
+    def turn_clear(self, heading, cube=None):
+        """Turn under the direct-motion clearance checks after Nav2 stops."""
+        expires = time.monotonic() + 6.
+        while rclpy.ok() and time.monotonic() < expires:
+            self.check_budget()
+            rclpy.spin_once(self, timeout_sec=.025)
+            position = self.pose()
+            if position is None:
+                raise ManeuverFailure('Localization lost during approach turn')
+            xy, yaw = position
+            if cube is not None and np.linalg.norm(xy - cube) < .409:
+                raise ManeuverFailure('Too close to the cube for an approach turn')
+            error = wrap(heading - yaw)
+            if abs(error) < .035:
+                self.command()
+                return
+            self.safe_command(0., float(np.clip(2.2 * error, -.55, .55)))
+        raise ManeuverFailure('Approach turn exceeded the motion bound')
+
+    def align(self, intended):
+        expires = time.monotonic() + 3.4
+        last_seen = self.now
+        while rclpy.ok() and time.monotonic() < expires:
+            self.check_budget()
+            rclpy.spin_once(self, timeout_sec=.024)
+            observation = self.fresh(self.active_color)
+            if observation is None:
+                self.command()
+                if self.now - last_seen > .85:
+                    break
+                continue
+            last_seen = self.now
+            angle = bearing(observation.relative)
+            pose = self.pose()
+            if pose is None:
+                continue
+            yaw = pose[1]
+            if abs(wrap(yaw + angle - intended)) > .32:
+                raise ManeuverFailure('Visual bearing incompatible with planned push line')
+            if abs(angle) < .036:
+                self.command()
+                return
+            self.safe_command(0., float(np.clip(2.3 * angle, -.57, .57)))
+        raise ManeuverFailure('Could not center a fresh camera observation')
+
+    def advance(self, planned, heading, observation, blind_limit):
+        before = self.pose('odom')
+        if not before:
+            raise ManeuverFailure('Odometry unavailable')
+        last_seen_at = 0.
+        last_stamp = observation.stamp
+        expires = time.monotonic() + 7.
+        travel = 0.
+        while rclpy.ok() and time.monotonic() < expires:
+            rclpy.spin_once(self, timeout_sec=.025)
+            self.check_budget()
+            pose = self.pose('odom')
+            map_pose = self.pose()
+            if not pose or not map_pose:
+                raise ManeuverFailure('Missing TF while pushing')
+            travel = float(np.linalg.norm(pose[0] - before[0]))
+            seen = self.fresh(self.active_color)
+            if seen and seen.relative[0] >= .43 and seen.stamp > last_stamp:
+                last_stamp, last_seen_at = seen.stamp, travel
+            if travel >= planned or travel - last_seen_at >= blind_limit:
+                self.command()
+                return travel, travel - last_seen_at
+            yaw_error = wrap(heading - map_pose[1])
+            steering = 2.1 * yaw_error
+            if seen and seen.relative[0] >= .43:
+                steering += .70 * float(np.clip(bearing(seen.relative), -.15, .15))
+            self.safe_command(.185, float(np.clip(steering, -.40, .40)))
+        raise ManeuverFailure('Push made insufficient bounded odometric progress')
+
+    def reverse(self, distance=.19):
+        original = self.pose('odom')
+        if not original:
+            raise ManeuverFailure('Odometry unavailable for retreat')
+        retreat_started = self.now
+        expires = time.monotonic() + 4.
+        while rclpy.ok() and time.monotonic() < expires:
+            rclpy.spin_once(self, timeout_sec=.026)
+            self.check_budget()
+            pose = self.pose('odom')
+            if pose is None:
+                raise ManeuverFailure('Lost odometry during retreat')
+            traveled = np.linalg.norm(pose[0] - original[0])
+            renewed = self.fresh(self.active_color, after=retreat_started)
+            camera_ready = (renewed and renewed.relative[0] >= .475
+                            and abs(bearing(renewed.relative)) < .29)
+            if traveled >= distance or (traveled >= .115 and camera_ready):
+                self.command()
+                return
+            self.safe_command(-.18, float(np.clip(2. * wrap(original[1] - pose[1]), -.30, .30)))
+        raise ManeuverFailure('Retreat exceeded the motion time bound')
+
+    def survey(self):
+        self.event('SEARCH')
+        if self.full_course:
+            try:
+                self.navigate(np.array([-2.70, .58]), 0., 'survey', position_only=True)
+                self.drive_owner('push')
+                self.settle(.11)
+                for heading in (0., .13, -.13):
+                    if len(self.cubes) == len(TARGETS):
+                        break
+                    self.turn_clear(heading)
+                    self.settle(.40)
+            except (MissionTimeout, NavigationUncertain, DirectMotionUnavailable):
+                raise
+            except ManeuverFailure as error:
+                self.recoveries += 1
+                self.event('RECOVER', cause=str(error), reason='survey viewpoint')
+            finally:
+                self.command()
+                self.drive_owner('stop')
+        viewpoints = (((-2.43, -.34), 'green'), ((-2.40, 1.08), 'red'),
+                      ((-2.40, 1.23), None))
+        for xy, color in viewpoints:
+            if len(self.cubes) == 3:
+                break
+            if color in self.cubes:
+                continue
+            self.navigate(np.array(xy), 0., 'survey')
+            self.settle(.58)
+        if len(self.cubes) != 3:
+            raise ManeuverFailure(f'Survey observed {sorted(self.cubes)}')
+        self.survey_complete = True
+        self.event('DETECT', observations={key: value.tolist() for key, value in self.cubes.items()})
+
+    def reobserve_boundary_cube(self, cube):
+        # A centered view in the western chamber reduces the longitudinal
+        # error from the oblique survey and allows an approach from the west.
+        viewpoint = cube - np.array([.80, 0.])
+        if not robot_clear(viewpoint, 0., [*self.opponents(), cube]):
+            return
+        self.navigate(viewpoint, 0., 'boundary reobservation')
+        self.acquire(after=self.now - .20, timeout=3.4)
+
+    def push_segment(self, target, tolerance):
+        self.event('PLAN', endpoint=target.tolist(),
+                   obstacles=[position.tolist() for position in self.opponents()])
+        rejected_heading = None
+        reobserved = False
+        for attempt in range(4):
+            known = self.cubes[self.active_color]
+            if np.linalg.norm(target - known) < tolerance:
+                return
+            approach = pre_push(known, target, self.opponents(), self.pose()[0])
+            if approach is None:
+                raise ManeuverFailure(f'No clear pre-push line from {known.tolist()} to {target.tolist()}')
+            xy, heading = approach
+            boundary = abs(xy[1]) > 1.56 and known[0] < -1.15
+            if (attempt == 0 and boundary and abs(xy[1]) > 1.685
+                    and np.linalg.norm(self.pose()[0] - known) > 1.35):
+                self.event('REOBSERVE', reason='boundary approach margin', cube=known.tolist())
+                self.reobserve_boundary_cube(known)
+                reobserved = True
+                known = self.cubes[self.active_color]
+                approach = pre_push(known, target, self.opponents(), self.pose()[0])
+                if approach is None:
+                    raise ManeuverFailure('No clear pre-push line after boundary reobservation')
+                xy, heading = approach
+            stage = approach_staging(xy, heading, known, self.opponents(), self.pose()[0], rejected_heading)
+            approaching = False
+            try:
+                arrival = heading
+                if stage is not None:
+                    self.navigate(*stage, 'aligned staging')
+                    arrival = stage[1]
+                approaching = True
+                self.navigate(xy, arrival, 'approach')
+                approaching = False
+                self.event('ALIGN')
+                self.drive_owner('push')
+                self.settle(.11)
+                self.turn_clear(heading, known)
+                self.acquire(timeout=3.4)
+                for _ in range(28):
+                    current = self.acquire(timeout=2.0)
+                    delta = target - current.center
+                    distance = float(np.linalg.norm(delta))
+                    if distance < tolerance:
+                        return
+                    direction = bearing(delta)
+                    self.event('ALIGN', cube=current.center.tolist(), remaining=distance)
+                    self.align(direction)
+                    self.settle(.12)
+                    current = self.acquire()
+                    self.event('PUSH', cube=current.center.tolist(), endpoint=target.tolist())
+                    face = .09 * (abs(math.cos(current.yaw - direction)) + abs(math.sin(current.yaw - direction)))
+                    gap = max(0., float(current.relative[0]) - .27 - face)
+                    cardinal = min(abs(math.cos(direction)), abs(math.sin(direction))) < .09
+                    # Use a little more of the straight corridor between
+                    # camera checks. Keep diagonal and final steps shorter.
+                    blind_limit = .320 if self.full_course and cardinal and distance > .31 else .245
+                    travel, blind = self.advance(gap + min(.42, distance) - .014, direction, current, blind_limit)
+                    self.settle(.13)
+                    self.event('RETREAT', traveled_m=travel, blind_m=blind)
+                    self.reverse()
+                    self.settle(.16)
+                    self.event('REACQUIRE')
+                    observed = self.acquire(after=self.now - .20, timeout=3.4)
+                    progress = float((observed.center - current.center) @ unit(direction))
+                    self.event('VERIFY', cube=observed.center.tolist(), progress=progress)
+                    if np.linalg.norm(observed.center - target) < tolerance:
+                        return
+                    if progress < .036:
+                        raise ManeuverFailure(f'No useful cube progress ({progress:.3f} m)')
+                raise ManeuverFailure('Push increment limit reached')
+            except (MissionTimeout, NavigationUncertain, DirectMotionUnavailable):
+                raise
+            except ManeuverFailure as error:
+                if attempt >= 3:
+                    raise
+                self.recoveries += 1
+                recent = self.fresh(self.active_color)
+                if recent:
+                    self.cubes[self.active_color] = recent.center
+                self.event('RECOVER', cause=str(error), attempt=attempt + 1)
+                if boundary and stage is not None:
+                    rejected_heading = stage[1]
+                if boundary and approaching and not reobserved:
+                    reobserved = True
+                    try:
+                        self.reobserve_boundary_cube(self.cubes[self.active_color])
+                    except (MissionTimeout, NavigationUncertain, DirectMotionUnavailable):
+                        raise
+                    except ManeuverFailure as recovery_error:
+                        self.event('REOBSERVE_FAILED', cause=str(recovery_error))
+            finally:
+                self.command()
+                self.drive_owner('stop')
+
+    def run(self):
+        self.ready()
+        self.wait(lambda: self.start_requested, 180., 'start request', check_budget=False)
+        self.start_sim = self.now
+        self.start_wall = time.monotonic()
+        self.event('START')
+        self.survey()
+        for color in self.order:
+            self.active_color = color
+            self.segment = 0
+            if color == 'red' and 'green' in self.completed:
+                self.event('REOBSERVE', reason='centered red observation before boundary approach')
+                self.reobserve_boundary_cube(self.cubes[color])
+            route = course_route(color, self.cubes[color], self.completed)
+            for self.segment, target in enumerate(route, start=1):
+                # Leave margin for cube rotation and localization error.
+                if target == TARGETS[color]:
+                    tolerance = .105
+                elif target[1] == TARGETS[color][1]:
+                    tolerance = .095
+                else:
+                    tolerance = .070
+                self.push_segment(np.array(target), tolerance)
+            final = self.cubes[color]
+            if (abs(final - TARGETS[color]) > .13).any():
+                raise ManeuverFailure(f'{color} cube not centered in its matching target')
+            self.completed.append(color)
+            self.event('NEXT_CUBE', verified_camera_center=final.tolist())
+        self.event('COMPLETE')
+
+    def stop(self):
+        self.command()
+        self.drive_owner('stop')
+        try:
+            self.cancel()
+        except NavigationUncertain as error:
+            self.get_logger().error(str(error))
+
+
+def main():
+    rclpy.init()
+    node = CubeMission()
+    try:
+        node.run()
+    except MissionTimeout as error:
+        node.event('TIMEOUT', cause=str(error))
+    except ManeuverFailure as error:
+        node.event('SAFE_STOP', cause=str(error))
+    except (KeyboardInterrupt, rclpy.executors.ExternalShutdownException):
+        pass
+    finally:
+        if rclpy.ok():
+            node.stop()
+            # Hold the latched outcome for evaluators joining at run completion.
+            try:
+                rclpy.spin(node)
+            except (KeyboardInterrupt, rclpy.executors.ExternalShutdownException):
+                pass
+        node.destroy_node()
+        rclpy.try_shutdown()
+
+
+if __name__ == '__main__':
+    main()

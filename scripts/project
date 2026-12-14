@@ -1,0 +1,170 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$(realpath "$0")")/.."
+root=$PWD
+project_id=$(printf '%s' "$root" | sha256sum | cut -c1-10)
+name="istun-pushing-$project_id"
+image=${PUSHING_IMAGE:-istun-object-pushing:jazzy}
+label=edu.istun.pushing.workspace
+backend=${PUSHING_BACKEND:-auto}
+if [[ $backend == auto ]]; then
+    backend=docker
+    if [[ -f /opt/ros/jazzy/setup.bash ]] && bash --noprofile --norc -c '
+        source /opt/ros/jazzy/setup.bash
+        command -v colcon >/dev/null && command -v rosdep >/dev/null &&
+        python3 -c "import cv2, cv_bridge" &&
+        gz sim --versions | grep -q "^8\." &&
+        for pkg in slam_toolbox nav2_bringup rviz2 ros_gz_bridge cv_bridge xacro; do
+            test -f "/opt/ros/jazzy/share/$pkg/package.xml" || exit 1
+        done'; then
+        backend=native
+    fi
+fi
+case "$backend" in native|docker) ;; *) echo "Unknown PUSHING_BACKEND: $backend" >&2; exit 2;; esac
+
+owned_container() {
+    [[ $(docker inspect -f "{{index .Config.Labels \"$label\"}}" "$name" 2>/dev/null) == "$root" ]]
+}
+
+start_container() (
+    flock -x 9
+    if owned_container; then
+        if [[ $(docker inspect -f '{{.State.Running}}' "$name") == true ]]; then return; fi
+        docker start "$name" >/dev/null
+        return
+    fi
+    local flags=(--init --shm-size 512m --user "$(id -u):$(id -g)" --label "$label=$root"
+        --mount "type=bind,src=$root,dst=/project" --workdir /project --env HOME=/tmp/pushing-home
+        --env QT_X11_NO_MITSHM=1 --env XDG_CACHE_HOME=/tmp/pushing-home/.cache)
+    if [[ ${PUSHING_GPU:-1} == 1 ]] && docker info --format '{{json .Runtimes}}' | grep -q '"nvidia"' && command -v nvidia-smi >/dev/null; then
+        flags+=(--gpus all --env NVIDIA_DRIVER_CAPABILITIES=graphics,utility,display)
+    fi
+    if [[ -n ${DISPLAY:-} && -d /tmp/.X11-unix ]]; then
+        flags+=(--env "DISPLAY=$DISPLAY" --mount type=bind,src=/tmp/.X11-unix,dst=/tmp/.X11-unix,readonly)
+        local xauthority=${XAUTHORITY:-$HOME/.Xauthority}
+        if [[ -r $xauthority ]]; then
+            flags+=(--env XAUTHORITY=/tmp/pushing-xauthority --mount "type=bind,src=$xauthority,dst=/tmp/pushing-xauthority,readonly")
+        fi
+    fi
+    docker run -d --name "$name" "${flags[@]}" "$image" >/dev/null
+) 9>.runtime/container.lock
+
+run() {
+    if [[ $backend == native ]]; then
+        mkdir -p "$root/.runtime/home"
+        HOME="$root/.runtime/home" XAUTHORITY="${XAUTHORITY:-$HOME/.Xauthority}" bash scripts/env.sh "$@"
+    else
+        mkdir -p .runtime
+        start_container
+        docker exec -i "$name" bash scripts/env.sh "$@"
+    fi
+}
+
+command=${1:-help}
+if [[ $# -gt 0 ]]; then shift; fi
+case "$command" in
+    setup)
+        if [[ $backend == docker ]]; then
+            docker build --build-arg "BASE_IMAGE=${PUSHING_BASE_IMAGE:-local/phase1-v1v2-base:a1f243a}" -t "$image" docker
+        fi
+        if [[ $backend == native && ! -f .runtime/home/.ros/rosdep/sources.cache/index ]]; then
+            run --base rosdep update --rosdistro jazzy
+        fi
+        run --base rosdep check --from-paths ros2_ws/src --ignore-src --rosdistro jazzy
+        if ! run --base grep -Eq 'rWidth = .*Round.*\+ 1;' /opt/ros/jazzy/include/karto_sdk/Karto.h; then
+            bash scripts/fetch-slam.sh
+            run --base bash scripts/build-slam.sh
+        fi
+        ;;
+    doctor)
+        printf 'Host %s\n' "$(uname -srmo)"
+        sed -n 's/^PRETTY_NAME=/Host OS /p' /etc/os-release
+        printf 'Backend %s\nHost display %s\n' "$backend" "${DISPLAY:-unavailable}"
+        if command -v nvidia-smi >/dev/null; then nvidia-smi --query-gpu=name,driver_version,memory.total --format=csv; fi
+        if [[ $backend == docker ]]; then
+            docker version --format 'Docker {{.Server.Version}}'
+            docker image inspect "$image" --format 'Project image {{.Id}}'
+        fi
+        run --underlay bash scripts/versions.sh
+        ;;
+    build)
+        run --underlay bash -c 'cd ros2_ws && colcon build --executor sequential --symlink-install --event-handlers console_direct+ "$@"' bash "$@"
+        ;;
+    start)
+        mode=${1:?mode required}
+        shift
+        case "$mode" in
+            arena) package=pushing_simulation ;;
+            simulation|mapping|navigation|competition) package=pushing_bringup ;;
+            *) echo "Unknown launch mode: $mode" >&2; exit 2 ;;
+        esac
+        run python3 scripts/session.py start "$backend" "${PUSHING_LAUNCH_LOG:-.runtime/$mode.log}" \
+            ros2 launch "$package" "$mode.launch.py" "$@"
+        ;;
+    explore) run ros2 run pushing_navigation explore_arena "$@" ;;
+    save-map)
+        map=${1:-ros2_ws/src/pushing_navigation/maps/competition}
+        run ros2 run nav2_map_server map_saver_cli -t /map -f "$map" --fmt pgm --mode trinary \
+            --free 0.25 --occ 0.65 --ros-args -p use_sim_time:=true -p save_map_timeout:=12.0
+        ;;
+    validate)
+        milestone=${1:?milestone required}
+        shift
+        case "$milestone" in
+            m01) run python3 tests/arena_runtime.py "$@" ;;
+            m02) run python3 tests/robot_runtime.py "$@" ;;
+            m04) run python3 tests/navigation_runtime.py "$@" ;;
+            m03)
+                run python3 tests/mapping_runtime.py
+                run python3 tests/check_map.py "$@"
+                ;;
+            *) echo "Unknown validation milestone: $milestone" >&2; exit 2 ;;
+        esac
+        ;;
+    trial)
+        run bash scripts/run-trial.sh "$@"
+        ;;
+    trial-detached)
+        trial=${1:?provide a new run name}
+        [[ $trial =~ ^[a-zA-Z0-9_-]+$ ]]
+        if [[ $backend == docker ]]; then
+            mkdir -p .runtime
+            start_container
+            docker exec -d "$name" bash scripts/env.sh scripts/evidence "$trial" bash scripts/run-trial.sh "$@"
+        else
+            run bash -c 'nohup scripts/evidence "$1" bash scripts/run-trial.sh "$@" </dev/null >/dev/null 2>&1 &' bash "$@"
+        fi
+        ;;
+    exec) run "$@" ;;
+    exec-running)
+        if [[ $backend == docker ]]; then
+            details=$(docker inspect -f "{{.Id}} {{.State.Running}} {{index .Config.Labels \"$label\"}}" \
+                "$name" 2>/dev/null) || details=
+            read -r container running owner <<< "$details"
+            if [[ $running != true || $owner != "$root" ]]; then
+                echo 'No running project container. Start the project first.' >&2
+                exit 2
+            fi
+            docker exec -i "$container" bash scripts/env.sh "$@"
+        else
+            run "$@"
+        fi
+        ;;
+    stop)
+        if [[ $backend == docker ]]; then
+            if owned_container; then
+                if [[ $(docker inspect -f '{{.State.Running}}' "$name") == true ]]; then
+                    run python3 scripts/session.py stop docker
+                    docker stop "$name" >/dev/null
+                fi
+                docker rm "$name" >/dev/null
+            fi
+        else
+            run python3 scripts/session.py stop native
+        fi
+        ;;
+    help)
+        echo 'Usage: scripts/project {setup|doctor|build|start MODE [ARG:=VALUE]|explore|save-map [PATH_STEM]|validate MILESTONE|trial NAME [COLORS]|trial-detached NAME [COLORS]|exec COMMAND|exec-running COMMAND|stop}'
+        ;;
+    *) echo "Unknown command: $command" >&2; exit 2 ;;
+esac

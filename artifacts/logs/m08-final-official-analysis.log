@@ -1,0 +1,8 @@
+Started UTC 2026-12-12T22:12:23+00:00
+Command python3 tests/benchmark_report.py artifacts/results/m07-official-headless-01 artifacts/results/m07-official-headless-02 artifacts/results/m07-official-headless-03 artifacts/results/m07-official-headless-04 artifacts/results/m08-official-gui-01 artifacts/results/m08-official-headless-01 artifacts/results/m08-official-headless-02 artifacts/results/m08-official-headless-03 artifacts/results/m08-official-headless-04 artifacts/results/m08-official-gui-02 artifacts/results/m08-official-gui-03 artifacts/results/m08-official-gui-04 artifacts/results/m08-official-headless-05 artifacts/results/m08-official-headless-06 artifacts/results/m08-official-headless-07 artifacts/results/m08-official-gui-05 artifacts/results/m08-official-headless-08 artifacts/results/m08-official-headless-09 artifacts/results/m08-official-headless-10 
+Traceback (most recent call last):
+  File "/home/kehan/Projects/roboticProject/tests/benchmark_report.py", line 10, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'
+Finished UTC 2026-12-12T22:12:23+00:00
+Exit 1

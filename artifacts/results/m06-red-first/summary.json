@@ -1,0 +1,64 @@
+{
+  "status": "FAIL",
+  "terminal": "SAFE_STOP",
+  "failure": "No clear pre-push line from [-0.8177508141177559, -0.3546160587851084] to [1.77, -0.31]",
+  "expected": [
+    "red"
+  ],
+  "delivered": {},
+  "final_poses": {
+    "green": {
+      "center_m": [
+        -1.6,
+        7.013984103031851e-19,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        -4.999574250739114e-18,
+        1.3367250396340377e-18,
+        1.2083087106688907e-18,
+        1.0
+      ],
+      "fully_inside": false
+    },
+    "red": {
+      "center_m": [
+        -0.805936156817628,
+        -0.3521526991246895,
+        0.08999996079907391
+      ],
+      "orientation_xyzw": [
+        8.319372766717712e-08,
+        3.1337583967999807e-09,
+        0.05629733251165819,
+        0.9984140475534511
+      ],
+      "fully_inside": false
+    },
+    "blue": {
+      "center_m": [
+        -1.6,
+        -1.2,
+        0.0899998675588379
+      ],
+      "orientation_xyzw": [
+        8.004925794881307e-18,
+        -9.735462976755836e-19,
+        -6.567189655299062e-19,
+        1.0
+      ],
+      "fully_inside": false
+    }
+  },
+  "recoveries": 1,
+  "last_delivery_sim_s": null,
+  "last_delivery_wall_s": null,
+  "mission_duration_sim_s": 91.96600000000001,
+  "mission_duration_wall_s": 92.72260737419128,
+  "peak_linear_m_s": 0.41999999996826237,
+  "peak_angular_rad_s": 1.1485999993855838,
+  "velocity_compliance": true,
+  "max_tilt_rad": 1.1733186057227575e-07,
+  "unintentional_contacts": [],
+  "cube_wall_crossings": []
+}

@@ -1,0 +1,703 @@
+Started UTC 2026-12-12T13:05:23.829893+00:00
+Command ros2 launch pushing_bringup competition.launch.py order:=blue
+[INFO] [launch]: All log files can be found below /tmp/pushing-home/ros_logs/2026-12-12-13-05-24-059439-f935fbe307ce-79
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [85]
+[INFO] [robot_state_publisher-2]: process started with pid [86]
+[INFO] [parameter_bridge-3]: process started with pid [87]
+[INFO] [velocity_guard-4]: process started with pid [88]
+[INFO] [create-5]: process started with pid [89]
+[INFO] [map_server-6]: process started with pid [90]
+[INFO] [amcl-7]: process started with pid [91]
+[INFO] [planner_server-8]: process started with pid [92]
+[INFO] [controller_server-9]: process started with pid [93]
+[INFO] [behavior_server-10]: process started with pid [94]
+[INFO] [bt_navigator-11]: process started with pid [95]
+[INFO] [cube_vision-12]: process started with pid [96]
+[INFO] [lifecycle_manager-13]: process started with pid [97]
+[INFO] [command_mux-14]: process started with pid [100]
+[INFO] [cube_mission-15]: process started with pid [101]
+[bt_navigator-11] [INFO] [1797080724.262952592] [bt_navigator]: 
+[bt_navigator-11] 	bt_navigator lifecycle node launched. 
+[bt_navigator-11] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[robot_state_publisher-2] [INFO] [1797080724.263586290] [robot_state_publisher]: Robot initialized
+[bt_navigator-11] [INFO] [1797080724.266343411] [bt_navigator]: Creating
+[planner_server-8] [INFO] [1797080724.277191945] [planner_server]: 
+[planner_server-8] 	planner_server lifecycle node launched. 
+[planner_server-8] 	Waiting on external lifecycle transitions to activate
+[planner_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1797080724.278214047] [controller_server]: 
+[controller_server-9] 	controller_server lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-10] [INFO] [1797080724.278713932] [behavior_server]: 
+[behavior_server-10] 	behavior_server lifecycle node launched. 
+[behavior_server-10] 	Waiting on external lifecycle transitions to activate
+[behavior_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-8] [INFO] [1797080724.281425767] [planner_server]: Creating
+[amcl-7] [INFO] [1797080724.284426970] [amcl]: 
+[amcl-7] 	amcl lifecycle node launched. 
+[amcl-7] 	Waiting on external lifecycle transitions to activate
+[amcl-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-7] [INFO] [1797080724.284981227] [amcl]: Creating
+[controller_server-9] [INFO] [1797080724.284630825] [controller_server]: Creating controller server
+[create-5] [INFO] [1797080724.291981648] [spawn_pusher]: Waiting messages on topic [robot_description].
+[lifecycle_manager-13] [INFO] [1797080724.293315680] [lifecycle_manager_navigation]: Creating
+[lifecycle_manager-13] [INFO] [1797080724.298488767] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[map_server-6] [INFO] [1797080724.300292706] [map_server]: 
+[map_server-6] 	map_server lifecycle node launched. 
+[map_server-6] 	Waiting on external lifecycle transitions to activate
+[map_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-6] [INFO] [1797080724.300791189] [map_server]: Creating
+[planner_server-8] [INFO] [1797080724.303128406] [global_costmap.global_costmap]: 
+[planner_server-8] 	global_costmap lifecycle node launched. 
+[planner_server-8] 	Waiting on external lifecycle transitions to activate
+[planner_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-8] [INFO] [1797080724.303755902] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-9] [INFO] [1797080724.304124218] [local_costmap.local_costmap]: 
+[controller_server-9] 	local_costmap lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1797080724.304709966] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-13] [INFO] [1797080724.406344760] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-13] [INFO] [1797080724.406384665] [lifecycle_manager_navigation]: [34m[1mConfiguring map_server[0m[0m
+[map_server-6] [INFO] [1797080724.406668552] [map_server]: Configuring
+[map_server-6] [INFO] [1797080724.406724327] [map_io]: Loading yaml file: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/maps/competition.yaml
+[map_server-6] [INFO] [1797080724.406966284] [map_io]: resolution: 0.03
+[map_server-6] [INFO] [1797080724.406975592] [map_io]: origin[0]: -0.618
+[map_server-6] [INFO] [1797080724.406980101] [map_io]: origin[1]: -0.62
+[map_server-6] [INFO] [1797080724.406983357] [map_io]: origin[2]: 0
+[map_server-6] [INFO] [1797080724.406986713] [map_io]: free_thresh: 0.196
+[map_server-6] [INFO] [1797080724.406989949] [map_io]: occupied_thresh: 0.65
+[map_server-6] [INFO] [1797080724.406993937] [map_io]: mode: trinary
+[map_server-6] [INFO] [1797080724.406997554] [map_io]: negate: 0
+[map_server-6] [INFO] [1797080724.407195628] [map_io]: Loading image_file: /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/maps/competition.pgm
+[map_server-6] [INFO] [1797080724.407840387] [map_io]: Read map /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/maps/competition.pgm: 202 X 136 map @ 0.03 m/cell
+[lifecycle_manager-13] [INFO] [1797080724.413991963] [lifecycle_manager_navigation]: [34m[1mConfiguring amcl[0m[0m
+[amcl-7] [INFO] [1797080724.414246855] [amcl]: Configuring
+[amcl-7] [INFO] [1797080724.414326656] [amcl]: initTransforms
+[amcl-7] [INFO] [1797080724.420905109] [amcl]: initPubSub
+[amcl-7] [INFO] [1797080724.428213592] [amcl]: Subscribed to map topic.
+[lifecycle_manager-13] [INFO] [1797080724.430811954] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-8] [INFO] [1797080724.431017462] [planner_server]: Configuring
+[planner_server-8] [INFO] [1797080724.431047028] [global_costmap.global_costmap]: Configuring
+[planner_server-8] [INFO] [1797080724.437972948] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-8] [INFO] [1797080724.442337217] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-8] [INFO] [1797080724.445473865] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-8] [INFO] [1797080724.445503922] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-8] [INFO] [1797080724.446084900] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-8] [INFO] [1797080724.446101061] [global_costmap.global_costmap]: Using costmap filter "cube_keepout"
+[planner_server-8] [INFO] [1797080724.449758383] [global_costmap.global_costmap]: Initialized costmap filter "cube_keepout"
+[planner_server-8] [INFO] [1797080724.465476201] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-8] [INFO] [1797080724.465520054] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-8] [INFO] [1797080724.466107624] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-13] [INFO] [1797080724.473926642] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-9] [INFO] [1797080724.474125408] [controller_server]: Configuring controller interface
+[controller_server-9] [INFO] [1797080724.474142911] [controller_server]: getting progress checker plugins..
+[controller_server-9] [INFO] [1797080724.474259351] [controller_server]: getting goal checker plugins..
+[controller_server-9] [INFO] [1797080724.474310708] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-9] [INFO] [1797080724.474340645] [local_costmap.local_costmap]: Configuring
+[controller_server-9] [INFO] [1797080724.479606007] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-9] [INFO] [1797080724.482856981] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-9] [INFO] [1797080724.485332430] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-9] [INFO] [1797080724.485515526] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-9] [INFO] [1797080724.485879944] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-9] [INFO] [1797080724.485890575] [local_costmap.local_costmap]: Using costmap filter "cube_keepout"
+[controller_server-9] [INFO] [1797080724.488329815] [local_costmap.local_costmap]: Initialized costmap filter "cube_keepout"
+[controller_server-9] [INFO] [1797080724.501530345] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-9] [INFO] [1797080724.501695547] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-9] [INFO] [1797080724.502097226] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-9] [INFO] [1797080724.502786399] [controller_server]: Created goal checker : position_goal_checker of type nav2_controller::PositionGoalChecker
+[controller_server-9] [INFO] [1797080724.503087868] [controller_server]: Controller Server has goal_checker position_goal_checker  goal checkers available.
+[controller_server-9] [INFO] [1797080724.503663987] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-9] [INFO] [1797080724.509024339] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-13] [INFO] [1797080724.515311932] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-10] [INFO] [1797080724.515521599] [behavior_server]: Configuring
+[behavior_server-10] [INFO] [1797080724.521261057] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-10] [INFO] [1797080724.522163613] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-10] [INFO] [1797080724.522997709] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-10] [INFO] [1797080724.531921445] [behavior_server]: Configuring spin
+[behavior_server-10] [INFO] [1797080724.539676312] [behavior_server]: Configuring backup
+[behavior_server-10] [INFO] [1797080724.544203920] [behavior_server]: Configuring wait
+[lifecycle_manager-13] [INFO] [1797080724.548487165] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1797080724.548720857] [bt_navigator]: Configuring
+[bt_navigator-11] [INFO] [1797080724.554833580] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[gz-1] [1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.15.0[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mSetting seed value: [0m[1;32m412[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/project/ros2_ws/install/pushing_simulation/share/pushing_simulation/worlds/competition.sdf[0m[1;32m].[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/competition/create_multiple[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/competition/create_multiple/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/competition/remove[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/competition/remove/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/competition/set_pose[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/competition/set_pose/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/competition/set_pose_vector[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/competition/set_pose_vector/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/competition/light_config[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/competition/light_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/competition/set_physics[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/competition/set_physics/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/competition/set_spherical_coordinates[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/competition/set_spherical_coordinates/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/competition/enable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/competition/enable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/competition/disable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/competition/disable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/competition/visual_config[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/competition/visual_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/competition/wheel_slip[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/competition/wheel_slip/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/competition[0m[1;32m/control], [[0m[1;32m/world/competition[0m[1;32m/control/state] and [[0m[1;32m/world/competition[0m[1;32m/playback/control][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[lifecycle_manager-13] [INFO] [1797080724.620227428] [lifecycle_manager_navigation]: [34m[1mActivating map_server[0m[0m
+[map_server-6] [INFO] [1797080724.620460909] [map_server]: Activating
+[map_server-6] [INFO] [1797080724.620658031] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797080724.620832591] [amcl]: Received a 202 X 136 map @ 0.030 m/pix
+[planner_server-8] [INFO] [1797080724.621331975] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 136 at 0.030000 m/pix
+[lifecycle_manager-13] [INFO] [1797080724.725855359] [lifecycle_manager_navigation]: Server map_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797080724.725893571] [lifecycle_manager_navigation]: [34m[1mActivating amcl[0m[0m
+[amcl-7] [INFO] [1797080724.726355314] [amcl]: Activating
+[amcl-7] [INFO] [1797080724.726439212] [amcl]: initialPoseReceived
+[amcl-7] [INFO] [1797080724.726567214] [amcl]: Setting pose (0.000000): 0.000 0.000 0.000
+[amcl-7] [INFO] [1797080724.726823268] [amcl]: Creating bond (amcl) to lifecycle manager.
+[create-5] [INFO] [1797080724.810536721] [spawn_pusher]: Entity creation successful.
+[lifecycle_manager-13] [INFO] [1797080724.829672548] [lifecycle_manager_navigation]: Server amcl connected with bond.
+[lifecycle_manager-13] [INFO] [1797080724.829722913] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-8] [INFO] [1797080724.829963899] [planner_server]: Activating
+[planner_server-8] [INFO] [1797080724.830000187] [global_costmap.global_costmap]: Activating
+[planner_server-8] [INFO] [1797080724.830008573] [global_costmap.global_costmap]: Checking transform
+[planner_server-8] [INFO] [1797080724.830050883] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [create-5]: process has finished cleanly [pid 89]
+[parameter_bridge-3] [INFO] [1797080725.312155642] [simulation_bridge]: Creating GZ->ROS Bridge: [/world/competition/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797080725.313559285] [simulation_bridge]: Creating ROS->GZ Bridge: [/pushing/drive/cmd_vel (geometry_msgs/msg/Twist) -> /model/pusher/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797080725.316027490] [simulation_bridge]: Creating GZ->ROS Bridge: [/model/pusher/odometry (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797080725.319742521] [simulation_bridge]: Creating GZ->ROS Bridge: [/model/pusher/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797080725.321839344] [simulation_bridge]: Creating GZ->ROS Bridge: [/model/pusher/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797080725.323514189] [simulation_bridge]: Creating GZ->ROS Bridge: [/pusher/lidar (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797080725.324190918] [simulation_bridge]: Creating GZ->ROS Bridge: [/pusher/camera/image (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797080725.324834364] [simulation_bridge]: Creating GZ->ROS Bridge: [/pusher/camera/info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[planner_server-8] [INFO] [1797080725.330106368] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-8] [INFO] [1797080725.830152770] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-8] [INFO] [1797080726.330101936] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[gz-1] [1;32m[Msg] [0m[1;32mWorld [[0m[1;32mcompetition[0m[1;32m] initialized with [[0m[1;32mcompetition_physics[0m[1;32m] physics profile.[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="pusher"]/link[@name="base_footprint"]/sensor[@name="camera"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="pusher"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Turquoise[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Orange[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Black[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Black[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gz-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/Black[0m[1;33m[0m
+[gz-1] libEGL warning: pci id for fd 52: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 54: 10de:28a0, driver (null)
+[gz-1] pci id for fd 55: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 52: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 54: 10de:28a0, driver (null)
+[gz-1] pci id for fd 55: 10de:28a0, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 52: 10de:28a0, driver (null)
+[gz-1] 
+[gz-1] [1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[planner_server-8] [INFO] [1797080726.830121378] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[parameter_bridge-3] [INFO] [1797080726.909115465] [simulation_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[amcl-7] [INFO] [1797080726.975098541] [amcl]: createLaserObject
+[planner_server-8] [INFO] [1797080727.330204830] [global_costmap.global_costmap]: start
+[planner_server-8] [INFO] [1797080727.330264122] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/pushing/global_cube_filter" topic for filter info...
+[planner_server-8] [INFO] [1797080727.581514870] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-8] [INFO] [1797080727.582798305] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797080727.686232739] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797080727.686265972] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-9] [INFO] [1797080727.686467002] [controller_server]: Activating
+[controller_server-9] [INFO] [1797080727.686499564] [local_costmap.local_costmap]: Activating
+[controller_server-9] [INFO] [1797080727.686507619] [local_costmap.local_costmap]: Checking transform
+[controller_server-9] [INFO] [1797080727.686640961] [local_costmap.local_costmap]: start
+[controller_server-9] [INFO] [1797080727.687451643] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/pushing/local_cube_filter" topic for filter info...
+[controller_server-9] [INFO] [1797080727.788246759] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-9] [INFO] [1797080727.788289280] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797080727.892231774] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797080727.892261751] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-10] [INFO] [1797080727.892443655] [behavior_server]: Activating
+[behavior_server-10] [INFO] [1797080727.892461739] [behavior_server]: Activating spin
+[behavior_server-10] [INFO] [1797080727.892468462] [behavior_server]: Activating backup
+[behavior_server-10] [INFO] [1797080727.892479543] [behavior_server]: Activating wait
+[behavior_server-10] [INFO] [1797080727.892487498] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-13] [INFO] [1797080727.996060784] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-13] [INFO] [1797080727.996094438] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1797080727.996283996] [bt_navigator]: Activating
+[bt_navigator-11] [INFO] [1797080728.006014756] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[planner_server-8] [INFO] [1797080728.090909929] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /pushing/global_cube_filter topic.
+[planner_server-8] [INFO] [1797080728.090944545] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/pushing/global_cube_mask" topic for filter mask...
+[controller_server-9] [INFO] [1797080728.091723587] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /pushing/local_cube_filter topic.
+[controller_server-9] [INFO] [1797080728.092057408] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/pushing/local_cube_mask" topic for filter mask...
+[planner_server-8] [INFO] [1797080728.101943331] [global_costmap.global_costmap]: KeepoutFilter: Received filter mask from /pushing/global_cube_mask topic.
+[controller_server-9] [INFO] [1797080728.103609881] [local_costmap.local_costmap]: KeepoutFilter: Received filter mask from /pushing/local_cube_mask topic.
+[lifecycle_manager-13] [INFO] [1797080728.109512967] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-13] [INFO] [1797080728.109550108] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-13] [INFO] [1797080728.109559606] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[planner_server-8] [WARN] [1797080728.603551721] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080728.604229351] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080728.626698546] [cube_mission]: {"phase":"READY","color":"","segment":0,"sim_time_s":1.7260000000000002,"wall_time_s":1797080728.6041288,"start_sim_s":null,"start_wall_monotonic_s":null,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080789.047942329] [cube_mission]: {"phase":"START","color":"","segment":0,"sim_time_s":62.016000000000005,"wall_time_s":1797080789.0473661,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080789.048381699] [cube_mission]: {"phase":"SEARCH","color":"","segment":0,"sim_time_s":62.016000000000005,"wall_time_s":1797080789.0480072,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[planner_server-8] [WARN] [1797080789.049649312] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080789.050367598] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080789.281156705] [cube_mission]: {"phase":"SEARCH","color":"","segment":0,"sim_time_s":62.248000000000005,"wall_time_s":1797080789.280611,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"reason":"survey","goal_world":[-2.43,-0.34,0.0]}
+[bt_navigator-11] [INFO] [1797080789.281988645] [bt_navigator]: Begin navigating from current location (0.00, -0.00) to (-0.03, 1.06)
+[controller_server-9] [INFO] [1797080789.302880375] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [WARN] [1797080789.302962330] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-9] [INFO] [1797080790.353090636] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080791.403089752] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080792.403089850] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080793.453078819] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080794.453081195] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080795.503074142] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080796.503076183] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080796.803111066] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080796.832409529] [bt_navigator]: Goal succeeded
+[planner_server-8] [WARN] [1797080797.644899077] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080797.645783947] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080797.873889770] [cube_mission]: {"phase":"SEARCH","color":"","segment":0,"sim_time_s":70.84,"wall_time_s":1797080797.8734188,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"reason":"survey","goal_world":[-2.4,1.08,0.0]}
+[bt_navigator-11] [INFO] [1797080797.874390205] [bt_navigator]: Begin navigating from current location (-0.03, 1.01) to (0.00, 2.48)
+[controller_server-9] [INFO] [1797080797.894825988] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080798.944930713] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080799.994928691] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080800.994940618] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080802.044941624] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080803.044932356] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080804.094931850] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080805.094937677] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080806.094929537] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080806.194948239] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080806.224589160] [bt_navigator]: Goal succeeded
+[cube_mission-15] [INFO] [1797080807.038092474] [cube_mission]: {"phase":"DETECT","color":"","segment":0,"sim_time_s":80.004,"wall_time_s":1797080807.0374327,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"observations":{"blue":[-1.5672879421676145,-1.1951583029153183],"green":[-1.5826966589181375,-0.00576064301088941],"red":[-1.5776710948562944,1.1991733369941109]}}
+[cube_mission-15] [INFO] [1797080807.038814898] [cube_mission]: {"phase":"PLAN","color":"blue","segment":1,"sim_time_s":80.004,"wall_time_s":1797080807.0381794,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"endpoint":[-1.59,-0.36],"obstacles":[[-1.5826966589181375,-0.00576064301088941],[-1.5776710948562944,1.1991733369941109]]}
+[planner_server-8] [WARN] [1797080807.043085407] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080807.043888633] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080807.267799528] [cube_mission]: {"phase":"SEARCH","color":"blue","segment":1,"sim_time_s":80.23400000000001,"wall_time_s":1797080807.2673469,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"reason":"aligned staging","goal_world":[-2.154646980907469,-1.65998644975931,0.0]}
+[bt_navigator-11] [INFO] [1797080807.268216946] [bt_navigator]: Begin navigating from current location (0.01, 2.43) to (0.25, -0.26)
+[controller_server-9] [INFO] [1797080807.288664906] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080808.338804717] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080809.388799861] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080810.388798379] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080811.438797624] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080812.438807691] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080813.488811178] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080814.488809279] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080815.538807951] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080816.538807663] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080817.588801199] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080818.038870130] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080818.068462488] [bt_navigator]: Goal succeeded
+[planner_server-8] [WARN] [1797080818.298197026] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080818.298793081] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080818.530283922] [cube_mission]: {"phase":"NAVIGATE_TO_PRE_PUSH","color":"blue","segment":1,"sim_time_s":91.49600000000001,"wall_time_s":1797080818.5293696,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"reason":"approach","goal_world":[-1.554646980907469,-1.65998644975931,0.0]}
+[bt_navigator-11] [INFO] [1797080818.543915013] [bt_navigator]: Begin navigating from current location (0.25, -0.22) to (0.85, -0.26)
+[controller_server-9] [INFO] [1797080818.564383034] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080819.614488046] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080820.664486844] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080821.264630586] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080821.294116670] [bt_navigator]: Goal succeeded
+[cube_mission-15] [INFO] [1797080821.523708708] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":1,"sim_time_s":94.486,"wall_time_s":1797080821.5228035,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080825.937991726] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":1,"sim_time_s":98.9,"wall_time_s":1797080825.9374876,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5780615638979232,-1.1826817268379146],"remaining":0.82276834524037}
+[cube_mission-15] [INFO] [1797080826.057545596] [cube_mission]: {"phase":"PUSH","color":"blue","segment":1,"sim_time_s":99.02000000000001,"wall_time_s":1797080826.0567312,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5789150029192485,-1.1827783040800703],"endpoint":[-1.59,-0.36]}
+[cube_mission-15] [INFO] [1797080827.709302418] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":1,"sim_time_s":100.67200000000001,"wall_time_s":1797080827.7084942,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.25787074414242295,"blind_m":0.24757474431062673}
+[cube_mission-15] [INFO] [1797080828.798962105] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":1,"sim_time_s":101.762,"wall_time_s":1797080828.7985191,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080828.799480042] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":1,"sim_time_s":101.762,"wall_time_s":1797080828.7990842,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5761076716264515,-0.9978307055644895],"progress":0.18488739322078027}
+[cube_mission-15] [INFO] [1797080828.799859398] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":1,"sim_time_s":101.762,"wall_time_s":1797080828.7995534,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5761076716264515,-0.9978307055644895],"remaining":0.6379819791722435}
+[cube_mission-15] [INFO] [1797080829.219773423] [cube_mission]: {"phase":"PUSH","color":"blue","segment":1,"sim_time_s":102.18,"wall_time_s":1797080829.2191741,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5749135277730502,-0.9998593170728748],"endpoint":[-1.59,-0.36]}
+[cube_mission-15] [INFO] [1797080831.211630211] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":1,"sim_time_s":104.17200000000001,"wall_time_s":1797080831.2111664,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.31964735768957564,"blind_m":0.24788468867133132}
+[cube_mission-15] [INFO] [1797080832.357779461] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":1,"sim_time_s":105.31800000000001,"wall_time_s":1797080832.3571706,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080832.358218128] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":1,"sim_time_s":105.31800000000001,"wall_time_s":1797080832.3579028,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5810631295319113,-0.8182567897163238],"progress":0.18169337728554957}
+[cube_mission-15] [INFO] [1797080832.358588026] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":1,"sim_time_s":105.31800000000001,"wall_time_s":1797080832.3582897,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5810631295319113,-0.8182567897163238],"remaining":0.45834392433507215}
+[cube_mission-15] [INFO] [1797080832.979926273] [cube_mission]: {"phase":"PUSH","color":"blue","segment":1,"sim_time_s":105.94000000000001,"wall_time_s":1797080832.9794805,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.579596946621422,-0.8161626989887717],"endpoint":[-1.59,-0.36]}
+[cube_mission-15] [INFO] [1797080835.191815588] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":1,"sim_time_s":108.152,"wall_time_s":1797080835.191176,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.35923146575297904,"blind_m":0.24788169396831722}
+[cube_mission-15] [INFO] [1797080836.311585081] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":1,"sim_time_s":109.272,"wall_time_s":1797080836.3111534,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080836.311966972] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":1,"sim_time_s":109.272,"wall_time_s":1797080836.3116627,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5890151177027545,-0.6063200228007374],"progress":0.2099864206775221}
+[cube_mission-15] [INFO] [1797080836.312318244] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":1,"sim_time_s":109.272,"wall_time_s":1797080836.31202,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5890151177027545,-0.6063200228007374],"remaining":0.2463219917621957}
+[cube_mission-15] [INFO] [1797080836.736489498] [cube_mission]: {"phase":"PUSH","color":"blue","segment":1,"sim_time_s":109.69600000000001,"wall_time_s":1797080836.735559,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5795225020018473,-0.6029512351758801],"endpoint":[-1.59,-0.36]}
+[cube_mission-15] [INFO] [1797080838.471635207] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":1,"sim_time_s":111.432,"wall_time_s":1797080838.4711533,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.2689578754776088,"blind_m":0.24788353985689615}
+[cube_mission-15] [INFO] [1797080839.811847320] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":1,"sim_time_s":112.772,"wall_time_s":1797080839.8111336,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080839.812545727] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":1,"sim_time_s":112.772,"wall_time_s":1797080839.8119652,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5866048485259587,-0.48524191370656533],"progress":0.11773669828836798}
+[cube_mission-15] [INFO] [1797080839.812894104] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":1,"sim_time_s":112.772,"wall_time_s":1797080839.8126006,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5866048485259587,-0.48524191370656533],"remaining":0.12528792440779937}
+[cube_mission-15] [INFO] [1797080840.229773349] [cube_mission]: {"phase":"PUSH","color":"blue","segment":1,"sim_time_s":113.19000000000001,"wall_time_s":1797080840.2292118,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.587372940691425,-0.4828149859215779],"endpoint":[-1.59,-0.36]}
+[cube_mission-15] [INFO] [1797080842.211839906] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":1,"sim_time_s":115.17200000000001,"wall_time_s":1797080842.2111943,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.3196552628764362,"blind_m":0.20719243937680637}
+[cube_mission-15] [INFO] [1797080843.374125351] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":1,"sim_time_s":116.33000000000001,"wall_time_s":1797080843.3731282,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080843.374570601] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":1,"sim_time_s":116.33000000000001,"wall_time_s":1797080843.3742514,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5919835584149988,-0.35067092043117154],"progress":0.13222047911517154}
+[cube_mission-15] [INFO] [1797080843.375057780] [cube_mission]: {"phase":"PLAN","color":"blue","segment":2,"sim_time_s":116.33000000000001,"wall_time_s":1797080843.3746977,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"endpoint":[-0.69,-0.37],"obstacles":[[-1.5826966589181375,-0.00576064301088941],[-1.5776710948562944,1.1991733369941109]]}
+[planner_server-8] [WARN] [1797080843.377496440] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080843.378097383] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080843.607228272] [cube_mission]: {"phase":"NAVIGATE_TO_PRE_PUSH","color":"blue","segment":2,"sim_time_s":116.56200000000001,"wall_time_s":1797080843.6066997,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"reason":"approach","goal_world":[-2.141857315140242,-0.33888738679866304,-0.021426245974773727]}
+[bt_navigator-11] [INFO] [1797080843.607881404] [bt_navigator]: Begin navigating from current location (0.79, 0.51) to (0.26, 1.06)
+[controller_server-9] [INFO] [1797080843.628241276] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080844.678357880] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080845.728348976] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080846.728351627] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080847.628380685] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080847.658093885] [bt_navigator]: Goal succeeded
+[cube_mission-15] [INFO] [1797080847.887699213] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":2,"sim_time_s":120.84200000000001,"wall_time_s":1797080847.8871348,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080852.370260468] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":2,"sim_time_s":125.32000000000001,"wall_time_s":1797080852.3698123,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.586955611086422,-0.3469462176817699],"remaining":0.8972518292757018}
+[cube_mission-15] [INFO] [1797080852.990920115] [cube_mission]: {"phase":"PUSH","color":"blue","segment":2,"sim_time_s":125.94000000000001,"wall_time_s":1797080852.9904215,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.5906553348118366,-0.34859134875226117],"endpoint":[-0.69,-0.37]}
+[cube_mission-15] [INFO] [1797080855.242284463] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":2,"sim_time_s":128.192,"wall_time_s":1797080855.241291,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.3662141243521575,"blind_m":0.24784467839040816}
+[cube_mission-15] [INFO] [1797080856.631763034] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":2,"sim_time_s":129.58200000000002,"wall_time_s":1797080856.6313217,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080856.632337598] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":2,"sim_time_s":129.58200000000002,"wall_time_s":1797080856.6318452,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.3806776672650753,-0.34892574948695376],"progress":0.20991693765917865}
+[cube_mission-15] [INFO] [1797080856.632769522] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":2,"sim_time_s":129.58200000000002,"wall_time_s":1797080856.6324487,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.3806776672650753,-0.34892574948695376],"remaining":0.6909991057110081}
+[cube_mission-15] [INFO] [1797080857.205756462] [cube_mission]: {"phase":"PUSH","color":"blue","segment":2,"sim_time_s":130.156,"wall_time_s":1797080857.2053115,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.3824912278225414,-0.3517354408107116],"endpoint":[-0.69,-0.37]}
+[cube_mission-15] [INFO] [1797080859.401776149] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":2,"sim_time_s":132.352,"wall_time_s":1797080859.4013152,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.35919361198935185,"blind_m":0.24785101407222326}
+[cube_mission-15] [INFO] [1797080860.545954572] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":2,"sim_time_s":133.496,"wall_time_s":1797080860.5452867,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080860.546453683] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":2,"sim_time_s":133.496,"wall_time_s":1797080860.5461016,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.211241233330189,-0.3559002996281837],"progress":0.17129735337560545}
+[cube_mission-15] [INFO] [1797080860.546825404] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":2,"sim_time_s":133.496,"wall_time_s":1797080860.546527,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.211241233330189,-0.3559002996281837],"remaining":0.5214318985966927}
+[cube_mission-15] [INFO] [1797080861.165881733] [cube_mission]: {"phase":"PUSH","color":"blue","segment":2,"sim_time_s":134.116,"wall_time_s":1797080861.1653783,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.2211356246629674,-0.34697533388057766],"endpoint":[-0.69,-0.37]}
+[cube_mission-15] [INFO] [1797080863.366671631] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":2,"sim_time_s":136.312,"wall_time_s":1797080863.3661792,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.3577169689438427,"blind_m":0.24784885634421844}
+[cube_mission-15] [INFO] [1797080864.781101194] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":2,"sim_time_s":137.722,"wall_time_s":1797080864.7806494,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080864.781634179] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":2,"sim_time_s":137.722,"wall_time_s":1797080864.7811897,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.010085682357443,-0.3436072696009662],"progress":0.21088169676683213}
+[cube_mission-15] [INFO] [1797080864.782028903] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":2,"sim_time_s":137.722,"wall_time_s":1797080864.7817051,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.010085682357443,-0.3436072696009662],"remaining":0.3211719481339333}
+[cube_mission-15] [INFO] [1797080865.531530195] [cube_mission]: {"phase":"PUSH","color":"blue","segment":2,"sim_time_s":138.472,"wall_time_s":1797080865.5307457,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-1.0188783032665445,-0.3391319019111618],"endpoint":[-0.69,-0.37]}
+[cube_mission-15] [INFO] [1797080867.731517135] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":2,"sim_time_s":140.672,"wall_time_s":1797080867.730576,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.35644493841303826,"blind_m":0.24773264192983813}
+[cube_mission-15] [INFO] [1797080868.871558304] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":2,"sim_time_s":141.812,"wall_time_s":1797080868.870557,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080868.872214160] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":2,"sim_time_s":141.812,"wall_time_s":1797080868.871749,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-0.8438394695814246,-0.34788588182813074],"progress":0.1751661883233933}
+[cube_mission-15] [INFO] [1797080868.872646435] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":2,"sim_time_s":141.812,"wall_time_s":1797080868.8722823,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-0.8438394695814246,-0.34788588182813074],"remaining":0.1554207728188658}
+[cube_mission-15] [INFO] [1797080869.694373789] [cube_mission]: {"phase":"PUSH","color":"blue","segment":2,"sim_time_s":142.63400000000001,"wall_time_s":1797080869.6939125,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-0.8431717828165404,-0.34572772537237695],"endpoint":[-0.69,-0.37]}
+[cube_mission-15] [INFO] [1797080871.611083714] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":2,"sim_time_s":144.55200000000002,"wall_time_s":1797080871.6106057,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"traveled_m":0.3034265797996173,"blind_m":0.22172000385677357}
+[cube_mission-15] [INFO] [1797080872.599364208] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":2,"sim_time_s":145.54000000000002,"wall_time_s":1797080872.5987475,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080872.599798437] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":2,"sim_time_s":145.54000000000002,"wall_time_s":1797080872.599462,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-0.6857497328498952,-0.3448275923906652],"progress":0.15569230921507815}
+[cube_mission-15] [INFO] [1797080872.600266439] [cube_mission]: {"phase":"PLAN","color":"blue","segment":3,"sim_time_s":145.54000000000002,"wall_time_s":1797080872.5999258,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"endpoint":[-0.62,-0.235],"obstacles":[[-1.5826966589181375,-0.00576064301088941],[-1.5776710948562944,1.1991733369941109]]}
+[planner_server-8] [WARN] [1797080872.602316093] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080872.603088630] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080872.831458196] [cube_mission]: {"phase":"NAVIGATE_TO_PRE_PUSH","color":"blue","segment":3,"sim_time_s":145.77200000000002,"wall_time_s":1797080872.8306005,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"reason":"approach","goal_world":[-0.9682583963258776,-0.8167267924970164,1.0313603813396217]}
+[bt_navigator-11] [INFO] [1797080872.832490813] [bt_navigator]: Begin navigating from current location (1.20, 1.01) to (1.43, 0.58)
+[controller_server-9] [INFO] [1797080872.853082736] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080873.903241186] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080874.953238844] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080875.953262397] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080876.153279920] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080876.182718017] [bt_navigator]: Goal succeeded
+[cube_mission-15] [INFO] [1797080876.412937546] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":3,"sim_time_s":149.35000000000002,"wall_time_s":1797080876.4120364,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[]}
+[cube_mission-15] [INFO] [1797080880.343843699] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":3,"sim_time_s":153.28,"wall_time_s":1797080880.3432086,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":0,"completed":[],"cube":[-0.6604268653584748,-0.36302970981236826],"remaining":0.1342607092091781}
+[cube_mission-15] [INFO] [1797080880.344691948] [cube_mission]: {"phase":"RECOVER","color":"blue","segment":3,"sim_time_s":153.282,"wall_time_s":1797080880.3443253,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cause":"Visual bearing incompatible with planned push line","attempt":1}
+[planner_server-8] [WARN] [1797080880.346520174] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080880.347139732] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080880.576932222] [cube_mission]: {"phase":"NAVIGATE_TO_PRE_PUSH","color":"blue","segment":3,"sim_time_s":153.514,"wall_time_s":1797080880.575899,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"reason":"approach","goal_world":[-0.8260358218292723,-0.8875043741543683,1.264942806372137]}
+[bt_navigator-11] [INFO] [1797080880.577596664] [bt_navigator]: Begin navigating from current location (1.41, 0.61) to (1.57, 0.51)
+[controller_server-9] [INFO] [1797080880.597951586] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080881.648090129] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080882.698099938] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080883.698087795] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080884.548123872] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080884.577890493] [bt_navigator]: Goal succeeded
+[cube_mission-15] [INFO] [1797080884.807304935] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":3,"sim_time_s":157.74200000000002,"wall_time_s":1797080884.8067586,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080889.087749240] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":3,"sim_time_s":162.02,"wall_time_s":1797080889.0873263,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.6435090323952681,-0.35861070285242125],"remaining":0.12582639017245686}
+[cube_mission-15] [INFO] [1797080889.762871593] [cube_mission]: {"phase":"PUSH","color":"blue","segment":3,"sim_time_s":162.692,"wall_time_s":1797080889.7622402,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.6434282740206376,-0.3542476265885248],"endpoint":[-0.62,-0.235]}
+[cube_mission-15] [INFO] [1797080891.502687555] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":3,"sim_time_s":164.43200000000002,"wall_time_s":1797080891.5020456,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.27488854983358685,"blind_m":0.16254181830292264}
+[cube_mission-15] [INFO] [1797080892.644633862] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":3,"sim_time_s":165.574,"wall_time_s":1797080892.644052,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080892.645077518] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":3,"sim_time_s":165.574,"wall_time_s":1797080892.644748,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.6722464937654018,-0.21500089964382352],"progress":0.1314104084470473}
+[cube_mission-15] [INFO] [1797080892.645515885] [cube_mission]: {"phase":"PLAN","color":"blue","segment":4,"sim_time_s":165.574,"wall_time_s":1797080892.6451976,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"endpoint":[2.33,-0.29],"obstacles":[[-1.5826966589181375,-0.00576064301088941],[-1.5776710948562944,1.1991733369941109]]}
+[planner_server-8] [WARN] [1797080892.651338429] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080892.651951314] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080892.876485279] [cube_mission]: {"phase":"NAVIGATE_TO_PRE_PUSH","color":"blue","segment":4,"sim_time_s":165.806,"wall_time_s":1797080892.8760414,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"reason":"approach","goal_world":[-1.1520967918183507,-0.20301376243362132,-0.02497579905145764]}
+[bt_navigator-11] [INFO] [1797080892.877258686] [bt_navigator]: Begin navigating from current location (1.56, 0.67) to (1.25, 1.20)
+[controller_server-9] [INFO] [1797080892.897588855] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080893.947713228] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080894.997699051] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080895.997706288] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080896.347764736] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080896.377508374] [bt_navigator]: Goal succeeded
+[cube_mission-15] [INFO] [1797080896.607412556] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":169.53400000000002,"wall_time_s":1797080896.6068215,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080900.858578136] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":173.78,"wall_time_s":1797080900.8580368,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.6479871741197634,-0.21230559993816112],"remaining":2.979000508395859}
+[cube_mission-15] [INFO] [1797080901.647978115] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":174.57000000000002,"wall_time_s":1797080901.6472814,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.653273930237783,-0.2172346797578384],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080903.589652926] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":176.512,"wall_time_s":1797080903.5892084,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.3083767331056004,"blind_m":0.24772657923924993}
+[cube_mission-15] [INFO] [1797080904.579656038] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":177.502,"wall_time_s":1797080904.5791998,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080904.632873537] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":177.554,"wall_time_s":1797080904.6324403,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.41929715207079354,-0.2265172853371813],"progress":0.23413928561907163}
+[cube_mission-15] [INFO] [1797080904.633276897] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":177.554,"wall_time_s":1797080904.6329396,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.41929715207079354,-0.2265172853371813],"remaining":2.7500299790085085}
+[cube_mission-15] [INFO] [1797080906.463714939] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":179.38600000000002,"wall_time_s":1797080906.4632404,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.4107783894781962,-0.2068730673621979],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080908.469687152] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":181.39200000000002,"wall_time_s":1797080908.4692469,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.32326525707923764,"blind_m":0.24781692517237047}
+[cube_mission-15] [INFO] [1797080909.442669668] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":182.36200000000002,"wall_time_s":1797080909.4420955,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080909.451416340] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":182.37,"wall_time_s":1797080909.450989,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.23937571840221805,-0.21320434071436423],"progress":0.17150314922611337}
+[cube_mission-15] [INFO] [1797080909.451832774] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":182.37,"wall_time_s":1797080909.4514828,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.23937571840221805,-0.21320434071436423],"remaining":2.570523128781383}
+[cube_mission-15] [INFO] [1797080910.240731908] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":183.16000000000003,"wall_time_s":1797080910.2401235,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.23522358405056254,-0.206932056213871],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080912.235203037] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":185.15200000000002,"wall_time_s":1797080912.2344313,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.3220984787514,"blind_m":0.24775804675205298}
+[cube_mission-15] [INFO] [1797080913.375225638] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":186.292,"wall_time_s":1797080913.374485,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080913.375793127] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":186.292,"wall_time_s":1797080913.3753474,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.05628859026127131,-0.21918633608828375],"progress":0.17922122487770994}
+[cube_mission-15] [INFO] [1797080913.376320671] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":186.292,"wall_time_s":1797080913.3758838,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.05628859026127131,-0.21918633608828375],"remaining":2.3873390649440074}
+[cube_mission-15] [INFO] [1797080913.993193848] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":186.91000000000003,"wall_time_s":1797080913.992482,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[-0.056511477494956,-0.2144388937643542],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080916.135306955] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":189.05200000000002,"wall_time_s":1797080916.1344607,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.3465884053764883,"blind_m":0.24782551138771614}
+[cube_mission-15] [INFO] [1797080917.127201114] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":190.042,"wall_time_s":1797080917.126774,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080917.178001401] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":190.092,"wall_time_s":1797080917.1775372,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.1356577602621618,-0.2193214742606524],"progress":0.192229507576908}
+[cube_mission-15] [INFO] [1797080917.178479061] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":190.092,"wall_time_s":1797080917.178097,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.1356577602621618,-0.2193214742606524],"remaining":2.195480202392716}
+[cube_mission-15] [INFO] [1797080917.957563279] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":190.872,"wall_time_s":1797080917.956925,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.13860682859772888,-0.20844188265067976],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080919.957724471] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":192.872,"wall_time_s":1797080919.9568279,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.31955461926758466,"blind_m":0.24780199013611298}
+[cube_mission-15] [INFO] [1797080921.035852297] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":193.95000000000002,"wall_time_s":1797080921.0350337,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080921.036292997] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":193.95000000000002,"wall_time_s":1797080921.0359657,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.3253127522539381,-0.20397656578450185],"progress":0.1864653993367231}
+[cube_mission-15] [INFO] [1797080921.036719671] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":193.95000000000002,"wall_time_s":1797080921.0363598,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.3253127522539381,-0.20397656578450185],"remaining":2.0065320811065814}
+[cube_mission-15] [INFO] [1797080922.115740149] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":195.02800000000002,"wall_time_s":1797080922.1151288,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.3231118264052477,-0.22313437207854614],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080924.119675625] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":197.032,"wall_time_s":1797080924.1190805,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.32435087158672626,"blind_m":0.24779087053674093}
+[cube_mission-15] [INFO] [1797080925.195817749] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":198.108,"wall_time_s":1797080925.1950767,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080925.196592238] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":198.108,"wall_time_s":1797080925.1959367,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.5209757215200521,-0.20488165339897924],"progress":0.19689945129785402}
+[cube_mission-15] [INFO] [1797080925.197003923] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":198.108,"wall_time_s":1797080925.1966574,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.5209757215200521,-0.20488165339897924],"remaining":1.8110256688015187}
+[cube_mission-15] [INFO] [1797080926.086397804] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":198.99800000000002,"wall_time_s":1797080926.0858727,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.5135841292443906,-0.18688497190900644],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080928.082575309] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":200.99200000000002,"wall_time_s":1797080928.0816352,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.31684654139576474,"blind_m":0.24770110123133232}
+[cube_mission-15] [INFO] [1797080929.224697735] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":202.13400000000001,"wall_time_s":1797080929.2237508,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080929.225174323] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":202.13400000000001,"wall_time_s":1797080929.2248337,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.7077180759393356,-0.19706755945410337],"progress":0.19439798890163093}
+[cube_mission-15] [INFO] [1797080929.225705374] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":202.13400000000001,"wall_time_s":1797080929.225242,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.7077180759393356,-0.19706755945410337],"remaining":1.6249415619153165}
+[cube_mission-15] [INFO] [1797080930.042378271] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":202.95200000000003,"wall_time_s":1797080930.0417187,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.7159177398329102,-0.18413089786122283],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080932.042146947] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":204.95200000000003,"wall_time_s":1797080932.041521,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.32205022670471967,"blind_m":0.2477118578975358}
+[cube_mission-15] [INFO] [1797080933.431905194] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":206.342,"wall_time_s":1797080933.4314559,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080933.432329433] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":206.342,"wall_time_s":1797080933.4319823,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.8810707799873843,-0.21228581317888362],"progress":0.1664929392422057}
+[cube_mission-15] [INFO] [1797080933.432706333] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":206.342,"wall_time_s":1797080933.432391,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.8810707799873843,-0.21228581317888362],"remaining":1.4510118467606095}
+[cube_mission-15] [INFO] [1797080934.200325210] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":207.11,"wall_time_s":1797080934.1995637,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.882969070629879,-0.20977919931635824],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080936.201844532] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":209.11200000000002,"wall_time_s":1797080936.201417,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.32058031558600086,"blind_m":0.24773985887126287}
+[cube_mission-15] [INFO] [1797080937.192029182] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":210.102,"wall_time_s":1797080937.1914644,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080937.192510879] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":210.102,"wall_time_s":1797080937.1921408,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.0097371417226655,-0.20450302512114127],"progress":0.12630353721302393}
+[cube_mission-15] [INFO] [1797080937.192880355] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":210.102,"wall_time_s":1797080937.192582,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.0097371417226655,-0.20450302512114127],"remaining":1.3230282490030487}
+[cube_mission-15] [INFO] [1797080938.158091129] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":211.068,"wall_time_s":1797080938.1576488,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[0.9982668644929453,-0.19224775023330753],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080940.166697379] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":213.072,"wall_time_s":1797080940.1659327,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.31950203007344474,"blind_m":0.24776231528086862}
+[cube_mission-15] [INFO] [1797080941.156720329] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":214.062,"wall_time_s":1797080941.1562927,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080941.157099554] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":214.062,"wall_time_s":1797080941.156797,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.2105084977502876,-0.19741409399670307],"progress":0.21213186668102374}
+[cube_mission-15] [INFO] [1797080941.157444303] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":214.062,"wall_time_s":1797080941.157151,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.2105084977502876,-0.19741409399670307],"remaining":1.1233135686885338}
+[cube_mission-15] [INFO] [1797080941.924784272] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":214.83,"wall_time_s":1797080941.923907,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.1958708869294927,-0.19475347038445],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080943.926883855] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":216.83200000000002,"wall_time_s":1797080943.9260862,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.32424895510634044,"blind_m":0.24770303333431404}
+[cube_mission-15] [INFO] [1797080945.071185250] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":217.97400000000002,"wall_time_s":1797080945.0703745,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080945.071801661] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":217.97400000000002,"wall_time_s":1797080945.07132,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.3992470907377572,-0.21341751696643407],"progress":0.20422254834281886}
+[cube_mission-15] [INFO] [1797080945.072138115] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":217.97400000000002,"wall_time_s":1797080945.0718527,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.3992470907377572,-0.21341751696643407],"remaining":0.9338982036644654}
+[cube_mission-15] [INFO] [1797080945.891213073] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":218.794,"wall_time_s":1797080945.8906293,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.4049639394695577,-0.19302201177529366],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080947.888981831] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":220.792,"wall_time_s":1797080947.888501,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.3231132842694541,"blind_m":0.247676827137762}
+[cube_mission-15] [INFO] [1797080949.279145846] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":222.18200000000002,"wall_time_s":1797080949.2784257,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080949.279639155] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":222.18200000000002,"wall_time_s":1797080949.2792745,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.5624491442722372,-0.20867119580701554],"progress":0.1582380877558118}
+[cube_mission-15] [INFO] [1797080949.280019341] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":222.18200000000002,"wall_time_s":1797080949.279717,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.5624491442722372,-0.20867119580701554],"remaining":0.7718475824409129}
+[cube_mission-15] [INFO] [1797080950.047258994] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":222.95000000000002,"wall_time_s":1797080950.046617,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.5675770455990343,-0.20052010592560698],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080952.308919099] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":225.21200000000002,"wall_time_s":1797080952.3083777,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.37014279391272864,"blind_m":0.24773263976698323}
+[cube_mission-15] [INFO] [1797080953.388439396] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":226.288,"wall_time_s":1797080953.387775,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080953.388975415] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":226.288,"wall_time_s":1797080953.3885732,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.7561810990677809,-0.20433071135679848],"progress":0.1879556507229677}
+[cube_mission-15] [INFO] [1797080953.389414412] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":226.288,"wall_time_s":1797080953.3890617,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.7561810990677809,-0.20433071135679848],"remaining":0.5801787294305887}
+[cube_mission-15] [INFO] [1797080954.273487871] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":227.174,"wall_time_s":1797080954.272988,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.7579147268857445,-0.1951082987610897],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080956.271467543] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":229.17200000000003,"wall_time_s":1797080956.2710211,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"traveled_m":0.3191513855697209,"blind_m":0.24743775336297866}
+[cube_mission-15] [INFO] [1797080957.349906063] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":230.25000000000003,"wall_time_s":1797080957.3493783,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[]}
+[cube_mission-15] [INFO] [1797080957.350304042] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":230.25000000000003,"wall_time_s":1797080957.3499908,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.9617827892727369,-0.2087686670494706],"progress":0.20365038484591752}
+[cube_mission-15] [INFO] [1797080957.350668799] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":230.25000000000003,"wall_time_s":1797080957.3503575,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":1,"completed":[],"cube":[1.9617827892727369,-0.2087686670494706],"remaining":0.3770708736148756}
+[cube_mission-15] [INFO] [1797080957.351514942] [cube_mission]: {"phase":"RECOVER","color":"blue","segment":4,"sim_time_s":230.252,"wall_time_s":1797080957.3511667,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"cause":"Visual bearing incompatible with planned push line","attempt":1}
+[planner_server-8] [WARN] [1797080957.353609016] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080957.354235506] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080957.582001046] [cube_mission]: {"phase":"NAVIGATE_TO_PRE_PUSH","color":"blue","segment":4,"sim_time_s":230.48200000000003,"wall_time_s":1797080957.58155,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"reason":"approach","goal_world":[1.4246968458306037,-0.09028369181263328,-0.21712930899938893]}
+[bt_navigator-11] [INFO] [1797080957.582528148] [bt_navigator]: Begin navigating from current location (3.81, 1.13) to (3.82, 1.31)
+[controller_server-9] [INFO] [1797080957.602849808] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080958.652987289] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080959.702969893] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080960.702966271] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080960.902984623] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080960.932730809] [bt_navigator]: Goal succeeded
+[cube_mission-15] [INFO] [1797080961.163638155] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":234.062,"wall_time_s":1797080961.1630018,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[]}
+[cube_mission-15] [INFO] [1797080964.864874799] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":237.76000000000002,"wall_time_s":1797080964.864309,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"cube":[1.9474694566029753,-0.21728142657599991],"remaining":0.38938105700257775}
+[cube_mission-15] [INFO] [1797080964.987571673] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":237.88400000000001,"wall_time_s":1797080964.9870987,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"cube":[1.9427478250743726,-0.21494273057423197],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080967.037694928] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":239.93200000000002,"wall_time_s":1797080967.03725,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"traveled_m":0.33076249634210564,"blind_m":0.2478983762745951}
+[cube_mission-15] [INFO] [1797080968.179689023] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":241.074,"wall_time_s":1797080968.1792564,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[]}
+[cube_mission-15] [INFO] [1797080968.180074589] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":241.074,"wall_time_s":1797080968.1797724,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"cube":[2.1200440602652404,-0.2121562543369404],"progress":0.17365661579296088}
+[cube_mission-15] [INFO] [1797080968.180536869] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":241.074,"wall_time_s":1797080968.1801283,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"cube":[2.1200440602652404,-0.2121562543369404],"remaining":0.22392218596816427}
+[cube_mission-15] [INFO] [1797080968.796568559] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":241.69000000000003,"wall_time_s":1797080968.7957718,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"cube":[2.120548232956073,-0.21558804656482122],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080970.795757904] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":243.69000000000003,"wall_time_s":1797080970.7953002,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"traveled_m":0.3286838938173329,"blind_m":0.24737331981496724}
+[cube_mission-15] [INFO] [1797080972.187723748] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":245.08200000000002,"wall_time_s":1797080972.1872988,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[]}
+[cube_mission-15] [INFO] [1797080972.188098564] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":245.08200000000002,"wall_time_s":1797080972.1878006,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"cube":[2.318149405479136,-0.20798375431541993],"progress":0.18263305666270324}
+[cube_mission-15] [INFO] [1797080972.188544824] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":245.08200000000002,"wall_time_s":1797080972.1881566,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":2,"completed":[],"cube":[2.318149405479136,-0.20798375431541993],"remaining":0.08286797419203228}
+[cube_mission-15] [INFO] [1797080972.191128278] [cube_mission]: {"phase":"RECOVER","color":"blue","segment":4,"sim_time_s":245.084,"wall_time_s":1797080972.189439,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cause":"Visual bearing incompatible with planned push line","attempt":2}
+[planner_server-8] [WARN] [1797080972.193408241] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080972.194101066] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080972.420298415] [cube_mission]: {"phase":"NAVIGATE_TO_PRE_PUSH","color":"blue","segment":4,"sim_time_s":245.31400000000002,"wall_time_s":1797080972.4194598,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"reason":"approach","goal_world":[2.2394962581079785,0.33636326956604756,-1.4272986369002083]}
+[bt_navigator-11] [INFO] [1797080972.421249285] [bt_navigator]: Begin navigating from current location (4.11, 1.22) to (4.64, 1.74)
+[controller_server-9] [INFO] [1797080972.441718696] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080973.491846964] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080974.541854610] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080975.541845541] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080976.591852437] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080976.592006227] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080976.631432087] [bt_navigator]: Goal succeeded
+[cube_mission-15] [INFO] [1797080976.864249900] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":249.75600000000003,"wall_time_s":1797080976.8638008,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[]}
+[cube_mission-15] [INFO] [1797080981.191195911] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":4,"sim_time_s":254.08,"wall_time_s":1797080981.190792,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.314787187143897,-0.2148818863324622],"remaining":0.07664307324190449}
+[cube_mission-15] [INFO] [1797080981.310719303] [cube_mission]: {"phase":"PUSH","color":"blue","segment":4,"sim_time_s":254.20000000000002,"wall_time_s":1797080981.3102047,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.331365309655322,-0.20723858132294426],"endpoint":[2.33,-0.29]}
+[cube_mission-15] [INFO] [1797080982.825216233] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":4,"sim_time_s":255.71200000000002,"wall_time_s":1797080982.8246489,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"traveled_m":0.22826464995936355,"blind_m":0.07769841536389441}
+[cube_mission-15] [INFO] [1797080983.815154314] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":4,"sim_time_s":256.702,"wall_time_s":1797080983.8146243,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[]}
+[cube_mission-15] [INFO] [1797080983.867416754] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":4,"sim_time_s":256.754,"wall_time_s":1797080983.8669739,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.339604972599291,-0.3329164739197008],"progress":0.12481277520997827}
+[cube_mission-15] [INFO] [1797080983.867847415] [cube_mission]: {"phase":"PLAN","color":"blue","segment":5,"sim_time_s":256.754,"wall_time_s":1797080983.8675284,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"endpoint":[2.35,-1.2],"obstacles":[[-1.5826966589181375,-0.00576064301088941],[-1.5776710948562944,1.1991733369941109]]}
+[planner_server-8] [WARN] [1797080983.869940606] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /pushing/global_cube_mask topic. Updating old filter mask.
+[controller_server-9] [WARN] [1797080983.871078107] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /pushing/local_cube_mask topic. Updating old filter mask.
+[cube_mission-15] [INFO] [1797080984.097141707] [cube_mission]: {"phase":"NAVIGATE_TO_PRE_PUSH","color":"blue","segment":5,"sim_time_s":256.98400000000004,"wall_time_s":1797080984.0967155,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"reason":"approach","goal_world":[2.3330117735723093,0.217044006230092,-1.558808405071209]}
+[bt_navigator-11] [INFO] [1797080984.097609407] [bt_navigator]: Begin navigating from current location (4.62, 1.59) to (4.73, 1.62)
+[controller_server-9] [INFO] [1797080984.118041964] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-9] [INFO] [1797080985.168176701] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080986.218177211] [controller_server]: Passing new path to controller.
+[controller_server-9] [INFO] [1797080986.868192380] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797080986.897829643] [bt_navigator]: Goal succeeded
+[cube_mission-15] [INFO] [1797080987.127074286] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":5,"sim_time_s":260.014,"wall_time_s":1797080987.1266334,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[]}
+[cube_mission-15] [INFO] [1797080990.818071877] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":5,"sim_time_s":263.7,"wall_time_s":1797080990.8175302,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.329579133847797,-0.3234854428658731],"remaining":0.876752405552697}
+[cube_mission-15] [INFO] [1797080990.938544413] [cube_mission]: {"phase":"PUSH","color":"blue","segment":5,"sim_time_s":263.822,"wall_time_s":1797080990.9379897,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.3299175792973474,-0.32438245900830487],"endpoint":[2.35,-1.2]}
+[cube_mission-15] [INFO] [1797080993.248548416] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":5,"sim_time_s":266.132,"wall_time_s":1797080993.2479577,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"traveled_m":0.3799673506224437,"blind_m":0.24789319053526854}
+[cube_mission-15] [INFO] [1797080994.678644006] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":5,"sim_time_s":267.562,"wall_time_s":1797080994.6780958,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[]}
+[cube_mission-15] [INFO] [1797080994.679115263] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":5,"sim_time_s":267.562,"wall_time_s":1797080994.6787255,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.334017719522081,-0.5445331462724277],"progress":0.22018646238344156}
+[cube_mission-15] [INFO] [1797080994.679541956] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":5,"sim_time_s":267.562,"wall_time_s":1797080994.6791782,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.334017719522081,-0.5445331462724277],"remaining":0.6556616731400406}
+[cube_mission-15] [INFO] [1797080994.943098510] [cube_mission]: {"phase":"PUSH","color":"blue","segment":5,"sim_time_s":267.826,"wall_time_s":1797080994.9423034,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.33434526731681,-0.5500330755082543],"endpoint":[2.35,-1.2]}
+[cube_mission-15] [INFO] [1797080997.412328618] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":5,"sim_time_s":270.29200000000003,"wall_time_s":1797080997.4115539,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"traveled_m":0.4095722618929546,"blind_m":0.24789797118837678}
+[cube_mission-15] [INFO] [1797080998.486047665] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":5,"sim_time_s":271.36600000000004,"wall_time_s":1797080998.485465,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[]}
+[cube_mission-15] [INFO] [1797080998.486519864] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":5,"sim_time_s":271.36600000000004,"wall_time_s":1797080998.4861732,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.343306344624938,-0.7448805841832249],"progress":0.19500804630904903}
+[cube_mission-15] [INFO] [1797080998.486891063] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":5,"sim_time_s":271.36600000000004,"wall_time_s":1797080998.4865947,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.343306344624938,-0.7448805841832249],"remaining":0.4551686365246212}
+[cube_mission-15] [INFO] [1797080998.909952929] [cube_mission]: {"phase":"PUSH","color":"blue","segment":5,"sim_time_s":271.79,"wall_time_s":1797080998.9094384,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.3403155499437704,-0.7475321913853569],"endpoint":[2.35,-1.2]}
+[cube_mission-15] [INFO] [1797081000.912593016] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":5,"sim_time_s":273.79200000000003,"wall_time_s":1797081000.9116528,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"traveled_m":0.3233546142364143,"blind_m":0.2478907441118675}
+[cube_mission-15] [INFO] [1797081002.247813285] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":5,"sim_time_s":275.12800000000004,"wall_time_s":1797081002.247366,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[]}
+[cube_mission-15] [INFO] [1797081002.248201716] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":5,"sim_time_s":275.12800000000004,"wall_time_s":1797081002.2478926,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.3496786811740242,-0.9274968484697292],"progress":0.18008288927692573}
+[cube_mission-15] [INFO] [1797081002.248544601] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":5,"sim_time_s":275.12800000000004,"wall_time_s":1797081002.248259,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.3496786811740242,-0.9274968484697292],"remaining":0.27250334096982665}
+[cube_mission-15] [INFO] [1797081002.869962980] [cube_mission]: {"phase":"PUSH","color":"blue","segment":5,"sim_time_s":275.75,"wall_time_s":1797081002.869484,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.3588231428926254,-0.9163849251121043],"endpoint":[2.35,-1.2]}
+[cube_mission-15] [INFO] [1797081004.872319475] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":5,"sim_time_s":277.752,"wall_time_s":1797081004.8713481,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"traveled_m":0.32222460091606214,"blind_m":0.2478741399449428}
+[cube_mission-15] [INFO] [1797081006.007818372] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":5,"sim_time_s":278.88800000000003,"wall_time_s":1797081006.0073478,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[]}
+[cube_mission-15] [INFO] [1797081006.008568995] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":5,"sim_time_s":278.88800000000003,"wall_time_s":1797081006.0079453,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.3455617624285012,-1.0643110955766675],"progress":0.147910430641872}
+[cube_mission-15] [INFO] [1797081006.009121595] [cube_mission]: {"phase":"ALIGN","color":"blue","segment":5,"sim_time_s":278.88800000000003,"wall_time_s":1797081006.0086613,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.3455617624285012,-1.0643110955766675],"remaining":0.13576146999920605}
+[cube_mission-15] [INFO] [1797081006.370130748] [cube_mission]: {"phase":"PUSH","color":"blue","segment":5,"sim_time_s":279.25,"wall_time_s":1797081006.369547,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.357896658946346,-1.0561275287687506],"endpoint":[2.35,-1.2]}
+[cube_mission-15] [INFO] [1797081008.152395144] [cube_mission]: {"phase":"RETREAT","color":"blue","segment":5,"sim_time_s":281.03200000000004,"wall_time_s":1797081008.1517491,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"traveled_m":0.28155208672958354,"blind_m":0.1960978118263372}
+[cube_mission-15] [INFO] [1797081009.313833580] [cube_mission]: {"phase":"REACQUIRE","color":"blue","segment":5,"sim_time_s":282.194,"wall_time_s":1797081009.313345,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[]}
+[cube_mission-15] [INFO] [1797081009.314233493] [cube_mission]: {"phase":"VERIFY","color":"blue","segment":5,"sim_time_s":282.194,"wall_time_s":1797081009.3139184,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":[],"cube":[2.3555913838517752,-1.1870057990388114],"progress":0.13073295204693786}
+[cube_mission-15] [INFO] [1797081009.314626683] [cube_mission]: {"phase":"NEXT_CUBE","color":"blue","segment":5,"sim_time_s":282.194,"wall_time_s":1797081009.3143425,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":["blue"],"verified_camera_center":[2.3555913838517752,-1.1870057990388114]}
+[cube_mission-15] [INFO] [1797081009.314909615] [cube_mission]: {"phase":"COMPLETE","color":"blue","segment":5,"sim_time_s":282.194,"wall_time_s":1797081009.3146427,"start_sim_s":62.016000000000005,"start_wall_monotonic_s":2387.566140218,"recoveries":3,"completed":["blue"]}
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[lifecycle_manager-13] [INFO] [1797081012.222855241] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-13] [INFO] [1797081012.222923559] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-13] [INFO] [1797081012.222954487] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[behavior_server-10] [INFO] [1797081012.222855060] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-10] [INFO] [1797081012.222922618] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-10] [INFO] [1797081012.222960028] [behavior_server]: Deactivating
+[behavior_server-10] [INFO] [1797081012.222979274] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[controller_server-9] [INFO] [1797081012.222860210] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-9] [INFO] [1797081012.222914021] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-9] [INFO] [1797081012.222960158] [controller_server]: Deactivating
+[controller_server-9] [INFO] [1797081012.222974245] [controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-9] [INFO] [1797081012.222989063] [local_costmap.local_costmap]: Deactivating
+[planner_server-8] [INFO] [1797081012.222857655] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-8] [INFO] [1797081012.222914081] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-8] [INFO] [1797081012.222960058] [planner_server]: Deactivating
+[planner_server-8] [INFO] [1797081012.222983813] [global_costmap.global_costmap]: Deactivating
+[map_server-6] [INFO] [1797081012.222861613] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-7] [INFO] [1797081012.222864568] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-7] [INFO] [1797081012.222919081] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-7] [INFO] [1797081012.222961761] [amcl]: Deactivating
+[amcl-7] [INFO] [1797081012.222977591] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[robot_state_publisher-2] [INFO] [1797081012.222958675] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [cube_mission-15]: sending signal 'SIGINT' to process[cube_mission-15]
+[INFO] [command_mux-14]: sending signal 'SIGINT' to process[command_mux-14]
+[INFO] [lifecycle_manager-13]: sending signal 'SIGINT' to process[lifecycle_manager-13]
+[INFO] [cube_vision-12]: sending signal 'SIGINT' to process[cube_vision-12]
+[INFO] [bt_navigator-11]: sending signal 'SIGINT' to process[bt_navigator-11]
+[INFO] [behavior_server-10]: sending signal 'SIGINT' to process[behavior_server-10]
+[INFO] [controller_server-9]: sending signal 'SIGINT' to process[controller_server-9]
+[INFO] [planner_server-8]: sending signal 'SIGINT' to process[planner_server-8]
+[INFO] [amcl-7]: sending signal 'SIGINT' to process[amcl-7]
+[INFO] [map_server-6]: sending signal 'SIGINT' to process[map_server-6]
+[INFO] [velocity_guard-4]: sending signal 'SIGINT' to process[velocity_guard-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[ERROR] [map_server-6]: process has died [pid 90, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_map_server/map_server --ros-args -r __node:=map_server --params-file /tmp/pushing-nav-bjvnj5ye.yaml --params-file /tmp/launch_params_p26c7qnr -r cmd_vel:=/pushing/nav_cmd'].
+[ERROR] [amcl-7]: process has died [pid 91, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_amcl/amcl --ros-args -r __node:=amcl --params-file /tmp/pushing-nav-bjvnj5ye.yaml --params-file /tmp/launch_params_lxt8u40r -r cmd_vel:=/pushing/nav_cmd'].
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1797081012.223183018] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-11] [INFO] [1797081012.224182559] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-11] [INFO] [1797081012.224237662] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-11] [INFO] [1797081012.224281695] [bt_navigator]: Deactivating
+[bt_navigator-11] [INFO] [1797081012.224298497] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[map_server-6] [INFO] [1797081012.222951251] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-6] [INFO] [1797081012.225038399] [map_server]: Deactivating
+[map_server-6] [INFO] [1797081012.225057405] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[cube_mission-15] Traceback (most recent call last):
+[cube_mission-15]   File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/cube_mission", line 549, in <module>
+[cube_mission-15]     main()
+[cube_mission-15]   File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/cube_mission", line 544, in main
+[cube_mission-15]     node.destroy_node()
+[cube_mission-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1958, in destroy_node
+[cube_mission-15]     self.destroy_subscription(self._subscriptions[0])
+[cube_mission-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1854, in destroy_subscription
+[cube_mission-15]     subscription.destroy()
+[cube_mission-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/subscription.py", line 101, in destroy
+[cube_mission-15]     self.handle.destroy_when_not_in_use()
+[cube_mission-15] KeyboardInterrupt
+[command_mux-14] Traceback (most recent call last):
+[command_mux-14]   File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux", line 62, in <module>
+[command_mux-14]     main()
+[command_mux-14]   File "/project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux", line 57, in main
+[command_mux-14]     node.destroy_node()
+[command_mux-14]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1962, in destroy_node
+[amcl-7] [INFO] [1797081012.233223624] [amcl]: Cleaning up
+[behavior_server-10] [INFO] [1797081012.233334222] [behavior_server]: Cleaning up
+[command_mux-14]     self.destroy_service(self._services[0])
+[command_mux-14]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1886, in destroy_service
+[command_mux-14]     service.destroy()
+[command_mux-14]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/service.py", line 123, in destroy
+[command_mux-14]     self.__service.destroy_when_not_in_use()
+[command_mux-14] KeyboardInterrupt
+[bt_navigator-11] [INFO] [1797081012.234593732] [bt_navigator]: Cleaning up
+[map_server-6] [INFO] [1797081012.235304380] [map_server]: Cleaning up
+[map_server-6] [INFO] [1797081012.235515016] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[behavior_server-10] [INFO] [1797081012.235485791] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[map_server-6] [INFO] [1797081012.238230777] [map_server]: Destroying
+[amcl-7] [INFO] [1797081012.239842962] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[ERROR] [robot_state_publisher-2]: process has died [pid 86, exit code -2, cmd '/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args --params-file /tmp/launch_params_24072vs1 --params-file /tmp/launch_params_53v9_gdm'].
+[behavior_server-10] [INFO] [1797081012.245013242] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-10] [INFO] [1797081012.247448325] [behavior_server]: Destroying
+[ERROR] [cube_vision-12]: process has died [pid 96, exit code -2, cmd '/project/ros2_ws/install/pushing_perception/lib/pushing_perception/cube_vision --ros-args --params-file /tmp/launch_params_vml5a1_g'].
+[amcl-7] [INFO] [1797081012.249770465] [amcl]: Destroying
+[bt_navigator-11] [INFO] [1797081012.253855383] [bt_navigator]: Completed Cleaning up
+[bt_navigator-11] [INFO] [1797081012.253987391] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[bt_navigator-11] [INFO] [1797081012.254299579] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-11] [INFO] [1797081012.256949386] [bt_navigator]: Destroying
+[parameter_bridge-3] [INFO] [1797081012.261754529] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [velocity_guard-4]: process has died [pid 88, exit code -2, cmd '/project/ros2_ws/install/pushing_simulation/lib/pushing_simulation/velocity_guard --ros-args --params-file /tmp/launch_params_xs1gp44i'].
+[controller_server-9] [INFO] [1797081012.270975232] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-9] [INFO] [1797081012.281155131] [controller_server]: Cleaning up
+[controller_server-9] [INFO] [1797081012.281182442] [controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-9] [INFO] [1797081012.281231044] [local_costmap.local_costmap]: Cleaning up
+[ERROR] [command_mux-14]: process has died [pid 100, exit code -2, cmd '/project/ros2_ws/install/pushing_mission/lib/pushing_mission/command_mux --ros-args --params-file /tmp/launch_params_4iqp8_q0'].
+[controller_server-9] [INFO] [1797081012.286788253] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-9] [INFO] [1797081012.287524759] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-9] [INFO] [1797081012.288962875] [local_costmap.local_costmap]: Destroying
+[controller_server-9] [INFO] [1797081012.291349447] [controller_server]: Destroying
+[lifecycle_manager-13] [INFO] [1797081012.293570406] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-13] [INFO] [1797081012.293706993] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[ERROR] [cube_mission-15]: process has died [pid 101, exit code -2, cmd '/project/ros2_ws/install/pushing_mission/lib/pushing_mission/cube_mission --ros-args --params-file /tmp/launch_params_27otyzvy'].
+[planner_server-8] [INFO] [1797081012.330443972] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-8] [INFO] [1797081012.330489749] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-8] [INFO] [1797081012.340621196] [planner_server]: Cleaning up
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 87]
+[planner_server-8] [INFO] [1797081012.342923409] [global_costmap.global_costmap]: Cleaning up
+[planner_server-8] [INFO] [1797081012.343775542] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-8] [INFO] [1797081012.343858839] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[planner_server-8] [INFO] [1797081012.346746614] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-8] [INFO] [1797081012.347378293] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-8] [INFO] [1797081012.348070926] [global_costmap.global_costmap]: Destroying
+[planner_server-8] [INFO] [1797081012.350383459] [planner_server]: Destroying
+[gz-1] [1;32m[Msg] [0m[1;32mDiffDrive subscribing to twist messages on [[0m[1;32m/model/pusher/cmd_vel[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing scene information on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mscene/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing graph information on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mscene/graph[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing full state on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mstate[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing full state (async) on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mstate_async[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing scene information on [[0m[1;32m/world/competition/scene/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing entity deletions on [[0m[1;32m/world/competition/scene/deletion[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing state changes on [[0m[1;32m/world/competition/state[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing pose messages on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mpose/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing dynamic pose messages on [[0m[1;32m/world/competition[0m[1;32m/[0m[1;32mdynamic_pose/info[0m[1;32m][0m[1;32m[0m
+[INFO] [behavior_server-10]: process has finished cleanly [pid 94]
+[INFO] [bt_navigator-11]: process has finished cleanly [pid 95]
+[INFO] [lifecycle_manager-13]: process has finished cleanly [pid 97]
+[INFO] [gz-1]: process has finished cleanly [pid 85]
+[INFO] [controller_server-9]: process has finished cleanly [pid 93]
+[INFO] [planner_server-8]: process has finished cleanly [pid 92]

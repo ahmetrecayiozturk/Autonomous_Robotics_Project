@@ -1,0 +1,6 @@
+Started UTC 2026-12-12T13:54:36+00:00
+Command bash -c $'\nscripts/project exec python3 -c "\nimport time\nimport rclpy\nfrom visualization_msgs.msg import MarkerArray\nrclpy.init()\nnode = rclpy.create_node(\\"capture_live_map_marker\\")\nfound = []\ndef observe(msg):\n    if any(m.ns == \\"cube estimate\\" and m.id == 2 and m.pose.position.x > 3.5 for m in msg.markers):\n        found.append(True)\nnode.create_subscription(MarkerArray, \\"/pushing/cube_markers\\", observe, 10)\ndeadline = time.monotonic() + 12\nwhile not found and time.monotonic() < deadline:\n    rclpy.spin_once(node, timeout_sec=.025)\nnode.destroy_node()\nrclpy.shutdown()\nassert found\nprint(\\"Live blue cube marker received\\")\n" &&\nscripts/private-display exec scripts/capture-window ".*competition\\\\.rviz.* - RViz" artifacts/screenshots/m08-official-gui-01-live-cube-marker.png\n' 
+Live blue cube marker received
+Captured /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/rviz/competition.rviz* - RViz at 1100x850 to artifacts/screenshots/m08-official-gui-01-live-cube-marker.png
+Finished UTC 2026-12-12T13:54:40+00:00
+Exit 0

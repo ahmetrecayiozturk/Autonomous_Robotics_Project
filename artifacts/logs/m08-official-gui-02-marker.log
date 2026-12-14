@@ -1,0 +1,5 @@
+Started UTC 2026-12-12T20:55:44+00:00
+Command scripts/project exec python3 .runtime/verify-camera-marker.py 
+RViz subscribed, blue marker frame map, XY (0.804, 0.202)
+Finished UTC 2026-12-12T20:55:48+00:00
+Exit 0

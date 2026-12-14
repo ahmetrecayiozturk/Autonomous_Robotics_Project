@@ -1,0 +1,8 @@
+Started UTC 2026-12-13T13:19:07+00:00
+Command scripts/project exec-running python3 tests/control_runtime.py 
+Nav ownership ignored simultaneous push commands and clamped both axes.
+Push ownership ignored simultaneous Nav2 commands.
+Stale push data stopped the outgoing drive while Nav2 data was arriving.
+Invalid command values and a lost ownership heartbeat produced zero drive.
+Finished UTC 2026-12-13T13:19:12+00:00
+Exit 0

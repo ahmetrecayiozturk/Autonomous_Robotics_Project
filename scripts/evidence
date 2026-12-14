@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -uo pipefail
+cd "$(dirname "$(realpath "$0")")/.."
+name=${1:?log basename required}
+shift
+{
+    printf 'Started UTC %s\nCommand ' "$(date -u --iso-8601=seconds)"
+    printf '%q ' "$@"
+    printf '\n'
+    "$@"
+    result=$?
+    printf 'Finished UTC %s\nExit %s\n' "$(date -u --iso-8601=seconds)" "$result"
+    exit "$result"
+} 2>&1 | tee "artifacts/logs/$name.log"

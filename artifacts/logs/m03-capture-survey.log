@@ -1,0 +1,6 @@
+Started UTC 2026-12-09T16:12:50+00:00
+Command bash -c set\ -e\;\ timeout\ 45\ bash\ -c\ \'until\ grep\ -q\ \"Waypoint\ 07/18\ reached\"\ artifacts/logs/m03-survey.log\;\ do\ sleep\ 0.2\;\ done\'\;\ scripts/capture-window\ \".\*competition\\.rviz.\*\ -\ RViz\"\ artifacts/screenshots/m03-rviz-mapping.png\;\ scripts/capture-window\ \"Gazebo\ Sim\"\ artifacts/screenshots/m03-gazebo-mapping.png 
+Captured /project/ros2_ws/install/pushing_navigation/share/pushing_navigation/rviz/competition.rviz* - RViz at 1250x850 to artifacts/screenshots/m03-rviz-mapping.png
+Captured Gazebo Sim at 1200x1000 to artifacts/screenshots/m03-gazebo-mapping.png
+Finished UTC 2026-12-09T16:12:50+00:00
+Exit 0

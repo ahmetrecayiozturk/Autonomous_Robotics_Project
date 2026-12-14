@@ -1,0 +1,19 @@
+Started UTC 2026-12-12T21:12:43+00:00
+Command scripts/project exec python3 tests/perception_runtime.py --prefix m08-regression-verified 
+official_start: expected ['blue'], observed ['blue'], samples 2
+between_blue_and_green: expected ['blue', 'green'], observed ['blue', 'green'], samples 10
+blue_mid_range: expected ['blue'], observed ['blue'], samples 8
+green_front: expected ['green'], observed ['green'], samples 8
+red_oblique: expected ['red'], observed ['red'], samples 5
+red_front: expected ['red'], observed ['red'], samples 5
+red_near: expected ['red'], observed ['red'], samples 7
+retreat_north: expected [], observed ['green'], samples 6
+west_staging: expected ['green'], observed ['green'], samples 4
+green_floor_mark: expected [], observed [], samples 0
+red_floor_mark: expected [], observed [], samples 0
+blue_floor_mark: expected [], observed [], samples 0
+red: {'count': 17, 'median_map_error_m': 0.022640226627888026, 'p95_map_error_m': 0.031334232082898685, 'max_map_error_m': 0.031334232082898685, 'median_base_error_m': 0.006933702477093834, 'range_m': [0.5837134440462474, 1.065816031725874]}
+green: {'count': 23, 'median_map_error_m': 0.03276773622224486, 'p95_map_error_m': 0.04171974981664934, 'max_map_error_m': 0.05155507483665164, 'median_base_error_m': 0.00731531050447304, 'range_m': [0.8932269237152668, 1.4260771548179687]}
+blue: {'count': 15, 'median_map_error_m': 0.045711313327659465, 'p95_map_error_m': 0.04727112386966038, 'max_map_error_m': 0.04915826132340759, 'median_base_error_m': 0.028419981544268932, 'range_m': [0.8246211251235418, 1.5815822682229255]}
+Finished UTC 2026-12-12T21:14:16+00:00
+Exit 0

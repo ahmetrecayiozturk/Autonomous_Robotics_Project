@@ -1,0 +1,16 @@
+Started UTC 2026-12-09T16:12:40+00:00
+Command scripts/project exec bash -c gz\ sdf\ --versions\;\ gz\ topic\ --version\;\ dpkg-query\ -W\ ros-jazzy-rmw-fastrtps-cpp\ ros-jazzy-navigation2\ ros-jazzy-nav2-navfn-planner\ ros-jazzy-nav2-regulated-pure-pursuit-controller\ ros-jazzy-nav2-behaviors\ ros-jazzy-nav2-lifecycle-manager\ ros-jazzy-nav2-bt-navigator\;\ grep\ -E\ \"GL_VENDOR\ =\|GL_RENDERER\ =\|GL_VERSION\ =\"\ \"\$HOME/.gz/rendering/ogre2.log\" 
+14.9.0
+13.6.0
+ros-jazzy-nav2-behaviors	1.3.13-1noble.20260921.031747
+ros-jazzy-nav2-bt-navigator	1.3.13-1noble.20260921.031756
+ros-jazzy-nav2-lifecycle-manager	1.3.13-1noble.20260921.025008
+ros-jazzy-nav2-navfn-planner	1.3.13-1noble.20260921.031752
+ros-jazzy-nav2-regulated-pure-pursuit-controller	1.3.13-1noble.20260921.031808
+ros-jazzy-navigation2	1.3.13-1noble.20260921.033624
+ros-jazzy-rmw-fastrtps-cpp	8.4.4-1noble.20260911.100940
+16:12:00: GL_VERSION = 4.5.0 NVIDIA 580.196.07
+16:12:00: GL_VENDOR = NVIDIA Corporation
+16:12:00: GL_RENDERER = NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+Finished UTC 2026-12-09T16:12:41+00:00
+Exit 0

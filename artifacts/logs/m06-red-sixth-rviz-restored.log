@@ -1,0 +1,11 @@
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-ubuntu'
+[INFO] [1797079961.546403508] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1797079961.546465974] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[INFO] [1797079961.576419691] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1797079962.016039781] [rviz2]: Trying to create a map of size 202 x 136 using 1 swatches
+[ERROR] [1797079962.045133925] [rviz2]: rviz/glsl120/indexed_8bit_image.vert
+rviz/glsl120/indexed_8bit_image.frag
+ GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1797079971.817704584] [rviz]: Message Filter dropping message: frame 'odom' at time 66.780 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1797079972.013997782] [rviz]: Message Filter dropping message: frame 'lidar_link' at time 66.650 for reason 'the timestamp on the message is earlier than all the data in the transform cache'

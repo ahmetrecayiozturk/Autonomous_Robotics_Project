@@ -1,0 +1,1 @@
+"""Calibrated RGB cube perception."""

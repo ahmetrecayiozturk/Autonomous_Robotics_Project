@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$(realpath "$0")")/.."
+start() {
+    local tag=$1 mode=$2
+    shift 2
+    env -u DISPLAY -u XAUTHORITY PUSHING_LAUNCH_LOG="artifacts/logs/m08-regression-$tag-simulation.log" \
+        scripts/project start "$mode" "$@"
+}
+trap 'scripts/project stop' EXIT
+start arena arena
+scripts/evidence m08-regression-arena scripts/project validate m01
+scripts/project stop
+
+start robot simulation
+scripts/evidence m08-regression-robot scripts/project validate m02 --prefix m08-regression
+scripts/project stop
+
+start mapping mapping
+scripts/evidence m08-regression-survey scripts/project explore --trajectory artifacts/results/m08-regression-survey.csv
+scripts/evidence m08-regression-map-save scripts/project save-map artifacts/results/m08-regression-map
+scripts/evidence m08-regression-map-grid scripts/project exec python3 tests/mapping_runtime.py \
+    --map artifacts/results/m08-regression-map.yaml
+scripts/evidence m08-regression-map-quality scripts/project exec python3 tests/check_map.py \
+    artifacts/results/m08-regression-map.yaml --result artifacts/results/m08-regression-map.json
+scripts/project stop
+
+start navigation navigation
+scripts/evidence m08-regression-nav scripts/project validate m04 --prefix m08-regression
+scripts/project stop
+
+start vision navigation vision:=true
+scripts/evidence m08-regression-vision scripts/project exec python3 tests/perception_runtime.py --prefix m08-regression

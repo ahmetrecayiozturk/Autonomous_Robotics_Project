@@ -1,0 +1,6 @@
+cut_start_s,cut_end_s,phase,source
+0,15,Mapping survey in Gazebo,artifacts/screenshots/m03-gazebo-mapping.png
+15,32,SLAM Toolbox in RViz,artifacts/screenshots/m03-rviz-mapping.png
+32,47,Autonomous Nav2 traversal,artifacts/screenshots/m04-rviz-traverse.png
+47,60,Gazebo verification of navigation,artifacts/screenshots/m04-gazebo-traverse.png
+60,512.7,Continuous official mission,artifacts/videos/m08-official-gui-05.mp4

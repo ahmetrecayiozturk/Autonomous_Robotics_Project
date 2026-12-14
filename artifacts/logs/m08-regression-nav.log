@@ -1,0 +1,21 @@
+Started UTC 2026-12-12T21:08:07+00:00
+Command scripts/project validate m04 --prefix m08-regression 
+AMCL initialized at the official start. Position error 0.000 m. /cmd_vel publishers: behavior_server, controller_server
+Goal 01 accepted: west staging at (-2.35, -0.39, 0.00)
+Goal 01: status 4, code 0, 6.21 sim s, truth error 0.102 m / 0.099 rad, recoveries 0
+Goal 02 accepted: across both openings at (2.32, -0.34, 0.00)
+Goal 02: status 4, code 0, 12.41 sim s, truth error 0.079 m / 0.118 rad, recoveries 0
+Goal 03 accepted: red target area at (2.35, 1.18, 1.57)
+Goal 03: status 4, code 0, 5.85 sim s, truth error 0.094 m / 0.123 rad, recoveries 0
+Goal 04 accepted: back across both openings at (-1.13, -0.43, 3.14)
+Goal 04: status 4, code 0, 13.34 sim s, truth error 0.079 m / 0.085 rad, recoveries 0
+Goal 05 accepted: west staging return at (-2.35, -0.39, -1.57)
+Goal 05: status 4, code 0, 5.40 sim s, truth error 0.073 m / 0.074 rad, recoveries 0
+Goal 06 accepted: official start at (-2.40, -1.40, 0.00)
+Goal 06: status 4, code 0, 5.14 sim s, truth error 0.078 m / 0.076 rad, recoveries 0
+Minimum physical wall clearance 0.243 m. Maximum TF position error 0.038 m. Maximum chassis tilt 0.000 rad.
+Opening x=-0.35: crossed outbound at y=-0.135 m, return at y=-0.122 m
+Opening x=0.90: crossed outbound at y=-0.254 m, return at y=-0.254 m
+Published 52 paths, recorded 605 physical samples, peak speed 0.420 m/s and yaw rate 1.050 rad/s.
+Finished UTC 2026-12-12T21:09:00+00:00
+Exit 0

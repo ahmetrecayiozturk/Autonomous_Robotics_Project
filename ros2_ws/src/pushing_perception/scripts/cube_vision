@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Publish camera-derived cube positions, a debug image, and RViz markers."""
+
+from dataclasses import dataclass
+import math
+
+import cv2
+from cv_bridge import CvBridge, CvBridgeError
+import numpy as np
+import rclpy
+from geometry_msgs.msg import Point
+from rclpy.duration import Duration
+from rclpy.node import Node
+from rclpy.qos import qos_profile_sensor_data
+from rclpy.time import Time
+from scipy.spatial.transform import Rotation
+from sensor_msgs.msg import CameraInfo, Image
+from tf2_ros import Buffer, TransformException, TransformListener
+from visualization_msgs.msg import Marker, MarkerArray
+
+from pushing_perception.msg import CubeObservation
+from pushing_perception_core.vision import COLORS, Projector, find_cubes
+
+
+def xyz(point):
+    return np.array([point.x, point.y, point.z])
+
+
+def matrix(q):
+    return Rotation.from_quat([q.x, q.y, q.z, q.w]).as_matrix()
+
+
+def point(vector):
+    return Point(x=float(vector[0]), y=float(vector[1]), z=float(vector[2]))
+
+
+@dataclass
+class Track:
+    time: float
+    position: np.ndarray
+    samples: int
+
+
+class CubeVision(Node):
+    def __init__(self):
+        super().__init__('cube_vision')
+        self.tf = Buffer()
+        self.listener = TransformListener(self.tf, self)
+        self.bridge = CvBridge()
+        self.calibration = None
+        self.camera_pose = None
+        self.last_stamp = -1.
+        self.tracks = {}
+        self.create_subscription(CameraInfo, '/camera/camera_info', self.calibrate, qos_profile_sensor_data)
+        self.create_subscription(Image, '/camera/image_raw', self.process, qos_profile_sensor_data)
+        self.observations = self.create_publisher(CubeObservation, '/pushing/cube_observation', 20)
+        self.debug = self.create_publisher(Image, '/pushing/camera/debug', qos_profile_sensor_data)
+        self.markers = self.create_publisher(MarkerArray, '/pushing/cube_markers', 10)
+
+    def calibrate(self, info):
+        k = np.array(info.k).reshape(3, 3)
+        if info.header.frame_id == 'camera_optical_frame' and np.isfinite(k).all() and min(k[0, 0], k[1, 1]) > 0:
+            self.calibration = (k, np.array(info.d), info.width, info.height)
+
+    def process(self, message):
+        if self.calibration is None or message.header.frame_id != 'camera_optical_frame':
+            return
+        stamp = Time.from_msg(message.header.stamp)
+        timestamp = stamp.nanoseconds / 1e9
+        age = (self.get_clock().now() - stamp).nanoseconds / 1e9
+        if timestamp <= self.last_stamp or not -.10 <= age < .40:
+            return
+        k, d, width, height = self.calibration
+        if (message.width, message.height) != (width, height):
+            return
+        try:
+            if self.camera_pose is None:
+                self.camera_pose = self.tf.lookup_transform('base_footprint', message.header.frame_id, Time()).transform
+            world = self.tf.lookup_transform('map', 'base_footprint', stamp).transform
+            frame = self.bridge.imgmsg_to_cv2(message, desired_encoding='bgr8')
+        except (TransformException, CvBridgeError):
+            return
+        self.last_stamp = timestamp
+        if np.any(np.abs(d) > 1e-9):
+            frame = cv2.undistort(frame, k, d)
+        projector = Projector(k, xyz(self.camera_pose.translation), matrix(self.camera_pose.rotation))
+        world_rotation = matrix(world.rotation)
+        markers = MarkerArray()
+        draw = self.debug.get_subscription_count() > 0
+        if draw:
+            frame = frame.copy()
+        for detection in find_cubes(frame, projector):
+            color = detection.color
+            position = world_rotation @ detection.base + xyz(world.translation)
+            previous = self.tracks.get(color)
+            if previous and timestamp - previous.time < .35 and np.linalg.norm(position - previous.position) < .16:
+                samples = min(previous.samples + 1, 10)
+                position = .78 * position + .22 * previous.position
+            else:
+                samples = 1
+            self.tracks[color] = Track(timestamp, position, samples)
+            if samples < 2 or detection.confidence < .55:
+                continue
+            obs = CubeObservation()
+            obs.header = message.header
+            obs.header.frame_id = 'map'
+            obs.color = color
+            obs.position = point(position)
+            obs.base_position = point(detection.base)
+            obs.confidence = detection.confidence
+            obs.yaw = math.atan2(world_rotation[1, 0], world_rotation[0, 0]) + detection.heading
+            self.observations.publish(obs)
+            marker = Marker()
+            marker.header = obs.header
+            marker.ns, marker.id = 'cube estimate', list(COLORS).index(color)
+            marker.type, marker.action = Marker.CUBE, Marker.ADD
+            marker.pose.position = obs.position
+            marker.pose.orientation.z, marker.pose.orientation.w = math.sin(obs.yaw / 2), math.cos(obs.yaw / 2)
+            marker.scale.x = marker.scale.y = marker.scale.z = .18
+            b, g, r = COLORS[color]
+            marker.color.r, marker.color.g, marker.color.b = r / 255, g / 255, b / 255
+            marker.color.a = .70
+            marker.lifetime = Duration(seconds=.5).to_msg()
+            markers.markers.append(marker)
+            if draw:
+                cv2.drawContours(frame, [detection.contour], -1, COLORS[color], 2)
+                x, y, _, _ = cv2.boundingRect(detection.contour)
+                label = f'{color}  {detection.base[0]:.2f}m  {obs.confidence:.2f}'
+                cv2.putText(frame, label, (x, max(18, y - 5)), cv2.FONT_HERSHEY_SIMPLEX, .52, COLORS[color], 2)
+        if markers.markers:
+            self.markers.publish(markers)
+        if draw:
+            out = self.bridge.cv2_to_imgmsg(frame, 'bgr8')
+            out.header.stamp = stamp.to_msg()
+            out.header.frame_id = 'camera_optical_frame'
+            self.debug.publish(out)
+
+
+def main():
+    cv2.setNumThreads(1)
+    rclpy.init()
+    node = CubeVision()
+    try:
+        rclpy.spin(node)
+    except (KeyboardInterrupt, rclpy.executors.ExternalShutdownException):
+        pass
+    finally:
+        node.destroy_node()
+        rclpy.try_shutdown()
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,26 @@
+Started UTC 2026-12-12T13:13:46+00:00
+Command scripts/project exec bash -c $'\nset -e\npython3 tests/test_arena.py\npython3 tests/test_robot.py\npython3 tests/test_scoring.py\npython3 -m py_compile ros2_ws/src/pushing_mission/scripts/cube_mission ros2_ws/src/pushing_mission/pushing_mission_core/arena.py tests/competition_runtime.py\n' 
+test_boundary_faces_and_ground_height (__main__.ArenaTest.test_boundary_faces_and_ground_height) ... ok
+test_cubes_targets_and_start (__main__.ArenaTest.test_cubes_targets_and_start) ... ok
+test_inner_wall_endpoints (__main__.ArenaTest.test_inner_wall_endpoints) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+test_dimensions_and_pusher (__main__.RobotModelTest.test_dimensions_and_pusher) ... ok
+test_drive_and_scan_plane (__main__.RobotModelTest.test_drive_and_scan_plane) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.059s
+
+OK
+test_matching_target_and_entire_cube (__main__.ScoringTest.test_matching_target_and_entire_cube) ... ok
+test_orientation_changes_edge_outcome (__main__.ScoringTest.test_orientation_changes_edge_outcome) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+Finished UTC 2026-12-12T13:13:47+00:00
+Exit 0

@@ -1,0 +1,86 @@
+#!/usr/bin/env bash
+# Start the existing application with separate, read-only presentation views.
+set -euo pipefail
+cd "$(dirname "$(realpath "$0")")/.."
+export PUSHING_BACKEND=docker
+
+session_name() {
+    if [[ ! ${1:-} =~ ^[a-zA-Z0-9_-]+$ ]]; then
+        printf 'Invalid session name %q. Use ASCII letters, digits, underscores or hyphens.\n' "${1:-}" >&2
+        exit 2
+    fi
+}
+
+case ${1:-help} in
+    start)
+        mode=${2:?choose mapping, navigation or competition}
+        name=${3:?provide a new name for this demo session}
+        session_name "$name"
+        [[ -n ${DISPLAY:-} ]] || { echo 'Run from an X11 desktop or scripts/private-display exec.' >&2; exit 2; }
+        case "$mode" in
+            mapping|competition) options=() ;;
+            navigation) options=(vision:=true) ;;
+            *) echo 'Choose mapping, navigation or competition.' >&2; exit 2 ;;
+        esac
+        directory=".runtime/live-demo/$name"
+        mkdir -p .runtime/live-demo
+        if ! mkdir "$directory" 2>/dev/null; then
+            printf 'Cannot create demo session %s. Choose an unused session name.\n' "$name" >&2
+            exit 2
+        fi
+        /usr/bin/python3 scripts/live_demo/layout.py "$directory/windows.before" --snapshot
+        # Fit the existing RViz displays in a half-width pane and omit manual pose/goal tools.
+        sed -e 's/^      Scale: 112$/      Scale: 69/' \
+            -e '/Class: rviz_default_plugins\/SetInitialPose/,+2d' \
+            -e '/Class: rviz_default_plugins\/SetGoal/,+2d' \
+            ros2_ws/src/pushing_navigation/rviz/competition.rviz > "$directory/presentation.rviz"
+        PUSHING_LAUNCH_LOG="$directory/launch.log" scripts/project start "$mode" gui:=false rviz:=false "${options[@]}"
+
+        # The project CLI owns the container and its shutdown. Keep GUI logs with this demo.
+        detach_view() {
+            local log=$1
+            shift
+            nohup scripts/project exec-running "$@" </dev/null >"$directory/$log.log" 2>&1 &
+        }
+        detach_view gazebo gz sim -g -v 3 --gui-config scripts/live_demo/gazebo.config \
+            ros2_ws/src/pushing_simulation/worlds/competition.sdf
+        detach_view rviz rviz2 -t 'ISTUN Demo - RViz' \
+            -d "$directory/presentation.rviz" --ros-args -p use_sim_time:=true
+        if [[ $mode != mapping ]]; then
+            detach_view camera flock -n -E 42 .runtime/demo-camera.lock python3 scripts/live_demo/view.py camera
+        fi
+        printf 'Presentation logs: %s\n' "$directory"
+        ;;
+    camera)
+        result=0
+        scripts/project exec-running flock -n -E 42 .runtime/demo-camera.lock \
+            python3 scripts/live_demo/view.py camera || result=$?
+        if [[ $result == 42 ]]; then
+            echo 'The live RGB camera view is already open.'
+        else
+            exit "$result"
+        fi
+        ;;
+    status)
+        printf '\033]0;ISTUN Demo - Mission status\007'
+        exec scripts/project exec-running python3 scripts/live_demo/view.py status --host "$(hostname)"
+        ;;
+    status-window)
+        exec /usr/bin/python3 scripts/live_demo/status_window.py
+        ;;
+    layout)
+        name=${2:?provide the demo session name}
+        session_name "$name"
+        shift 2
+        directory=".runtime/live-demo/$name"
+        options=()
+        if [[ -f $directory/camera.log ]]; then options+=(--camera); fi
+        exec /usr/bin/python3 scripts/live_demo/layout.py "$directory/windows.before" "${options[@]}" "$@"
+        ;;
+    stop)
+        exec scripts/project stop
+        ;;
+    *)
+        echo 'Usage: scripts/demo {start MODE UNIQUE_NAME|camera|status|status-window|layout SESSION [--monitor NAME]|stop}'
+        ;;
+esac

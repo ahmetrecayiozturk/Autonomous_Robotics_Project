@@ -1,0 +1,22 @@
+Started UTC 2026-12-09T16:44:45+00:00
+Command scripts/project exec bash -c set\ -e\;\ python3\ -m\ py_compile\ tests/perception_runtime.py\ ros2_ws/src/pushing_perception/scripts/cube_vision\ ros2_ws/src/pushing_perception/pushing_perception_core/vision.py\;\ rosdep\ check\ --from-paths\ ros2_ws/src\ --ignore-src\ --rosdistro\ jazzy\;\ ros2\ interface\ show\ pushing_perception/msg/CubeObservation 
+All system dependencies have been satisfied
+# Timestamp is the source image time. Header frame is map.
+std_msgs/Header header
+	builtin_interfaces/Time stamp
+		int32 sec
+		uint32 nanosec
+	string frame_id
+string color
+geometry_msgs/Point position
+	float64 x
+	float64 y
+	float64 z
+geometry_msgs/Point base_position
+	float64 x
+	float64 y
+	float64 z
+float32 confidence
+float32 yaw
+Finished UTC 2026-12-09T16:44:45+00:00
+Exit 0
